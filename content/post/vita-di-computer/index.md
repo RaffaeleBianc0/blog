@@ -1,6 +1,6 @@
 ---
 title: "Una vita di computer"
-description: "Excursus amarcord su come visualizzo in realtime l'uso di risorse mentre lavoro al PC, da Win95 fino ad oggi"
+description: "TODO"
 date: "2026-11-30"
 lastmod: "2026-11-30"
 categories: 
