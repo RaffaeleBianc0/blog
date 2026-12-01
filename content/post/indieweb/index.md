@@ -20,7 +20,12 @@ draft: true
 Prima dell'economia dell'attenzione, il web era un posto migliore.  
 I motivi sono tanti, e il movimento IndieWeb mi sembra oggi la miglior espressione di quei motivi.
 
-
+# TODO
+Per rendere il sito parte della comunità IndieWeb:
+• Dominio proprio
+• Pubblicazione prima sul proprio sito
+• Uso dei microformats
+• Integrazione di Webmention
 
 # Link
 https://indieweb.org  
