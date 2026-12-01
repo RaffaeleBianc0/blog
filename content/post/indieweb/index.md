@@ -27,4 +27,5 @@ La tecnologia debba servire chi la usa, non chi la vende.
 
 # Link
 https://emanuelegori.uno/webring-cose-come-funziona-e-perche-fediring-lo-sta-riportando-in-vita/
+https://emanuelegori.uno/cose-rss-e-perche-conta-ancora-nel-2026/
 https://tracydurnell.com/2026/11/23/15-ways-readers-support-indie-web/?utm_source=scour.ing&utm_medium=referral
