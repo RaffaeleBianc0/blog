@@ -21,7 +21,7 @@ jobs:
           extended: true
           dart-sass-version: '1.108.2' # specifica una versione fissa major.minor.patch
       - name: Build
-        run: hugo --minify
+        run: hugo --minify --logLevel info --templateMetrics
       - name: FTP Deploy
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
