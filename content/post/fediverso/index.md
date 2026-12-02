@@ -28,3 +28,4 @@ https://emanuelegori.uno/come-i-social-media-hanno-smesso-di-essere-social-netwo
 https://emanuelegori.uno/perche-sempre-piu-persone-lasciano-facebook-e-x-per-abbracciare-il-fediverso/
 https://fediverso.info/#piattaforme
 https://about.flipboard.com/fediverse/flipboard-porta-il-giornalismo-di-qualita-nel-fediverso/
+
