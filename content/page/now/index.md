@@ -18,7 +18,8 @@ menu:
 draft: false
 ---
 
-> Questa pagina fa parte di un [movimento avviato da Derek Sivers](https://sive.rs/nowff). Per saperne di più, visita [nownownow.com](https://nownownow.com), un webring che raccoglie i siti dotati di una pagina `/now`.
+> Questa pagina fa parte di un [movimento avviato da Derek Sivers](https://sive.rs/nowff).  
+> Per saperne di più, visita [nownownow.com](https://nownownow.com), un webring che raccoglie i siti dotati di una pagina `/now`.
 
 # Leggo libri
 Leggo libri, quasi esclusivamente elettronici, soprattutto saggistica perché mi piace imparare cose nuove, ma anche qualche romanzo perché non ho sempre voglia di cose da "studiare", ogni tanto voglio semplicemente "leggere" e intripparmi con una storia. Mi piacciono soprattutto saggi di finanza personale e di sviluppo personale, biografie di musicisti, romanzi distopici e fantasy.

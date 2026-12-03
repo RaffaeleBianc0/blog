@@ -1,5 +1,5 @@
 ---
-title: "Fediverso"
+title: "Il fediverso"
 description: "TODO"
 date: "2026-11-30"
 lastmod: "2026-11-30"
@@ -24,8 +24,16 @@ TODO
 
 
 # Link
-https://emanuelegori.uno/come-i-social-media-hanno-smesso-di-essere-social-network/
-https://emanuelegori.uno/perche-sempre-piu-persone-lasciano-facebook-e-x-per-abbracciare-il-fediverso/
-https://fediverso.info/#piattaforme
-https://about.flipboard.com/fediverse/flipboard-porta-il-giornalismo-di-qualita-nel-fediverso/
+https://jointhefediverse.net  
+Spiegazione sintetica di cosa sia il fediverso.
 
+https://emanuelegori.uno/come-i-social-media-hanno-smesso-di-essere-social-network  
+
+
+https://emanuelegori.uno/perche-sempre-piu-persone-lasciano-facebook-e-x-per-abbracciare-il-fediverso  
+
+
+https://fediverso.info/#piattaforme  
+
+
+https://about.flipboard.com/fediverse/flipboard-porta-il-giornalismo-di-qualita-nel-fediverso  

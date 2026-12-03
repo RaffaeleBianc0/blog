@@ -1,0 +1,3 @@
+[article.readingTime]
+one   = "{{ .Count }} min"
+other = "{{ .Count }} min"

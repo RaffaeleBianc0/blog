@@ -1,5 +1,5 @@
 baseURL = 'https://www.RaffaeleBianco.it/blog/'
-title = 'Mica scrivo granché'
+title = 'Mica scrivo granché.'
 theme = 'hugo-theme-stack'
 enableEmoji = true
 enableGitInfo = true
@@ -13,7 +13,7 @@ timeout = '180s'
 
 [languages.it]
 label = "Italiano"
-title = "Mica scrivo granché"
+title = "Mica scrivo granché."
 weight = 1
 params.sidebar.subtitle = "Blog di Raffaele Bianco."
 
@@ -31,6 +31,12 @@ page = "/:slug/"
 
 [frontmatter]
 lastmod = ["lastmod", ":git", ":fileModTime", ":default"]
+
+[outputs]
+home = ["HTML", "RSS"] # , "JSON"]
+section = ["HTML", "RSS"]
+taxonomy = ["HTML", "RSS"]
+term = ["HTML", "RSS"]
 
 [params]
 mainSections = [ "post" ]
@@ -178,7 +184,7 @@ src = ""
 
 [params.colorScheme]
 toggle = true
-default = "auto" # Available values: auto, light, dark
+default = "dark" # Available values: auto, light, dark
 
 [params.imageProcessing]
 cover.enabled = true
@@ -223,42 +229,42 @@ params.newTab = true
 [[menu.social]]
 identifier = "github"
 name = "GitHub"
-url = "http://github.com/RaffaeleBianc0"
+url = "https://github.com/RaffaeleBianc0"
 weight = 111
 params.icon = "brand-github"
 
 [[menu.social]]
 identifier = "youtube"
 name = "YouTube"
-url = "http://youtube.com/RaffaeleBianco"
+url = "https://youtube.com/RaffaeleBianco"
 weight = 222
 params.icon = "brand-youtube"
 
 # [[menu.social]]
 # identifier = "ytmusic"
 # name = "YouTube Music"
-# url = "http://music.youtube.com/channel/UCMwsz2fHAaRfeoezKfp0I0g"
+# url = "https://music.youtube.com/channel/UCMwsz2fHAaRfeoezKfp0I0g"
 # weight = 333
 # params.icon = "youtube-music"
 
 [[menu.social]]
 identifier = "facebook"
 name = "Facebook"
-url = "http://facebook.com/RaffaeleBianco"
+url = "https://facebook.com/RaffaeleBianco"
 params.icon = "brand-facebook"
 weight = 444
 
 [[menu.social]]
 identifier = "instagram"
 name = "Instagram"
-url = "http://instagram.com/RaffaeleBianc0"
+url = "https://instagram.com/RaffaeleBianc0"
 weight = 555
 params.icon = "brand-instagram"
 
 [[menu.social]]
 identifier = "linkedin"
 name = "Linkedin"
-url = "http://linkedin.com/in/RaffaeleBianco"
+url = "https://linkedin.com/in/RaffaeleBianco"
 weight = 666
 params.icon = "brand-linkedin"
 
