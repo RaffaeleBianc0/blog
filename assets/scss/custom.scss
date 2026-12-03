@@ -149,7 +149,7 @@ footer.site-footer {
 @media (min-width: 721px) {
   .article-list--compact {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     background: none;
     box-shadow: none;
     gap: 1rem;
@@ -254,16 +254,54 @@ footer.site-footer {
   overflow: hidden;
 }
 
-.template-archives .article-list--compact .article-image {
-  flex: 0 0 var(--article-compact-image-size);
-  width: var(--article-compact-image-size);
-  height: var(--article-compact-image-size);
+.article-list--with-post-meta .article-image {
+  flex: 0 0 60px;
+  width: 60px;
+  height: 60px;
 }
 
-.template-archives .article-list--compact .article-image img {
-  width: 100%;
-  height: 100%;
+.article-list--with-post-meta article .article-image img {
+  display: block;
+  width: 60px;
+  height: 60px;
   object-fit: cover;
+}
+
+.article-list--with-post-meta article > a {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+}
+
+.article-list--with-post-meta .article-details {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.article-list--with-post-meta .article-description {
+  min-height: 1em;
+}
+
+.article-list--with-post-meta article {
+  container-type: inline-size;
+}
+
+.article-list--with-post-meta .article-post-meta,
+.article-list--with-post-meta .article-post-meta__item,
+.article-list--with-post-meta .article-post-meta__item time {
+  font-size: 1.2rem;
+}
+
+@container (max-width: 380px) {
+  .article-post-meta__item--reading {
+    display: none;
+  }
+}
+
+@container (max-width: 320px) {
+  .article-post-meta__item--lastmod {
+    display: none;
+  }
 }
 
 /* Homepage cards: usa lo stesso colore del menu laterale sinistro */
