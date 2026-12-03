@@ -254,6 +254,51 @@ footer.site-footer {
   overflow: hidden;
 }
 
+.article-list--compact article.article--draft {
+  background: #806b00;
+  color: #fff;
+}
+
+.article-list--compact article.article--draft .article-title {
+  font-style: italic;
+  color: #fff;
+}
+
+.article-list--compact article.article--draft .article-description,
+.article-list--compact article.article--draft .article-post-meta,
+.article-list--compact article.article--draft .article-post-meta__item,
+.article-list--compact article.article--draft .article-post-meta__item time,
+.article-list--compact article.article--draft .article-post-meta__item svg {
+  color: #fff;
+  stroke: #fff;
+}
+
+.homepage .article-list article.article--draft,
+.homepage .article-list article.article--draft .article-details,
+.homepage .article-list article.article--draft .article-header {
+  background: #806b00;
+}
+
+.homepage .article-list article.article--draft .article-title,
+.homepage .article-list article.article--draft .article-title a,
+.homepage .article-list article.article--draft .article-meta,
+.homepage .article-list article.article--draft .article-meta time,
+.homepage .article-list article.article--draft .article-meta a,
+.homepage .article-list article.article--draft .article-meta span,
+.homepage .article-list article.article--draft .article-category a,
+.homepage .article-list article.article--draft .article-tags a {
+  color: #fff;
+}
+
+.homepage .article-list article.article--draft .article-title,
+.homepage .article-list article.article--draft .article-title a {
+  font-style: italic;
+}
+
+.homepage .article-list article.article--draft .article-meta svg {
+  stroke: #fff;
+}
+
 .article-list--with-post-meta .article-image {
   flex: 0 0 60px;
   width: 60px;
