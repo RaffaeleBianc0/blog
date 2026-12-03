@@ -1,5 +1,6 @@
 name: Hugo Build and FTP Deploy
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
@@ -13,13 +14,14 @@ jobs:
         with:
           submodules: true
           fetch-depth: 0
-      - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v3.2.1
+      - name: Setup Hugo + dartsass
+        uses: peaceiris/actions-hugo@v3 # .2.1
         with:
           hugo-version: 'latest'
           extended: true
+          dart-sass-version: '1.108.2' # specifica una versione fissa major.minor.patch
       - name: Build
-        run: hugo --minify
+        run: hugo --minify --logLevel info --templateMetrics
       - name: FTP Deploy
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
