@@ -3,7 +3,7 @@ title: "/interests"
 description: "Cosa mi piace in generale"
 date: 2026-12-04
 lastmod: 2026-12-04
-slug: "now"
+slug: "interests"
 image: "cover.jpeg"
 comments: true
 readingTime: true
