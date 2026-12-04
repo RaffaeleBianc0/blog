@@ -2,7 +2,7 @@
 title: "/now"
 description: "Cosa occupa il mio tempo in questo periodo"
 date: 2026-11-25
-lastmod: 2026-11-27
+lastmod: 2026-12-04
 slug: "now"
 image: "cover.jpeg"
 comments: true
@@ -21,29 +21,48 @@ draft: false
 > Questa pagina fa parte di un [movimento avviato da Derek Sivers](https://sive.rs/nowff).  
 > Per saperne di più, visita [nownownow.com](https://nownownow.com), un webring che raccoglie i siti dotati di una pagina `/now`.
 
-# Leggo libri
-Leggo libri, quasi esclusivamente elettronici, soprattutto saggistica perché mi piace imparare cose nuove, ma anche qualche romanzo perché non ho sempre voglia di cose da "studiare", ogni tanto voglio semplicemente "leggere" e intripparmi con una storia. Mi piacciono soprattutto saggi di finanza personale e di sviluppo personale, biografie di musicisti, romanzi distopici e fantasy.
+# Indieweb
+A fine novembre 2026 ho scoperto il movimento di pensiero dell'indieweb, e le sue relazioni strette con il fediverso che già conoscevo da qualche anno ma che ho sempre snobbato "perché non lo usa nessuno". E salta fuori che lo spirito che caratterizza molte mie scelte tecnologiche recenti, compresa la forma di questo mio sito web, è molto molto vicino a questi temi.  
+Sto ancora studiando il tema, e applicando le modifiche tecniche in modo che queste pagine aderiscano ai principi dell'indieweb nel modo più efficace possibile.  Probabilmente ci scriverò un post dettagliato.  
+Sembra quasi di tornare al feeling di libertà che si respirava nel web di fine anni '90, mi piace molto.
+
+# Leggo
+Letture precedenti: [link al mio profilo Hardcover](https://hardcover.app/@raffaelebianco)  
+Lettura attuale: ["Educati e finanziati: Volume 1" di Paolo Coletti](https://link.amazon/B0epRbH6M)  
 
 # Podcast
-Ascolto tanti podcast, praticamente il 95% del tempo in cui sono alla guida da solo, qualche ora ogni settimana. I temi principali sono tecnologia, finanza personale, retrocomputing e altre cose geek.
-
-# Reddit e blog
-Leggo Reddit e qualche blog quando lo incrocio nelle mie esplorazioni online. Reddit è un po' "il forum dei forum", spesso ci trovo spunti interessanti sui temi che già conosco, e anche temi nuovi che vale la pena sbirciare. Nei blog invece ci trovo contenuti più lunghi, da consumare con più calma, e un feeling amarcord del web che più mi piaceva, quello che c'era prima dei social, dove ognuno decideva contenuto e forma senza preoccuparsi dei like.
+Seguo questi:  
+- **CRASH – La chiave per il digitale** — [Feed](https://feeds.megaphone.fm/crash) — [Pagina](https://feeds.megaphone.fm/)
+- **Stuff You Should Know** — [Feed](https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/44710ecc-10bb-48d1-93c7-ae270180c33e/podcast.rss) — [Pagina](https://www.iheart.com/podcast/105-stuff-you-should-know-26940277/)
+- **Melog** — [Feed](https://backr24.ilsole24ore.com/podcast/melog.xml) — [Pagina](https://www.radio24.ilsole24ore.com/programmi/melog)
+- **Start** — [Feed](https://feeds.megaphone.fm/ISOS3411468806) — [Pagina](https://podcast.ilsole24ore.com/serie/start-ADRW1cD)
+- **TED Talks Daily** — [Feed](https://open.firstory.me/rss/user/cjzdxzf7vbzvj075872kanoib) — [Pagina](https://open.firstory.fm/user/cjzdxzf7vbzvj075872kanoib)
+- **The Bull - Il tuo podcast di finanza personale** — [Feed](https://feeds.megaphone.fm/RICCARDOSPADA2271908995) — [Pagina](https://www.spreaker.com/podcast/the-bull-il-tuo-podcast-di-finanza-personale--5880075)
+- **2024** — [Feed](https://backr24.ilsole24ore.com/podcast/2024.xml) — [Pagina](https://www.radio24.ilsole24ore.com/programmi/2024)
+- **Il Disinformatico** — [Feed](https://www.rsi.ch/web/podcast/il-disinformatico/?f=podcast-xml) — [Pagina](https://www.rsi.ch/web/podcast/il-disinformatico/)
+- **Archeologia Informatica** — [Feed](https://www.spreaker.com/show/1679776/episodes/feed) — [Pagina](https://www.spreaker.com/show/archeologia-informatica)
+- **The Bull Playbook** — [Feed](https://feeds.megaphone.fm/CSRL9950876708) — [Pagina](https://feeds.megaphone.fm/)
+- **Now What?** — [Feed](https://feeds.megaphone.fm/MCR6971806545) — [Pagina](https://feeds.megaphone.fm/)
+- **L'Economia delle Piccole Cose** — [Feed](https://backr24.ilsole24ore.com/podcast/economia-piccole-cose.xml) — [Pagina](https://www.radio24.ilsole24ore.com/programmi/economia-piccole-cose)
+- **Pillole di Bit** — [Feed](https://www.pilloledib.it/feed/podcast/) — [Pagina](https://www.pilloledib.it/series/pillole-di-bit/)
+- **Veramente** — [Feed](https://feeds.megaphone.fm/MNTHA5354187845) — [Pagina](https://facta.news/)
+- **Survival Hacking** — [Feed](https://www.spreaker.com/show/2960988/episodes/feed) — [Pagina](http://www.survivalhacking.it)
+- **TELEDIPENDENTE - In Fase Di Guarigione** — [Feed](https://www.spreaker.com/show/6744971/episodes/feed) — [Pagina](https://www.spreaker.com/podcast/teledipendente-in-fase-di-guarigione--6744971)
+- **Good Vibrations: Sviluppare Software nell'Era dell'AI** — [Feed](https://www.spreaker.com/show/6747128/episodes/feed) — [Pagina](https://www.spreaker.com/podcast/good-vibrations-sviluppare-software-nell-era-dell-ai--6747128)
+- **DataKnightmare: L'algoritmico è politico** — [Feed](https://www.spreaker.com/show/1977562/episodes/feed) — [Pagina](http://dk.dataknightmare.eu)
+- **2024 - Speciale Intelligenza Artificiale** — [Feed](https://backr24.ilsole24ore.com/podcast/2024-speciale-intelligenza-artificiale.xml) — [Pagina](https://www.radio24.ilsole24ore.com/programmi/2024-speciale-intelligenza-artificiale)
+- **Pensieri in codice** — [Feed](https://pensieriincodice.it/podcast/index.xml) — [Pagina](https://pensieriincodice.it/)
+- **Ma perché?** — [Feed](https://www.omnycontent.com/d/playlist/60311b15-274a-4e3f-8ba9-ac3000834f37/3fbddd6a-ef2f-494d-bdc7-af8f00f3c16f/73175d2f-b9a3-4deb-ba0d-af8f00f3c178/podcast.rss) — [Pagina](https://www.deejay.it/podcast/ma-perche/)
 
 # Scrivo
-Mi prendo cura di questo blog, sia quando ho qualcosa di nuovo che voglio raccontare, sia nell'infinito processo di "digital gardening" che si è rivelato un passatempo rilassante. Questa attività soddisfa il mio bisogno di espressione e di cura del dettaglio.
+* Sto continuando a scrivere in questo blog, non spesso come vorrei, perché in questo periodo sto dedicando molta cura alla parte tecnica invece che ai contenuti.  
 
 # Finanza personale
-Curo le mie finanze, con l'obiettivo di dedurre ogni anno il massimo possibile tramite i fondi pensione e di dirottare tutti i risparmi ulteriori su un portafoglio di ETF sensato per massimizzare la pensione. Un tripudio di fogli di calcolo e formule mi aiutano in questa attività e mi danno soddisfazione e un senso di controllo su quello che succede, che mi fa stare bene.
+* Costruito foglio di calcolo per il calcolo al centesimo dei versamenti nel fondo pensione per massimizzare la deduzione ogni anno.
 
-# Script
-Miglioro miei vecchi script PowerShell e ne creo di nuovi con il pesante contributo delle AI, sia per automatizzare piccoli processi, sia per esplorare quanto possibile il perimetro di questi strumenti che su questo tema ritengo sbalorditivi.
+# Film
+* Ultimo visto: Hunger games: l'alba della mietitura
 
-# Visite guidate
-Partecipo a visite guidate nei paraggi, è il nostro modo di occupare qualche ora del weekend per qualcosa di bello, offline e arricchente, che altrimenti si rischia di non vedere nemmeno.
-
-# Cinema
-Vado al cinema, non spessissimo perché quando guardo la programmazione del weekend di solito i film che mi piacciono sono pochi o addirittura nessuno, ma qualche titolo di fantascienza o qualche idea diversa dal "solito" ogni tanto merita.
-
-# Montagna
-Vado in montagna, quando abbiamo la possibilità di ritagliarci almeno 2 giorni per staccare dalla vita normale e cambiare aria. Spero sempre che piova, perché leggere e dormire in montagna mentre sento la pioggia sul tetto è davvero una figata.
+# Serie TV
+* Heroes S01
+* Gli anelli del potere S03
