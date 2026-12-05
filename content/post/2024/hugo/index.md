@@ -129,48 +129,12 @@ Dopo poco tempo però scopro il metodo che sto usando adesso, che aggiunge a tut
     * **versionamento** di ogni file (posso tornare indietro nella storia se qualcosa non mi piace o si rompe)
     * **editor VS Code online** per modificare i miei file da qualunque dispositivo e aggiornare così il blog anche quando non ho il mio PC: basta accedere al repo GitHub, premere il punto {{< tasto "." >}} sulla tastiera, e succede la magia! Si apre nel browser lo stesso ambiente VSCode che ho sul PC di casa, che punta direttamente alla stessa struttura di cartelle e che ha già le mie impostazioni abituali perché sono sincronizzate... è la perfezione! Poi quando torno al mio PC basta letteralmente 1 click nell'estensione GitHub di VSCode per fare il _pull_ di tutte le cose modificate online e allineare tutto.
 
-1. Una [**GitHub Action**](https://github.com/features/actions) fa un'altra magia ogni volta che il mio repository "sente" una modifica, perché succedono automaticamente queste cose in background:
+1. [Questa](https://github.com/RaffaeleBianc0/blog/blob/main/.github/workflows/deploy.yml) [**GitHub Action**](https://github.com/features/actions) fa un'altra magia ogni volta che il mio repository "sente" una modifica, perché succedono automaticamente queste cose in background:
     * installa l'ultima versione di Hugo in una VM di GitHub
     * ricompila in quella VM il blog
     * dei file ottenuti, fa l'upload sul mio FTP solo di quelli aggiunti e modificati (questo modulo ogni tanto dà errore, ma amen, di solito al prossimo sync funziona)  
 
 Sì, adoro quando i computer lavorano per me.
-
-Questa è la GitHub Action, se può tornare utile:
-
-```YAML
-name: Hugo Build and FTP Deploy
-on:
-  push:
-    branches:
-      - main
-jobs:
-  deploy:
-    runs-on: ubuntu-latest
-    
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-        with:
-          submodules: true
-          fetch-depth: 0
-      - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v2
-        with:
-          hugo-version: 'latest'
-          extended: true
-      - name: Build
-        run: hugo --minify
-      - name: FTP Deploy
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.6
-        with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          local-dir: ./public/
-          server-dir: ./blog/
-          timeout: 120000
-```
 
 
 

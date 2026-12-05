@@ -2,7 +2,7 @@
 title: "Igiene digitale"
 description: "Come mi prendo cura dei miei dati, e perché dovremmo farlo tutti"
 date: "2026-09-12"
-lastmod: '2026-11-25'
+lastmod: '2026-12-04'
 categories: 
   - "tecnologia"
 image: "images/cover.jpg"
@@ -144,8 +144,16 @@ Perché è sempre meglio **non avere "tutte le uova nello stesso paniere"**: Goo
 Per proteggere i tuoi account dal furto di password, la prima contromisura è usare l'autenticazione a 2 fattori (primo fattore = la password, secondo fattore = il codicino di 6 cifre che genera la app sul tuo telefono).
 
 Scegli la app che preferisci, da installare sul tuo telefono.  
-Io ho scelto [2FAS Auth](https://2fas.com/auth) perché ha un'ottima integrazione con i browser su PC e perché fa il backup di tutte le chiavi automaticamente nel mio Google Drive.  
-Anche qua, come con il password manager, preferisco una app dedicata invece di quelle legate agli account Google e Microsoft.
+Da fine 2026 uso [Ente Auth](https://ente.com/auth/), perché:
+* consente di accedere alle tue chiavi da più dispositivi (telefono, app Windows, web)
+* fa il backup automatico delle chiavi su file criptato in una cartella locale
+* è open-source
+* esiste [Duckey](https://github.com/aheimowitz/ente-auth-extension), l'estensione per il browser che consente di compilare automaticamente il codice nei siti web senza dover fare copia-e-incolla né usare il telefono: un click è tutto quello che serve.
+
+Fino a fine 2026 usavo [2FAS Auth](https://2fas.com/auth), più o meno ha gli stessi pregi, tranne il fatto di esistere solamente su smartphone, il che riduce parecchio la praticità.  
+La migrazione delle chiavi da 2FAS a Ente ha richiesto meno di 2 minuti al PC.
+
+Anche per la 2FA, come per il password manager, vale il discorso "uova in panieri diversi", quindi preferisco una app dedicata invece di quelle di Google e Microsoft.
 
 Quando hai configurato la app, **attiva l'autenticazione a 2 fattori ovunque sia possibile** (esempi: Google, Facebook, Amazon, Apple, Microsoft, Twitter, GitHub, Dropbox, LinkedIn, Instagram, Netflix, Reddit, Discord, Telegram, PayPal).  
 Segui le istruzioni a schermo per creare la rispettiva chiave nel tuo telefono, sono 2 passaggi sempre uguali.  

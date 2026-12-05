@@ -26,6 +26,7 @@ Per rendere il sito parte della comunità IndieWeb:
 • Pubblicazione prima sul proprio sito
 • Uso dei microformats
 • Integrazione di Webmention
+* Check di ogni passaggio tecnico su https://indiewebify.me
 
 # Link
 https://indieweb.org  
