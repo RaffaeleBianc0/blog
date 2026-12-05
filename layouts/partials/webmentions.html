@@ -1,0 +1,61 @@
+{{- $domain := .Site.Params.indieweb.domain -}}
+{{- if $domain }}
+<section class="webmentions" aria-label="Webmentions" data-target="{{ .Permalink }}" data-domain="{{ $domain }}">
+    {{ range (slice "like-of" "repost-of" "in-reply-to") }}
+        <div class="webmentions-group" data-kind="{{ . }}" aria-live="polite"></div>
+    {{ end }}
+</section>
+<script>
+(() => {
+    const container = document.querySelector(".webmentions[data-target]");
+    if (!container) return;
+
+    const api = new URL("https://webmention.io/api/mentions.jf2");
+    api.searchParams.set("target", container.dataset.target);
+    api.searchParams.set("domain", container.dataset.domain);
+    api.searchParams.set("per-page", "100");
+
+    fetch(api)
+        .then(response => {
+            if (!response.ok) throw new Error(`Webmention API returned ${response.status}`);
+            return response.json();
+        })
+        .then(data => {
+            const groups = [
+                { kinds: ["like-of"], key: "like-of", label: "Mi piace" },
+                { kinds: ["repost-of"], key: "repost-of", label: "Repost" },
+                { kinds: ["in-reply-to", "mention-of"], key: "in-reply-to", label: "Risposte e menzioni" }
+            ];
+            const items = data.children || [];
+            for (const { kinds, key, label } of groups) {
+                const mentions = items.filter(item => kinds.includes(item["wm-property"]));
+                if (!mentions.length) continue;
+
+                const group = container.querySelector(`[data-kind="${key}"]`);
+                if (!group) continue;
+                const heading = document.createElement("h2");
+                heading.textContent = label;
+                const list = document.createElement("ul");
+                for (const mention of mentions) {
+                    const item = document.createElement("li");
+                    item.className = "h-cite";
+                    const link = document.createElement("a");
+                    link.className = "u-url p-name";
+                    link.href = mention["wm-source"];
+                    link.textContent = (mention.author && mention.author.name) || mention["wm-source"];
+                    item.append(link);
+                    if (mention.content && mention.content.text) {
+                        const content = document.createElement("p");
+                        content.className = "p-content";
+                        content.textContent = mention.content.text;
+                        item.append(content);
+                    }
+                    list.append(item);
+                }
+                group.append(heading, list);
+            }
+        })
+        .catch(error => console.error("Unable to load Webmentions:", error));
+})();
+</script>
+{{- end -}}

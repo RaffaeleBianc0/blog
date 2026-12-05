@@ -26,6 +26,8 @@
 {{ define "main" }}
     {{ partial "article/article.html" . }}
 
+    {{ partial "webmentions.html" . }}
+
     {{ if .Params.links }}
         {{ partial "article/components/links" . }}
     {{ end }}

@@ -1,7 +1,7 @@
-<article{{ if .Draft }} class="article--draft"{{ end }}>
-    <a href="{{ .RelPermalink }}">
+<article class="h-entry{{ if .Draft }} article--draft{{ end }}">
+    <a class="u-url" href="{{ .RelPermalink }}">
         <div class="article-details">
-            <h2 class="article-title">
+            <h2 class="article-title p-name">
                 {{- .Title -}}
             </h2>
 
@@ -11,13 +11,13 @@
             {{- $showLastmod := not .Lastmod.IsZero -}}
             {{- $showTime := or $showDate (or $showLastmod $showReadingTime) -}}
             <footer class="article-meta">
-                <span class="article-description">{{- $description -}}</span>
+                <span class="article-description p-summary">{{- $description | default (.Summary | plainify | truncate 240) -}}</span>
                 {{- if $showTime -}}
                     <div class="inline-meta article-post-meta">
                         {{- if $showDate -}}
                             <span class="article-post-meta__item">
                                 {{ partial "helper/icon" "date" }}
-                                <time class="article-time--published" datetime='{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}'>
+                                <time class="article-time--published dt-published" datetime="{{ .Date.Format "2006-01-02T15:04:05-07:00" | safeHTMLAttr }}">
                                     {{- .Date | time.Format .Site.Params.dateFormat.published -}}
                                 </time>
                             </span>
@@ -25,7 +25,7 @@
                         {{- if $showLastmod -}}
                             <span class="article-post-meta__item article-post-meta__item--lastmod">
                                 {{ partial "helper/icon" "refresh" }}
-                                <time class="article-time--lastmod" datetime='{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}' title="Ultima modifica" aria-label="Ultima modifica">
+                                <time class="article-time--lastmod" datetime="{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" | safeHTMLAttr }}" title="Ultima modifica" aria-label="Ultima modifica">
                                     {{- .Lastmod | time.Format .Site.Params.dateFormat.published -}}
                                 </time>
                             </span>

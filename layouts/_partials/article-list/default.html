@@ -1,4 +1,7 @@
 {{ $image := partial "helper/image" (dict "Image" .Params.image "Resources" .Resources "Context" .) }}
-<article class="{{ if $image }}has-image{{ end }}{{ if .Draft }} article--draft{{ end }}">
+<article class="{{ if $image }}has-image {{ end }}{{ if .Draft }}article--draft {{ end }}h-entry">
     {{ partial "article/components/header" (dict "Page" . "IsList" true) }}
+    {{ if not .Description }}
+        <p class="p-summary">{{ .Summary | plainify | truncate 240 }}</p>
+    {{ end }}
 </article>

@@ -1,0 +1,29 @@
+{{- $context := . -}}
+{{- $classes := "h-card" -}}
+{{- if reflect.IsMap . -}}
+    {{- $context = .Context -}}
+    {{- with .Classes -}}
+        {{- $classes = printf "%s h-card" . -}}
+    {{- end -}}
+{{- end -}}
+{{- with $context.Site.Params.author -}}
+<div class="{{ $classes }}">
+    {{- with .photo }}
+        {{- $photo := partial "helper/image" (dict "Image" . "Resources" resources "Context" $context) -}}
+        {{- with $photo }}
+        <img class="u-photo" src="{{ .Permalink }}" alt="{{ $context.Site.Params.author.name }}">
+        {{- end }}
+    {{- end }}
+    {{- with .url }}
+        <a class="p-name u-url" href="{{ . | safeURL }}" rel="me">{{ $context.Site.Params.author.name }}</a>
+    {{- else }}
+        <span class="p-name">{{ .name }}</span>
+    {{- end }}
+    {{- with .note }}<p class="p-note">{{ . }}</p>{{ end }}
+    {{- with .locality }}<span class="p-locality">{{ . }}</span>{{ end }}
+    {{- with .country }}<span class="p-country-name">{{ . }}</span>{{ end }}
+    {{- range $context.Site.Params.indieweb.rel_me }}
+        <a class="u-url" href="{{ . | safeURL }}" rel="me">{{ . }}</a>
+    {{- end }}
+</div>
+{{- end -}}

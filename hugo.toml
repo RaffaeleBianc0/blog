@@ -29,8 +29,8 @@ params.sidebar.subtitle = "Blog di Raffaele Bianco."
 post = "/p/:slug/"
 page = "/:slug/"
 
-[frontmatter]
-lastmod = ["lastmod", ":git", ":fileModTime", ":default"]
+# [frontmatter]
+# lastmod = ["lastmod", ":git", ":fileModTime", ":default"]
 
 [outputs]
 home = ["HTML", "RSS"] # , "JSON"]
@@ -45,6 +45,24 @@ featuredImageField = "image"
 rssFullContent = false
 meta.favicon = false
 favicon = "img/favicon.ico" # sotto la cartella /assets
+
+  [params.author]
+  name = "Raffaele Bianco"
+  url = "https://www.RaffaeleBianco.it/"
+  photo = "img/avatar.png"
+  note = "Blog di Raffaele Bianco."
+  country = "Italia"
+
+  [params.indieweb]
+  # Il dominio deve essere registrato su webmention.io.
+  domain = "www.raffaelebianco.it"
+  rel_me = [
+    "https://github.com/RaffaeleBianc0",
+    "https://youtube.com/RaffaeleBianco",
+    "https://facebook.com/RaffaeleBianco",
+    "https://instagram.com/RaffaeleBianc0",
+    "https://linkedin.com/in/RaffaeleBianco",
+  ]
 
   [params.footer]
   since = 2_004

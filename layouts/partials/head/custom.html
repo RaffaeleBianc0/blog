@@ -1,3 +1,11 @@
+{{- with .Site.Params.indieweb.domain -}}
+    <link rel="webmention" href="https://webmention.io/{{ . | strings.TrimPrefix "https://" | strings.TrimPrefix "http://" | strings.TrimSuffix "/" }}/webmention">
+    <link rel="pingback" href="https://webmention.io/{{ . | strings.TrimPrefix "https://" | strings.TrimPrefix "http://" | strings.TrimSuffix "/" }}/xmlrpc">
+{{- end -}}
+{{- range .Site.Params.indieweb.rel_me -}}
+    <link rel="me" href="{{ . | safeURL }}">
+{{- end -}}
+
 {{ if not hugo.IsServer }}
 <script defer src="https://cloud.umami.is/script.js" data-website-id="cbdc4f19-dd25-44f1-a198-8b40b312f1f1"></script>
 {{ end }}

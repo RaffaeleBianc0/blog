@@ -1,0 +1,65 @@
+<article class="{{ if .Params.image }}has-image {{ end }}main-article h-entry">
+    {{ partial "article/components/header" (dict "Page" . "IsList" false) }}
+
+    {{ if .Scratch.Get "TOCEnabled" }}
+    <aside class="article-toc">
+        <details>
+            <summary>
+                <div class="article-toc-title">
+                    {{ partial "helper/icon" "chevron-right" }}
+                    <span>{{ T "article.tableOfContents" }}</span>
+                </div>
+            </summary>
+            <nav class="toc-nav">
+                {{ partial "article/components/toc" . | safeHTML }}
+            </nav>
+        </details>
+    </aside>
+    {{ end }}
+
+    {{ partial "article/components/content" . }}
+
+    {{ partial "article/components/footer" . }}
+
+    <footer class="article-meta article-footer">
+        {{ with .Params.in_reply_to }}
+            {{ if reflect.IsSlice . }}
+                {{ range . }}<a class="u-in-reply-to" href="{{ . | safeURL }}">In risposta a</a>{{ end }}
+            {{ else }}
+                <a class="u-in-reply-to" href="{{ . | safeURL }}">In risposta a</a>
+            {{ end }}
+        {{ end }}
+        {{ with .Params.like_of }}
+            {{ if reflect.IsSlice . }}
+                {{ range . }}<a class="u-like-of" href="{{ . | safeURL }}">Mi piace</a>{{ end }}
+            {{ else }}
+                <a class="u-like-of" href="{{ . | safeURL }}">Mi piace</a>
+            {{ end }}
+        {{ end }}
+        {{ with .Params.repost_of }}
+            {{ if reflect.IsSlice . }}
+                {{ range . }}<a class="u-repost-of" href="{{ . | safeURL }}">Repost</a>{{ end }}
+            {{ else }}
+                <a class="u-repost-of" href="{{ . | safeURL }}">Repost</a>
+            {{ end }}
+        {{ end }}
+        {{ with .Params.bookmark_of }}
+            {{ if reflect.IsSlice . }}
+                {{ range . }}<a class="u-bookmark-of" href="{{ . | safeURL }}">Bookmark</a>{{ end }}
+            {{ else }}
+                <a class="u-bookmark-of" href="{{ . | safeURL }}">Bookmark</a>
+            {{ end }}
+        {{ end }}
+        {{ with .Params.syndication }}
+            {{ if reflect.IsSlice . }}
+                {{ range . }}<a class="u-syndication" rel="syndication" href="{{ . | safeURL }}">Syndication</a>{{ end }}
+            {{ else }}
+                <a class="u-syndication" rel="syndication" href="{{ . | safeURL }}">Syndication</a>
+            {{ end }}
+        {{ end }}
+    </footer>
+
+    {{ if or .Params.math .Site.Params.article.math }}
+        {{ partialCached "article/components/math.html" . }}
+    {{ end }}
+</article>

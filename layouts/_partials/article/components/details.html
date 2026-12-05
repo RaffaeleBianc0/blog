@@ -7,7 +7,7 @@
             {{ $color := partial "helper/color-from-str" .LinkTitle }}
             {{ $BackgroundColor := default $color.BackgroundColor .Params.style.background }}
             {{ $TextColor := default $color.TextColor .Params.style.color }}
-            <a href="{{ .RelPermalink }}" style="background-color: {{ $BackgroundColor | safeCSS }}; color: {{ $TextColor | safeCSS }};">
+            <a class="p-category" href="{{ .RelPermalink }}" style="background-color: {{ $BackgroundColor | safeCSS }}; color: {{ $TextColor | safeCSS }};">
                 {{ .LinkTitle }}
             </a>
         {{ end }}
@@ -15,13 +15,17 @@
     {{ end }}
 
     <div class="article-title-wrapper">
+        {{ if $IsList }}
         <h2 class="article-title">
-            <a href="{{ $Page.RelPermalink }}">
-                {{- $Page.Title -}}
-            </a>
+            <a class="u-url" href="{{ $Page.RelPermalink }}"><span class="p-name">{{ $Page.Title }}</span></a>
         </h2>
+        {{ else }}
+        <h1 class="article-title p-name">
+            <a class="u-url" href="{{ $Page.Permalink }}">{{ $Page.Title }}</a>
+        </h1>
+        {{ end }}
         {{ with $Page.Params.description }}
-        <h3 class="article-subtitle">
+        <h3 class="article-subtitle p-summary">
             {{ . }}
         </h3>
         {{ end }}
@@ -29,7 +33,7 @@
 
     {{ $showReadingTime := $Page.Params.readingTime | default ($Page.Site.Params.article.readingTime) }}
     {{ $showDate := not $Page.Date.IsZero }}
-    {{ $showLastmod := not $Page.Lastmod.IsZero }}
+    {{ $showLastmod := and (not $Page.Lastmod.IsZero) (ne $Page.Lastmod $Page.Date) }}
     {{ $showTime := or $showDate (or $showLastmod $showReadingTime) }}
     {{ $showTranslations := $Page.IsTranslated }}
     {{ $showTags := and $Page.Site.Params.Article.List.ShowTags ($Page.GetTerms "tags") $IsList }}
@@ -41,7 +45,7 @@
                 {{ if $showDate }}
                     <span class="article-post-meta__item">
                         {{ partial "helper/icon" "date" }}
-                        <time class="article-time--published" datetime='{{ $Page.Date.Format "2006-01-02T15:04:05Z07:00" }}'>
+                        <time class="article-time--published dt-published" datetime="{{ $Page.Date.Format "2006-01-02T15:04:05-07:00" | safeHTMLAttr }}">
                             {{- $Page.Date | time.Format $Page.Site.Params.dateFormat.published -}}
                         </time>
                     </span>
@@ -50,7 +54,7 @@
                 {{ if $showLastmod }}
                     <span class="article-post-meta__item">
                         {{ partial "helper/icon" "refresh" }}
-                        <time class="article-time--lastmod" datetime='{{ $Page.Lastmod.Format "2006-01-02T15:04:05Z07:00" }}' title="Ultima modifica" aria-label="Ultima modifica">
+                        <time class="article-time--lastmod dt-updated" datetime="{{ $Page.Lastmod.Format "2006-01-02T15:04:05-07:00" | safeHTMLAttr }}" title="Ultima modifica" aria-label="Ultima modifica">
                             {{- $Page.Lastmod | time.Format $Page.Site.Params.dateFormat.published -}}
                         </time>
                     </span>
@@ -80,7 +84,7 @@
             <div class="article-tags inline-meta">
                 {{ partial "helper/icon" "tag" }}
                 {{ range ($Page.GetTerms "tags") }}
-                    <a href="{{ .RelPermalink }}" class="link">{{ .LinkTitle }}</a>
+                    <a href="{{ .RelPermalink }}" class="link p-category">{{ .LinkTitle }}</a>
                 {{ end }}
             </div>
         {{ end }}

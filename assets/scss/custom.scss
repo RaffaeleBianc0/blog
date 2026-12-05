@@ -1,6 +1,21 @@
 
 @import "partials/variables";
 
+.webmention-send-form {
+    color: var(--card-text-color-main);
+
+    input,
+    button {
+        color: inherit;
+        background-color: var(--card-background);
+        border: 1px solid var(--card-separator-color);
+    }
+
+    button {
+        cursor: pointer;
+    }
+}
+
 /* Link color in article content only - make hrefs */
 .article-content a {
     color: rgb(192, 231, 255);

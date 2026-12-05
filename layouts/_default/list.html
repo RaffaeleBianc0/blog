@@ -2,6 +2,7 @@
     {{ if .IsHome }}homepage{{ end }}
 {{ end }}
 {{ define "main" }}
+    <div class="h-feed">
     <header>
         <h3 class="section-title">
             {{ if eq .Parent (.GetPage "/") }}
@@ -14,7 +15,7 @@
         <div class="section-card">
             <div class="section-details">
                 <h3 class="section-count">{{ T "list.page" (len .Pages) }}</h3>
-                <h1 class="section-term">{{ .Title }}</h1>
+                <h1 class="section-term p-name">{{ .Title }}</h1>
                 {{ with .Params.description }}
                     <h2 class="section-description">{{ . }}</h2>
                 {{ end }}
@@ -63,6 +64,7 @@
         {{ partial "article-list/compact-with-post-meta" . }}
     {{ end }}
     </section>
+    </div>
 
 
     {{ partialCached "footer/footer" . }}
