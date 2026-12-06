@@ -9,6 +9,8 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    outputs:
+      bluesky_posts: ${{ steps.prepare-bluesky.outputs.posts }}
     
     steps:
       # Scarica il sito sorgente e i submoduli; la cronologia completa serve per aggiornare i log.
@@ -185,33 +187,23 @@ jobs:
           else
             echo "Nessun nuovo post da inviare a Bridgy."
           fi
-  # Parte dopo il deploy: il feed e le pagine del sito sono così già aggiornati online.
-  prepare-bluesky:
-    needs: deploy
-    runs-on: ubuntu-latest
-    outputs:
-      posts: ${{ steps.posts.outputs.posts }}
-    steps:
-      # Legge il log dal repository per distinguere i post già inviati.
-      - name: Checkout repository
-        uses: actions/checkout@v4
-      # Prepara una matrice con metadati e copertina per ogni post ancora da pubblicare.
-      - name: Find new posts for Bluesky
-        id: posts
+      # Prepara i metadati dal feed e dalle pagine create da Hugo, senza richieste al sito pubblico.
+      - name: Prepare posts for Bluesky
+        id: prepare-bluesky
         run: |
           set -euo pipefail
           python3 - <<'PY'
           import json
           import os
-          import urllib.request
+          import shutil
           import uuid
+          from pathlib import Path
+          from urllib.parse import unquote, urlparse
           import xml.etree.ElementTree as ET
           from html.parser import HTMLParser
 
           # Il feed è ordinato dal più recente: l'elaborazione procede dal più vecchio.
-          feed_url = "https://www.RaffaeleBianco.it/blog/index.xml"
-          with urllib.request.urlopen(feed_url, timeout=30) as response:
-              feed = ET.parse(response)
+          feed = ET.parse("public/index.xml")
 
           # L'assenza del file equivale a un log vuoto; in questo repository è già inizializzato.
           try:
@@ -249,28 +241,48 @@ jobs:
           # Per ogni URL non presente nel log crea i dati richiesti dall'action Bluesky.
           items = list(reversed(feed.findall(".//item")))
           posts = []
+          site_path = "/blog/"
           for item in items:
               url = (item.findtext("link") or "").strip()
               title = (item.findtext("title") or "").strip()
               if not url or url in sent_urls:
                   continue
 
-              request = urllib.request.Request(url, headers={"User-Agent": "GitHub Actions"})
-              with urllib.request.urlopen(request, timeout=30) as response:
-                  parser = PostMetadata()
-                  parser.feed(response.read().decode("utf-8"))
+              url_path = unquote(urlparse(url).path)
+              if not url_path.startswith(site_path):
+                  raise RuntimeError(f"URL del post fuori dal percorso del sito: {url}")
+              page_path = Path("public") / url_path[len(site_path):].strip("/") / "index.html"
+              if not page_path.is_file():
+                  raise RuntimeError(f"Pagina generata da Hugo non trovata: {page_path}")
+
+              parser = PostMetadata()
+              parser.feed(page_path.read_text(encoding="utf-8"))
 
               if not parser.image:
                   raise RuntimeError(f"Immagine di copertina non trovata nella pagina: {url}")
               if not parser.categories:
                   raise RuntimeError(f"Categorie non trovate nella pagina: {url}")
 
+              image_path = unquote(urlparse(parser.image).path)
+              if not image_path.startswith(site_path):
+                  raise RuntimeError(f"URL dell'immagine fuori dal percorso del sito: {parser.image}")
+              image_file = Path("public") / image_path[len(site_path):].lstrip("/")
+              if not image_file.is_file():
+                  raise RuntimeError(f"Copertina generata da Hugo non trovata: {image_file}")
+              if image_file.suffix.lower() not in {".jpg", ".jpeg", ".png", ".gif", ".webp"}:
+                  raise RuntimeError(f"Formato copertina non supportato: {image_file.suffix}")
+
+              cover_name = f"cover-{len(posts)}{image_file.suffix.lower()}"
+              cover_directory = Path("bluesky-covers")
+              cover_directory.mkdir(exist_ok=True)
+              shutil.copyfile(image_file, cover_directory / cover_name)
+
               posts.append({
                   "url": url,
                   "title": title,
                   "text": f"{title}\n{url}",
                   "tags": ",".join(parser.categories),
-                  "image": parser.image,
+                  "image": cover_name,
               })
 
           # L'output alimenta la matrice del job successivo; [] significa che non c'è nulla da inviare.
@@ -279,39 +291,39 @@ jobs:
               output.write(f"posts<<{delimiter}\n{json.dumps(posts, ensure_ascii=False)}\n{delimiter}\n")
           print(f"Post nuovi da pubblicare su Bluesky: {len(posts)}")
           PY
-  # Pubblica i post in sequenza: ogni URL viene registrato solo dopo il successo dell'action.
+      # Trasferisce solo le copertine necessarie al job Bluesky, senza scaricarle dal sito online.
+      - name: Upload Bluesky cover images
+        if: steps.prepare-bluesky.outputs.posts != '[]'
+        uses: actions/upload-artifact@v4
+        with:
+          name: bluesky-covers
+          path: bluesky-covers/*
+          if-no-files-found: error
+          retention-days: 1
+  # Pubblica i post preparati nel job di deploy; ogni URL si registra solo dopo il successo.
   publish-bluesky:
-    needs: prepare-bluesky
+    needs: deploy
     # Una matrice vuota non genera un job e non richiede credenziali Bluesky.
-    if: needs.prepare-bluesky.outputs.posts != '[]'
+    if: needs.deploy.outputs.bluesky_posts != '[]'
     runs-on: ubuntu-latest
     permissions:
       contents: write
     strategy:
       max-parallel: 1
       matrix:
-        post: ${{ fromJson(needs.prepare-bluesky.outputs.posts) }}
+        post: ${{ fromJson(needs.deploy.outputs.bluesky_posts) }}
     steps:
       # Serve la working directory per salvare la copertina e aggiornare il log.
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      # L'action richiede un file locale; conserva l'estensione per il riconoscimento del formato.
-      - name: Download cover image
-        id: cover
-        env:
-          COVER_URL: ${{ matrix.post.image }}
-        run: |
-          set -euo pipefail
-          COVER_SUFFIX=$(python3 -c 'from pathlib import PurePosixPath; from urllib.parse import urlparse; print(PurePosixPath(urlparse(__import__("os").environ["COVER_URL"]).path).suffix.lower())')
-          case "$COVER_SUFFIX" in
-            .jpg|.jpeg|.png|.gif|.webp) ;;
-            *) echo "Estensione immagine non supportata: $COVER_SUFFIX"; exit 1 ;;
-          esac
-          COVER_PATH="bluesky-cover${COVER_SUFFIX}"
-          curl --fail --silent --show-error --location --max-time 30 "$COVER_URL" --output "$COVER_PATH"
-          echo "path=$COVER_PATH" >> "$GITHUB_OUTPUT"
+      # Recupera l'artifact creato durante il build per fornire all'action la copertina locale.
+      - name: Download Bluesky cover images
+        uses: actions/download-artifact@v4
+        with:
+          name: bluesky-covers
+          path: bluesky-covers
       # Il testo contiene titolo e URL cliccabile; gli altri campi aggiungono categorie e copertina.
       # L'action dà priorità alla copertina e non mostra insieme anche la card del link.
       - name: Publish post to Bluesky
@@ -321,7 +333,7 @@ jobs:
           password: ${{ secrets.BLUESKY_PASSWORD }}
           text: ${{ matrix.post.text }}
           tags: ${{ matrix.post.tags }}
-          media: ${{ steps.cover.outputs.path }}
+          media: ./bluesky-covers/${{ matrix.post.image }}
           link-preview-url: ${{ matrix.post.url }}
       # Aggiorna il log solo se la pubblicazione precedente è riuscita; il rebase include
       # eventuali commit al branch fatti dal job Bridgy o da un post precedente della matrice.
