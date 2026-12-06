@@ -502,6 +502,54 @@ strong, b {
   list-style: none;
 }
 
+/* Webmentions */
+.webmentions {
+    margin: 24px 0;
+    color: var(--card-text-color-main);
+}
+
+.webmentions-title,
+.webmentions-group h3 {
+    color: var(--card-text-color-main);
+}
+
+.webmentions-group h3 {
+    margin: 16px 0 8px;
+    font-size: 1.8rem;
+}
+
+.webmentions-group ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.webmentions-group li,
+.webmentions-group p {
+    color: var(--card-text-color-secondary);
+}
+
+.webmentions-group a {
+    color: var(--accent-color);
+}
+
+.syndications {
+    margin: 24px 0;
+    color: var(--card-text-color-main);
+}
+
+.syndications ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.syndications a {
+    color: var(--accent-color);
+}
+
 /* Stile per il titolo dei commenti */
 .comments-title {
     color: var(--body-text-color);

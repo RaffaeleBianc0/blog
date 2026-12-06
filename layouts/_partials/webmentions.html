@@ -27,13 +27,22 @@
                 { kinds: ["in-reply-to", "mention-of"], key: "in-reply-to", label: "Risposte e menzioni" }
             ];
             const items = data.children || [];
+            const hasMentions = items.some(item =>
+                ["like-of", "repost-of", "in-reply-to", "mention-of"].includes(item["wm-property"])
+            );
+            if (hasMentions) {
+                const title = document.createElement("h2");
+                title.className = "webmentions-title section-title";
+                title.textContent = "Webmentions";
+                container.prepend(title);
+            }
             for (const { kinds, key, label } of groups) {
                 const mentions = items.filter(item => kinds.includes(item["wm-property"]));
                 if (!mentions.length) continue;
 
                 const group = container.querySelector(`[data-kind="${key}"]`);
                 if (!group) continue;
-                const heading = document.createElement("h2");
+                const heading = document.createElement("h3");
                 heading.textContent = label;
                 const list = document.createElement("ul");
                 for (const mention of mentions) {

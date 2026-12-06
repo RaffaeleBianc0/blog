@@ -26,13 +26,15 @@
 {{ define "main" }}
     {{ partial "article/article.html" . }}
 
-    {{ partial "webmentions.html" . }}
-
     {{ if .Params.links }}
         {{ partial "article/components/links" . }}
     {{ end }}
 
+    {{ partial "syndications.html" . }}
+
     {{ partial "article/components/related-content" . }}
+
+    {{ partial "webmentions.html" . }}
      
     {{ if and .Site.Params.comments.enabled (not (eq .Params.comments false)) }}
         {{ partial "comments" . }}

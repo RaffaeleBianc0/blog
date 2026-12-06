@@ -1,0 +1,18 @@
+{{- with .Params.syndication -}}
+    {{- $syndications := . -}}
+    {{- if not (reflect.IsSlice $syndications) -}}
+        {{- $syndications = slice $syndications -}}
+    {{- end -}}
+    {{- if $syndications }}
+<section class="syndications" aria-label="Syndications">
+    <h2 class="section-title">Syndications</h2>
+    <ul>
+        {{- range $url := $syndications }}
+            {{- $parsedURL := urls.Parse $url -}}
+            {{- $domain := strings.TrimPrefix "www." $parsedURL.Hostname -}}
+        <li><a class="u-syndication" rel="syndication" href="{{ $url | safeURL }}">{{ $domain }}</a></li>
+        {{- end }}
+    </ul>
+</section>
+    {{- end -}}
+{{- end -}}
