@@ -4,10 +4,8 @@
     {{ if $Page.Params.categories }}
     <header class="article-category">
         {{ range ($Page.GetTerms "categories") }}
-            {{ $color := partial "helper/color-from-str" .LinkTitle }}
-            {{ $BackgroundColor := default $color.BackgroundColor .Params.style.background }}
-            {{ $TextColor := default $color.TextColor .Params.style.color }}
-            <a class="p-category" href="{{ .RelPermalink }}" title="{{ .Description | plainify }}" style="background-color: {{ $BackgroundColor | safeCSS }}; color: {{ $TextColor | safeCSS }};">
+            {{ $BorderColor := .Params.style.background }}
+            <a class="p-category" href="{{ .RelPermalink }}" title="{{ .Description | plainify }}" style="border-left-color: {{ $BorderColor | safeCSS }}; filter:saturate(1.7);">
                 {{ .LinkTitle }}
             </a>
         {{ end }}

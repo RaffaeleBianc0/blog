@@ -4,5 +4,7 @@
 	],
 	"chat.tools.terminal.autoApprove": {
 		"hugo": true
-	}
+	},
+	"chat.autopilot.advanced.enabled": true,
+	"chat.permissions.default": "autopilot"
 }

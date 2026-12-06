@@ -365,6 +365,10 @@ footer.site-footer {
   color: #fff;
 }
 
+.homepage .article-list article.article--draft .article-category a {
+  color: var(--card-text-color-main);
+}
+
 .homepage .article-list article.article--draft .article-title,
 .homepage .article-list article.article--draft .article-title a {
   font-style: italic;

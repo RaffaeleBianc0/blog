@@ -127,7 +127,28 @@
     }
 }
 
-.article-category,
+.article-category {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+
+    a {
+        border: 1px solid var(--card-separator-color);
+        border-left-width: 6px;
+        background: var(--card-background);
+        box-shadow: var(--shadow-l1);
+        border-radius: var(--category-border-radius);
+        padding: 8px 20px;
+        color: var(--card-text-color-main);
+        font-size: 1.4rem;
+        transition: color 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+
+        &:hover {
+            box-shadow: var(--shadow-l2);
+        }
+    }
+}
+
 .article-tags {
     display: flex;
     gap: 10px;
