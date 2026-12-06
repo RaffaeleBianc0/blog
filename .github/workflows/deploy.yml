@@ -68,6 +68,7 @@ jobs:
           ' "$FEED_FILE")
 
           NEW_POSTS=0
+          POST_TITLES=()
 
           while IFS= read -r URL; do
             [ -n "$URL" ] || continue
@@ -95,6 +96,7 @@ jobs:
           class PageMetadata(HTMLParser):
               def __init__(self):
                   super().__init__()
+                  self.title = ""
                   self.description = ""
                   self.image = ""
 
@@ -102,7 +104,9 @@ jobs:
                   if tag.lower() != "meta":
                       return
                   attrs = dict(attrs)
-                  if attrs.get("name", "").lower() == "description":
+                  if attrs.get("property", "").lower() == "og:title":
+                      self.title = attrs.get("content", "").strip()
+                  elif attrs.get("name", "").lower() == "description":
                       self.description = attrs.get("content", "").strip()
                   elif attrs.get("property", "").lower() == "og:image":
                       self.image = attrs.get("content", "").strip()
@@ -111,14 +115,19 @@ jobs:
           with open(sys.argv[1], encoding="utf-8") as page:
               parser.feed(page.read())
 
-          values = (parser.description, parser.image)
+          values = (parser.title, parser.description, parser.image)
           print("\t".join(base64.b64encode(value.encode()).decode() for value in values))
           PY
             )
-            IFS=$'\t' read -r DESCRIPTION_BASE64 IMAGE_BASE64 <<< "$PAGE_METADATA"
+            IFS=$'\t' read -r TITLE_BASE64 DESCRIPTION_BASE64 IMAGE_BASE64 <<< "$PAGE_METADATA"
+            TITLE=$(printf '%s' "$TITLE_BASE64" | base64 --decode)
             DESCRIPTION=$(printf '%s' "$DESCRIPTION_BASE64" | base64 --decode)
             FEATURED_IMAGE_URL=$(printf '%s' "$IMAGE_BASE64" | base64 --decode)
 
+            if [ -z "$TITLE" ]; then
+              echo "Titolo del post non trovato nella pagina: $URL"
+              exit 1
+            fi
             if [ -z "$DESCRIPTION" ]; then
               echo "Descrizione del post non trovata nella pagina: $URL"
               exit 1
@@ -160,15 +169,18 @@ jobs:
             fi
 
             echo "$URL" >> "$SENT_FILE"
+            POST_TITLES+=("$TITLE")
             NEW_POSTS=$((NEW_POSTS + 1))
             sleep 3
           done <<< "$URLS"
 
           if [ "$NEW_POSTS" -gt 0 ]; then
+            COMMIT_TITLES=$(printf '%s; ' "${POST_TITLES[@]}")
+            COMMIT_TITLES=${COMMIT_TITLES%; }
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add "$SENT_FILE"
-            git commit -m "chore: update Bridgy syndication log [skip ci]"
+            git commit -m "chore: syndicate via Bridgy: ${COMMIT_TITLES} [skip ci]"
             git push origin "HEAD:${GITHUB_REF_NAME}"
           else
             echo "Nessun nuovo post da inviare a Bridgy."
@@ -256,6 +268,7 @@ jobs:
               posts.append({
                   "url": url,
                   "title": title,
+                  "text": f"{title}\n{url}",
                   "tags": ",".join(parser.categories),
                   "image": parser.image,
               })
@@ -299,14 +312,14 @@ jobs:
           COVER_PATH="bluesky-cover${COVER_SUFFIX}"
           curl --fail --silent --show-error --location --max-time 30 "$COVER_URL" --output "$COVER_PATH"
           echo "path=$COVER_PATH" >> "$GITHUB_OUTPUT"
-      # text= titolo, tags= categorie, media= copertina, link-preview-url= URL del post.
-      # L'action dà priorità alla copertina: non può mostrare insieme anche la card del link.
+      # Il testo contiene titolo e URL cliccabile; gli altri campi aggiungono categorie e copertina.
+      # L'action dà priorità alla copertina e non mostra insieme anche la card del link.
       - name: Publish post to Bluesky
         uses: myConsciousness/bluesky-post@v6
         with:
           identifier: ${{ secrets.BLUESKY_IDENTIFIER }}
           password: ${{ secrets.BLUESKY_PASSWORD }}
-          text: ${{ matrix.post.title }}
+          text: ${{ matrix.post.text }}
           tags: ${{ matrix.post.tags }}
           media: ${{ steps.cover.outputs.path }}
           link-preview-url: ${{ matrix.post.url }}
@@ -315,6 +328,7 @@ jobs:
       - name: Update sent post log
         env:
           POST_URL: ${{ matrix.post.url }}
+          POST_TITLE: ${{ matrix.post.title }}
         run: |
           set -euo pipefail
           git fetch origin "$GITHUB_REF_NAME"
@@ -323,5 +337,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           echo "$POST_URL" >> .bluesky-sent.txt
           git add .bluesky-sent.txt
-          git commit -m "chore: update Bluesky syndication log [skip ci]"
+          git commit -m "chore: syndicate via Bluesky: ${POST_TITLE} [skip ci]"
           git push origin "HEAD:${GITHUB_REF_NAME}"
