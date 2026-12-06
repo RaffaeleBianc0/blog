@@ -46,6 +46,32 @@
     font-size: 5.0rem;
 }
 
+.section-card--category {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    &::before {
+        content: "";
+        position: absolute;
+        z-index: 0;
+        inset: 0 0 0 auto;
+        width: 50%;
+        background: var(--category-image) center / cover no-repeat;
+        -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%);
+        mask-image: linear-gradient(to right, transparent 0%, #000 100%);
+    }
+
+    .section-details {
+        position: relative;
+        z-index: 1;
+    }
+}
+
+.category-post-list {
+    margin-top: var(--section-separation);
+}
+
 @media (max-width: 767px) {
   .article-page .main-article {
     background: var(--body-background);
