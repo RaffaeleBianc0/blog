@@ -7,6 +7,9 @@ categories:
   - "script"
   - "tecnologia"
 image: "images/wt.gif"
+syndication:
+  - "https://www.facebook.com/raffaelebianco/posts/pfbid02pfZ39c8bjcmwz1B5vaS5ooi2EhQxFyiNo239DofDVtXHXmHUdCRJ6CVvqAowsEfrl"
+  - "https://www.instagram.com/p/Dds8m35jSMq/"
 draft: false
 ---
 
