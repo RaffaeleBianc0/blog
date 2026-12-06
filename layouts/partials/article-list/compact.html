@@ -3,7 +3,7 @@
         <div class="article-details">
             <h2 class="article-title p-name">{{ .Title }}</h2>
 
-            {{- $description := .Params.description -}}
+            {{- $description := .Description -}}
             {{- $IsTerm := in .Kind "term" -}}
             {{- if $IsTerm -}}
                 {{- $description = $description | default (T "list.page" (len .Pages)) -}}

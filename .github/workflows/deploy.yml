@@ -85,11 +85,17 @@ jobs:
               exit 1
             fi
 
-            curl --fail --silent --show-error --location --request POST "https://brid.gy/micropub" \
+            if BRIDGY_RESPONSE=$(curl --fail-with-body --silent --show-error --location --request POST "https://brid.gy/micropub" \
               --header "Authorization: Bearer ${BRIDGY_TOKEN}" \
               --header "Content-Type: application/x-www-form-urlencoded" \
-              --data-urlencode "h=entry" \
-              --data-urlencode "url=${URL}"
+              --data-urlencode "d=h-entry" \
+              --data-urlencode "content=${URL}"); then
+              :
+            else
+              echo "Bridgy ha rifiutato la pubblicazione di $URL:"
+              printf '%s\n' "$BRIDGY_RESPONSE"
+              exit 1
+            fi
 
             echo "$URL" >> "$SENT_FILE"
             NEW_POSTS=$((NEW_POSTS + 1))

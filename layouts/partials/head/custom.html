@@ -6,6 +6,10 @@
     <link rel="me" href="{{ . | safeURL }}">
 {{- end -}}
 
+{{- $opts := dict "minify" hugo.IsProduction "params" (dict "codeblock" (dict "copy" (i18n "article.codeblock.copy") "copied" (i18n "article.codeblock.copied"))) -}}
+{{- $mainScript := resources.Get "ts/main.ts" | js.Build $opts | fingerprint -}}
+<link rel="preload" as="script" href="{{ $mainScript.RelPermalink }}" fetchpriority="high">
+
 {{ if not hugo.IsServer }}
 <script defer src="https://cloud.umami.is/script.js" data-website-id="cbdc4f19-dd25-44f1-a198-8b40b312f1f1"></script>
 {{ end }}
