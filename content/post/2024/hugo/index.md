@@ -154,6 +154,7 @@ Ecco l'elenco di quelle che ricordo di aver fatto, dalla più importante in giù
 * Aggiunta di statistiche nella pagina "/about".
 * Modifica all'ordine di caricamento dei componenti della pagina, in modo che il main menu venga caricato presto, e le immagini per ultime.
 * Tooltip su alcuni elementi dell'interfaccia, quando ci passi sopra col mouse.
+* Generazione di nuovi shortcodes Hugo (es. per creare un pulsante partendo da una immagine, o per rappresentare un {{< tasto "tasto" >}} della tastiera)
 * Modifiche minori sparse ovunque (font, dimensioni, bordi, colori, margini, davvero un po' di tutto).
 
 

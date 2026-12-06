@@ -152,6 +152,8 @@ input[type="reset"],
 
 /* Footer should use theme colors with reduced opacity */
 footer.site-footer {
+    padding-bottom: calc(var(--section-separation) + 4.2rem);
+
     .copyright,
     .powerby,
     .powerby a {
