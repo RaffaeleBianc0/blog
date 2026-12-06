@@ -40,7 +40,7 @@ La data di ultima modifica viene mostrata nelle card e nell'articolo quando Hugo
 
 ### H-card dell'autore
 
-Il partial `layouts/partials/h-card.html` è disponibile per comporre un profilo MF2 dell'autore usando i parametri `params.author` e `params.indieweb.rel_me`. **Non viene inserito automaticamente nelle card o negli articoli**, così da non mostrare la foto e i link sotto ogni contenuto. Può essere aggiunto intenzionalmente al template di una pagina profilo, ad esempio:
+Ogni articolo mostra un link autore compatto con `rel="author"` e le classi `p-author h-card`, usando `params.author.name` e `params.author.url`. Non vengono aggiunte foto o link social sotto ogni contenuto. Il partial `layouts/partials/h-card.html` resta disponibile per comporre un profilo MF2 più completo usando `params.author` e `params.indieweb.rel_me`; non è inserito automaticamente e può essere aggiunto intenzionalmente al template di una pagina profilo, ad esempio:
 
 ```go-html-template
 {{ partial "h-card.html" . }}

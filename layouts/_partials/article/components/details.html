@@ -35,13 +35,19 @@
     {{ $showDate := not $Page.Date.IsZero }}
     {{ $showLastmod := and (not $Page.Lastmod.IsZero) (ne $Page.Lastmod $Page.Date) }}
     {{ $showTime := or $showDate (or $showLastmod $showReadingTime) }}
+    {{ $showAuthor := and (not $IsList) $Page.Site.Params.author.name $Page.Site.Params.author.url }}
     {{ $showTranslations := $Page.IsTranslated }}
     {{ $showTags := and $Page.Site.Params.Article.List.ShowTags ($Page.GetTerms "tags") $IsList }}
 
-    {{ if or $showTime $showTranslations $showTags }}
+    {{ if or $showTime (or $showAuthor (or $showTranslations $showTags)) }}
     <footer class="article-meta">
-        {{ if $showTime }}
+        {{ if or $showTime $showAuthor }}
             <div class="inline-meta article-post-meta">
+                {{ if $showAuthor }}
+                    <span class="article-post-meta__item">
+                        <a rel="author" class="p-author h-card" href="{{ $Page.Site.Params.author.url | safeURL }}">{{ $Page.Site.Params.author.name }}</a>
+                    </span>
+                {{ end }}
                 {{ if $showDate }}
                     <span class="article-post-meta__item">
                         {{ partial "helper/icon" "date" }}

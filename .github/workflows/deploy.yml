@@ -7,6 +7,8 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     
     steps:
       - name: Checkout repository
@@ -31,3 +33,75 @@ jobs:
           local-dir: ./public/
           server-dir: ./blog/
           timeout: 120000
+      - name: Syndicate new posts to Mastodon via Bridgy
+        env:
+          BRIDGY_TOKEN: ${{ secrets.BRIDGY_MICROPUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          SENT_FILE=".bridgy-sent.txt"
+          FEED_FILE="public/index.xml"
+          touch "$SENT_FILE"
+
+          # Attende che l'hosting esponga i nuovi file caricati via FTP.
+          sleep 10
+
+          if [ ! -f "$FEED_FILE" ]; then
+            echo "Feed non trovato in $FEED_FILE"
+            exit 1
+          fi
+
+          # Hugo ordina il feed dal più recente al più vecchio: elaboriamo in ordine cronologico.
+          URLS=$(python3 -c '
+          import sys
+          import xml.etree.ElementTree as ET
+          items = ET.parse(sys.argv[1]).findall(".//item/link")
+          for item in reversed(items):
+              if item.text:
+                  print(item.text.strip())
+          ' "$FEED_FILE")
+
+          NEW_POSTS=0
+
+          while IFS= read -r URL; do
+            [ -n "$URL" ] || continue
+
+            if grep -Fxq -- "$URL" "$SENT_FILE"; then
+              continue
+            fi
+
+            echo "Nuovo post rilevato: $URL"
+
+            if ! HTTP_CODE=$(curl --silent --show-error --output /dev/null --write-out "%{http_code}" --max-time 30 "$URL"); then
+              echo "Pagina non raggiungibile, riproverò al prossimo run."
+              continue
+            fi
+            if [ "$HTTP_CODE" != "200" ]; then
+              echo "Pagina non ancora raggiungibile (HTTP $HTTP_CODE), riproverò al prossimo run."
+              continue
+            fi
+
+            if [ -z "$BRIDGY_TOKEN" ]; then
+              echo "Secret BRIDGY_MICROPUB_TOKEN non configurato."
+              exit 1
+            fi
+
+            curl --fail --silent --show-error --location --request POST "https://brid.gy/micropub" \
+              --header "Authorization: Bearer ${BRIDGY_TOKEN}" \
+              --header "Content-Type: application/x-www-form-urlencoded" \
+              --data-urlencode "h=entry" \
+              --data-urlencode "url=${URL}"
+
+            echo "$URL" >> "$SENT_FILE"
+            NEW_POSTS=$((NEW_POSTS + 1))
+            sleep 3
+          done <<< "$URLS"
+
+          if [ "$NEW_POSTS" -gt 0 ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add "$SENT_FILE"
+            git commit -m "chore: update Bridgy syndication log [skip ci]"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          else
+            echo "Nessun nuovo post da inviare a Bridgy."
+          fi

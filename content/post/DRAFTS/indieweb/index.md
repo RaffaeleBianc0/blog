@@ -27,6 +27,7 @@ Per rendere il sito parte della comunità IndieWeb:
 • Uso dei microformats
 • Integrazione di Webmention
 * Check di ogni passaggio tecnico su https://indiewebify.me
+* Configurazione di Brid.gy per backfeeding e POSSE.
 
 # Link
 https://indieweb.org  

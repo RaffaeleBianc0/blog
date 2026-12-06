@@ -12,7 +12,7 @@ draft: false
 ---
 
 # TL;DR
-Excursus amarcord su come visualizzo in realtime l'uso di risorse mentre lavoro al PC, da Win95 fino ad oggi.
+Excursus amarcord su come visualizzo in realtime l'uso di risorse mentre lavoro al PC, da Win95 fino ad oggi, che uso [TrafficMonitor](#trafficmonitor).
 
 
 
