@@ -39,7 +39,7 @@ Ogni pagina articolo include automaticamente:
 
 ### H-card dell'autore
 
-Ogni articolo mostra un link autore compatto con `rel="author"` e le classi `p-author h-card`, usando `params.author.name` e `params.author.url`. Non vengono aggiunte foto o link social sotto ogni contenuto. Il partial `layouts/partials/h-card.html` resta disponibile per comporre un profilo MF2 più completo usando `params.author` e `params.indieweb.rel_me`; non è inserito automaticamente e può essere aggiunto intenzionalmente al template di una pagina profilo, ad esempio:
+Ogni articolo mostra un link autore compatto con `rel="author"` e le classi `p-author h-card`, usando `params.author.name` e `params.author.url`. Non vengono aggiunte foto o link social sotto ogni contenuto. Il partial `layouts/_partials/h-card.html` resta disponibile per comporre un profilo MF2 più completo usando `params.author` e `params.indieweb.rel_me`; non è inserito automaticamente e può essere aggiunto intenzionalmente al template di una pagina profilo, ad esempio:
 
 ```go-html-template
 {{ partial "h-card.html" . }}

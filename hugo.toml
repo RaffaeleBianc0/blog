@@ -29,7 +29,8 @@ params.sidebar.subtitle = "Blog di Raffaele Bianco."
 post = "/p/:slug/"
 page = "/:slug/"
 
-# [frontmatter]
+[frontmatter]
+lastmod = ["lastmod", ":default"]
 # lastmod = ["lastmod", ":git", ":fileModTime", ":default"]
 
 [outputs]
@@ -117,7 +118,7 @@ favicon = "img/favicon.ico" # sotto la cartella /assets
 # - https://giscus.app/it integrato con Github
 # - Ulteriori provider: https://cloudcannon.com/jamstack-ecosystem/commenting/
   [params.comments]
-  enabled = true
+  enabled = false
   provider = "giscus"
 
     [params.comments.disqusjs]
