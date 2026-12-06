@@ -63,6 +63,8 @@ favicon = "img/favicon.ico" # sotto la cartella /assets
     "https://facebook.com/RaffaeleBianco",
     "https://instagram.com/RaffaeleBianc0",
     "https://linkedin.com/in/RaffaeleBianco",
+    "https://mastodon.uno/@raffaelebianco",
+    "https://bsky.app/profile/raffaelebianco.bsky.social",
   ]
 
   [params.footer]
@@ -253,43 +255,57 @@ content.enabled = true
 identifier = "github"
 name = "GitHub"
 url = "https://github.com/RaffaeleBianc0"
-weight = 111
+weight = 1
 params.icon = "brand-github"
 
 [[menu.social]]
 identifier = "youtube"
 name = "YouTube"
 url = "https://youtube.com/RaffaeleBianco"
-weight = 222
+weight = 4
 params.icon = "brand-youtube"
 
-# [[menu.social]]
-# identifier = "ytmusic"
-# name = "YouTube Music"
-# url = "https://music.youtube.com/channel/UCMwsz2fHAaRfeoezKfp0I0g"
-# weight = 333
-# params.icon = "youtube-music"
+[[menu.social]]
+identifier = "ytmusic"
+name = "YouTube Music"
+url = "https://music.youtube.com/channel/UCMwsz2fHAaRfeoezKfp0I0g"
+weight = 5
+params.icon = "youtube-music"
 
 [[menu.social]]
 identifier = "facebook"
 name = "Facebook"
 url = "https://facebook.com/RaffaeleBianco"
 params.icon = "brand-facebook"
-weight = 444
+weight = 6
 
 [[menu.social]]
 identifier = "instagram"
 name = "Instagram"
 url = "https://instagram.com/RaffaeleBianc0"
-weight = 555
+weight = 7
 params.icon = "brand-instagram"
 
 [[menu.social]]
 identifier = "linkedin"
 name = "Linkedin"
 url = "https://linkedin.com/in/RaffaeleBianco"
-weight = 666
+weight = 8
 params.icon = "brand-linkedin"
+
+[[menu.social]]
+identifier = "mastodon"
+name = "Mastodon"
+url = "https://mastodon.uno/@raffaelebianco"
+weight = 2
+params.icon = "brand-mastodon"
+
+[[menu.social]]
+identifier = "bluesky"
+name = "Bluesky"
+url = "https://bsky.app/profile/raffaelebianco.bsky.social"
+weight = 3
+params.icon = "brand-bluesky"
 
 
 

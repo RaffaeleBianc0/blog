@@ -746,6 +746,34 @@ strong, b {
     stroke: var(--menu-item-hover-color);
 }
 
+.menu-social {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 10px 0;
+    flex-wrap: nowrap;
+    gap: 0;
+}
+
+.menu-social li {
+    display: flex;
+    flex: 1 1 0;
+    min-width: 0;
+    justify-content: center;
+}
+
+.menu-social li a {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+
+.menu-social svg {
+    width: 100%;
+    max-width: 32px;
+    height: auto;
+    aspect-ratio: 1;
+}
+
 // Personalizzazione shortcode "tasto":
 kbd {
     background-color: #eee;
