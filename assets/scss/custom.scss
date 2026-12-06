@@ -188,6 +188,67 @@ input[type="reset"],
     border-radius: 3px;
 }
 
+.donation-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.donation-container .donation-btn,
+.paypal-btn.donation-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-sizing: border-box;
+    height: 44px;
+    min-width: 180px;
+    padding: 0 18px;
+    border: 0;
+    border-radius: 3px !important;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 44px;
+    text-decoration: none !important;
+    white-space: nowrap;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: background-color 180ms ease, box-shadow 180ms ease, color 180ms ease;
+}
+
+.donation-container .kofi-btn,
+.kofi-btn.donation-btn {
+    background-color: #72a4f2 !important;
+    color: #ffffff !important;
+}
+
+.donation-container .kofi-btn:hover,
+.donation-container .kofi-btn:focus-visible,
+.kofi-btn.donation-btn:hover,
+.kofi-btn.donation-btn:focus-visible {
+    background-color: #5c91d9 !important;
+    color: #ffffff !important;
+    border-radius: 3px !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.14);
+}
+
+.donation-container .paypal-btn,
+.paypal-btn.donation-btn {
+    background-color: #0070ba !important;
+    color: #ffffff !important;
+}
+
+.donation-container .paypal-btn:hover,
+.donation-container .paypal-btn:focus-visible,
+.paypal-btn.donation-btn:hover,
+.paypal-btn.donation-btn:focus-visible {
+    background-color: #005ea6 !important;
+    color: #ffffff !important;
+    border-radius: 3px !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.14);
+}
+
 #back-to-top button,
 .toc-btn button,
 .mermaid-toolbar button,
