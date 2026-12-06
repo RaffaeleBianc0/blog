@@ -7,7 +7,7 @@
             {{ $color := partial "helper/color-from-str" .LinkTitle }}
             {{ $BackgroundColor := default $color.BackgroundColor .Params.style.background }}
             {{ $TextColor := default $color.TextColor .Params.style.color }}
-            <a class="p-category" href="{{ .RelPermalink }}" style="background-color: {{ $BackgroundColor | safeCSS }}; color: {{ $TextColor | safeCSS }};">
+            <a class="p-category" href="{{ .RelPermalink }}" title="{{ .Description | plainify }}" style="background-color: {{ $BackgroundColor | safeCSS }}; color: {{ $TextColor | safeCSS }};">
                 {{ .LinkTitle }}
             </a>
         {{ end }}
@@ -35,23 +35,17 @@
     {{ $showDate := not $Page.Date.IsZero }}
     {{ $showLastmod := and (not $Page.Lastmod.IsZero) (ne $Page.Lastmod $Page.Date) }}
     {{ $showTime := or $showDate (or $showLastmod $showReadingTime) }}
-    {{ $showAuthor := and (not $IsList) $Page.Site.Params.author.name $Page.Site.Params.author.url }}
     {{ $showTranslations := $Page.IsTranslated }}
     {{ $showTags := and $Page.Site.Params.Article.List.ShowTags ($Page.GetTerms "tags") $IsList }}
 
-    {{ if or $showTime (or $showAuthor (or $showTranslations $showTags)) }}
+    {{ if or $showTime (or $showTranslations $showTags) }}
     <footer class="article-meta">
-        {{ if or $showTime $showAuthor }}
+        {{ if $showTime }}
             <div class="inline-meta article-post-meta">
-                {{ if $showAuthor }}
-                    <span class="article-post-meta__item">
-                        <a rel="author" class="p-author h-card" href="{{ $Page.Site.Params.author.url | safeURL }}">{{ $Page.Site.Params.author.name }}</a>
-                    </span>
-                {{ end }}
                 {{ if $showDate }}
                     <span class="article-post-meta__item">
                         {{ partial "helper/icon" "date" }}
-                        <time class="article-time--published dt-published" datetime="{{ $Page.Date.Format "2006-01-02T15:04:05-07:00" | safeHTMLAttr }}">
+                        <time class="article-time--published dt-published" datetime="{{ $Page.Date.Format "2006-01-02T15:04:05-07:00" | safeHTMLAttr }}" title="Data di creazione: {{ $Page.Date | time.Format $Page.Site.Params.dateFormat.published }}">
                             {{- $Page.Date | time.Format $Page.Site.Params.dateFormat.published -}}
                         </time>
                     </span>
@@ -60,17 +54,18 @@
                 {{ if $showLastmod }}
                     <span class="article-post-meta__item">
                         {{ partial "helper/icon" "refresh" }}
-                        <time class="article-time--lastmod dt-updated" datetime="{{ $Page.Lastmod.Format "2006-01-02T15:04:05-07:00" | safeHTMLAttr }}" title="Ultima modifica" aria-label="Ultima modifica">
+                        <time class="article-time--lastmod dt-updated" datetime="{{ $Page.Lastmod.Format "2006-01-02T15:04:05-07:00" | safeHTMLAttr }}" title="Ultima modifica: {{ $Page.Lastmod | time.Format $Page.Site.Params.dateFormat.published }}" aria-label="Ultima modifica">
                             {{- $Page.Lastmod | time.Format $Page.Site.Params.dateFormat.published -}}
                         </time>
                     </span>
                 {{ end }}
 
                 {{ if $showReadingTime }}
+                    {{ $readingTime := T "article.readingTime" $Page.ReadingTime }}
                     <span class="article-post-meta__item">
                         {{ partial "helper/icon" "clock" }}
-                        <time class="article-time--reading">
-                            {{ T "article.readingTime" $Page.ReadingTime }}
+                        <time class="article-time--reading" title="Tempo di lettura stimato: {{ $readingTime }}">
+                            {{ $readingTime }}
                         </time>
                     </span>
                 {{ end }}

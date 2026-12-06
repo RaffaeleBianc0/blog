@@ -51,11 +51,16 @@
             {{ end }}
         {{ end }}
         {{ with .Params.syndication }}
-            {{ if reflect.IsSlice . }}
-                {{ range . }}<a class="u-syndication" rel="syndication" href="{{ . | safeURL }}">Syndication</a>{{ end }}
-            {{ else }}
-                <a class="u-syndication" rel="syndication" href="{{ . | safeURL }}">Syndication</a>
+            {{ $syndications := . }}
+            {{ if not (reflect.IsSlice $syndications) }}
+                {{ $syndications = slice $syndications }}
             {{ end }}
+            {{ range $index, $url := $syndications }}
+                {{- if gt $index 0 }} | {{ end -}}
+                {{- $parsedURL := urls.Parse $url -}}
+                {{- $domain := strings.TrimPrefix "www." $parsedURL.Hostname -}}
+                <a class="u-syndication" rel="syndication" href="{{ $url | safeURL }}">Syndication su {{ $domain }}</a>
+            {{- end -}}
         {{ end }}
     </footer>
 

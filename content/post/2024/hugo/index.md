@@ -146,17 +146,19 @@ Cercando il modo di avere la ToC anche nella versione mobile del blog (che di de
 
 Mi sono anche fatto aiutare parecchio da **Copilot integrato in VS Code** per fare una tonnellata di modifiche strutturali che, senza una AI di supporto, non sarei mai stato capace di fare in tempi ragionevoli.  
 Ecco l'elenco di quelle che ricordo di aver fatto, dalla più importante in giù:
-* Implementazione dei Microformats2 per l'IndieWeb (RelMeAuth e Webmention).
+* Implementazione dei Microformats2 per l'IndieWeb (RelMeAuth, Webmention, syndication, ...).
 * Miglioramento della GitHub Action in modo che, oltre a compilare e pubblicare questo sito nel mio spazio FTP, generi anche i post per i nuovi contenuti sul mio account Mastodon tramite [Brid.gy](https://brid.gy).
 * Aggiunta del pulsante "ToC" in basso a destra mentre scorri un post.
 * Modifica comportamento widget "Archivi" nella pagina "Blog", in modo che su computer occupi tutto lo spazio verticale disponibile in modo responsive.
 * Modifiche estetiche alla pagina "Archivi" (box quadrati, descrizione e metadati dell'articolo nelle card).
 * Aggiunta di statistiche nella pagina "/about".
 * Modifica all'ordine di caricamento dei componenti della pagina, in modo che il main menu venga caricato presto, e le immagini per ultime.
+* Tooltip su alcuni elementi dell'interfaccia, quando ci passi sopra col mouse.
 * Modifiche minori sparse ovunque (font, dimensioni, bordi, colori, margini, davvero un po' di tutto).
 
 
-Per inciso, vedere come l'AI ha analizzato l'intero progetto Hugo e ha applicato le modifiche dove necessario, tutto direttamente in VS Code, mi ha lasciato senza parole. E ripercorrere le modifiche che ha fatto mi ha insegnato molto su come funziona Hugo.
+Per inciso, vedere come l'AI studia la richiesta cercando documentazione online, interagisce con l'intero progetto Hugo applicando le modifiche nei file corretti, e le testa in autonomia aprendo un browser, tutto direttamente in VS Code, mi ha lasciato senza parole.  
+E studiare la descrizione e il codice delle modifiche dopo che le ha fatte mi ha insegnato molto su come funziona Hugo.
 
 
 
