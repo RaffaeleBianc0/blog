@@ -118,8 +118,12 @@ favicon = "img/favicon.ico" # sotto la cartella /assets
 # - https://giscus.app/it integrato con Github
 # - Ulteriori provider: https://cloudcannon.com/jamstack-ecosystem/commenting/
   [params.comments]
-  enabled = false
-  provider = "giscus"
+  enabled = true
+  provider = "echothread"
+
+    [params.comments.echothread]
+    shortname = "raffaelebianco"
+    apiKey = "-jBPmtZwpNtuoQvKNi5V_QsmqlmKZ1zci68Xrn8Xmek"
 
     [params.comments.disqusjs]
     shortname = []
