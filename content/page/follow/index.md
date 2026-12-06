@@ -2,7 +2,7 @@
 title: "/follow"
 description: "Ricevi un avviso quando pubblico qualcosa"
 date: "2026-12-06"
-# slug: ""
+slug: "follow"
 aliases:
   - mailinglist
   - followme
@@ -13,7 +13,8 @@ menu:
     weight: 20
     params:
       icon: rss
-draft: true
+comments: true
+draft: false
 ---
 
 

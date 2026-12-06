@@ -3,6 +3,7 @@ title: "/support"
 description: 
 date: '2026-08-28'
 lastmod: '2026-10-04'
+slug: "support"
 aliases:
   - coffee
   - grazie
@@ -11,6 +12,7 @@ aliases:
   - pay
   - tip
   - tipjar
+comments: true
 menu:
     main: 
         weight: 50
