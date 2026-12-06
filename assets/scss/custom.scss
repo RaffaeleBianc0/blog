@@ -42,6 +42,12 @@
     font-size: 5.0rem;
 }
 
+/* Nei post e nelle pagine la colonna centrale usa lo sfondo del sito */
+.article-page .main-article {
+    background: var(--body-background);
+    box-shadow: none;
+}
+
 .section-card .section-term {
     font-size: 5.0rem;
 }
