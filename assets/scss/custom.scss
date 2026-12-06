@@ -646,9 +646,14 @@ kbd {
 }
 
 .search-modal {
+    position: fixed;
+    top: 25%;
+    left: 50%;
+    margin: 0;
+    transform: translate(-50%, -50%);
     width: min(72rem, calc(100vw - 3.2rem));
     max-width: none;
-    max-height: min(80vh, 80rem);
+    max-height: min(45vh, 80rem);
     padding: clamp(2rem, 4vw, 4rem);
     overflow-y: auto;
     border: 0;
@@ -677,6 +682,14 @@ kbd {
         form {
             margin: 0;
         }
+    }
+
+    [data-scheme="light"] & {
+        box-shadow: var(--shadow-l2), 0 0 2.4rem rgba(255, 255, 255, 0.9), 0 0 3.2rem rgba(44, 62, 80, 0.22);
+    }
+
+    [data-scheme="dark"] & {
+        box-shadow: var(--shadow-l2), 0 0 2.4rem rgba(255, 255, 255, 0.32), 0 0 3.2rem rgba(255, 255, 255, 0.12);
     }
 
     .search-modal__close {
