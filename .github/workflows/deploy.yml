@@ -11,19 +11,23 @@ jobs:
       contents: write
     
     steps:
+      # Scarica il sito sorgente e i submoduli; la cronologia completa serve per aggiornare i log.
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
           submodules: true
           fetch-depth: 0
+      # Installa Hugo Extended e Dart Sass, necessari per compilare il tema.
       - name: Setup Hugo + dartsass
         uses: peaceiris/actions-hugo@v3 # .2.1
         with:
           hugo-version: 'latest'
           extended: true
           dart-sass-version: '1.108.2' # specifica una versione fissa major.minor.patch
+      # Genera il sito statico nella cartella public/.
       - name: Build
         run: hugo --minify --logLevel info --templateMetrics
+      # Pubblica i file generati sul server FTP.
       - name: FTP Deploy
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
@@ -33,6 +37,7 @@ jobs:
           local-dir: ./public/
           server-dir: ./blog/
           timeout: 120000
+      # Invia a Bridgy i post non ancora registrati in .bridgy-sent.txt.
       - name: Syndicate new posts to Mastodon via Bridgy
         env:
           BRIDGY_TOKEN: ${{ secrets.BRIDGY_MICROPUB_TOKEN }}
@@ -168,3 +173,155 @@ jobs:
           else
             echo "Nessun nuovo post da inviare a Bridgy."
           fi
+  # Parte dopo il deploy: il feed e le pagine del sito sono così già aggiornati online.
+  prepare-bluesky:
+    needs: deploy
+    runs-on: ubuntu-latest
+    outputs:
+      posts: ${{ steps.posts.outputs.posts }}
+    steps:
+      # Legge il log dal repository per distinguere i post già inviati.
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      # Prepara una matrice con metadati e copertina per ogni post ancora da pubblicare.
+      - name: Find new posts for Bluesky
+        id: posts
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json
+          import os
+          import urllib.request
+          import uuid
+          import xml.etree.ElementTree as ET
+          from html.parser import HTMLParser
+
+          # Il feed è ordinato dal più recente: l'elaborazione procede dal più vecchio.
+          feed_url = "https://www.RaffaeleBianco.it/blog/index.xml"
+          with urllib.request.urlopen(feed_url, timeout=30) as response:
+              feed = ET.parse(response)
+
+          # L'assenza del file equivale a un log vuoto; in questo repository è già inizializzato.
+          try:
+              with open(".bluesky-sent.txt", encoding="utf-8") as sent_file:
+                  sent_urls = {line.strip() for line in sent_file if line.strip()}
+          except FileNotFoundError:
+              sent_urls = set()
+
+          # Ricava la copertina Open Graph e le categorie dai metadati HTML della pagina.
+          class PostMetadata(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.image = ""
+                  self.categories = []
+
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  if tag.lower() == "meta" and attrs.get("property", "").lower() == "og:image":
+                      self.image = attrs.get("content", "").strip()
+                  elif tag.lower() == "a" and "p-category" in attrs.get("class", "").split():
+                      self._reading_category = True
+                      self._category = []
+
+              def handle_data(self, data):
+                  if getattr(self, "_reading_category", False):
+                      self._category.append(data)
+
+              def handle_endtag(self, tag):
+                  if tag.lower() == "a" and getattr(self, "_reading_category", False):
+                      category = "".join(self._category).strip()
+                      if category:
+                          self.categories.append(category)
+                      self._reading_category = False
+
+          # Per ogni URL non presente nel log crea i dati richiesti dall'action Bluesky.
+          items = list(reversed(feed.findall(".//item")))
+          posts = []
+          for item in items:
+              url = (item.findtext("link") or "").strip()
+              title = (item.findtext("title") or "").strip()
+              if not url or url in sent_urls:
+                  continue
+
+              request = urllib.request.Request(url, headers={"User-Agent": "GitHub Actions"})
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  parser = PostMetadata()
+                  parser.feed(response.read().decode("utf-8"))
+
+              if not parser.image:
+                  raise RuntimeError(f"Immagine di copertina non trovata nella pagina: {url}")
+              if not parser.categories:
+                  raise RuntimeError(f"Categorie non trovate nella pagina: {url}")
+
+              posts.append({
+                  "url": url,
+                  "title": title,
+                  "tags": ",".join(parser.categories),
+                  "image": parser.image,
+              })
+
+          # L'output alimenta la matrice del job successivo; [] significa che non c'è nulla da inviare.
+          delimiter = f"POSTS_{uuid.uuid4().hex}"
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write(f"posts<<{delimiter}\n{json.dumps(posts, ensure_ascii=False)}\n{delimiter}\n")
+          print(f"Post nuovi da pubblicare su Bluesky: {len(posts)}")
+          PY
+  # Pubblica i post in sequenza: ogni URL viene registrato solo dopo il successo dell'action.
+  publish-bluesky:
+    needs: prepare-bluesky
+    # Una matrice vuota non genera un job e non richiede credenziali Bluesky.
+    if: needs.prepare-bluesky.outputs.posts != '[]'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    strategy:
+      max-parallel: 1
+      matrix:
+        post: ${{ fromJson(needs.prepare-bluesky.outputs.posts) }}
+    steps:
+      # Serve la working directory per salvare la copertina e aggiornare il log.
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      # L'action richiede un file locale; conserva l'estensione per il riconoscimento del formato.
+      - name: Download cover image
+        id: cover
+        env:
+          COVER_URL: ${{ matrix.post.image }}
+        run: |
+          set -euo pipefail
+          COVER_SUFFIX=$(python3 -c 'from pathlib import PurePosixPath; from urllib.parse import urlparse; print(PurePosixPath(urlparse(__import__("os").environ["COVER_URL"]).path).suffix.lower())')
+          case "$COVER_SUFFIX" in
+            .jpg|.jpeg|.png|.gif|.webp) ;;
+            *) echo "Estensione immagine non supportata: $COVER_SUFFIX"; exit 1 ;;
+          esac
+          COVER_PATH="bluesky-cover${COVER_SUFFIX}"
+          curl --fail --silent --show-error --location --max-time 30 "$COVER_URL" --output "$COVER_PATH"
+          echo "path=$COVER_PATH" >> "$GITHUB_OUTPUT"
+      # text= titolo, tags= categorie, media= copertina, link-preview-url= URL del post.
+      # L'action dà priorità alla copertina: non può mostrare insieme anche la card del link.
+      - name: Publish post to Bluesky
+        uses: myConsciousness/bluesky-post@v6
+        with:
+          identifier: ${{ secrets.BLUESKY_IDENTIFIER }}
+          password: ${{ secrets.BLUESKY_PASSWORD }}
+          text: ${{ matrix.post.title }}
+          tags: ${{ matrix.post.tags }}
+          media: ${{ steps.cover.outputs.path }}
+          link-preview-url: ${{ matrix.post.url }}
+      # Aggiorna il log solo se la pubblicazione precedente è riuscita; il rebase include
+      # eventuali commit al branch fatti dal job Bridgy o da un post precedente della matrice.
+      - name: Update sent post log
+        env:
+          POST_URL: ${{ matrix.post.url }}
+        run: |
+          set -euo pipefail
+          git fetch origin "$GITHUB_REF_NAME"
+          git rebase "origin/$GITHUB_REF_NAME"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          echo "$POST_URL" >> .bluesky-sent.txt
+          git add .bluesky-sent.txt
+          git commit -m "chore: update Bluesky syndication log [skip ci]"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
