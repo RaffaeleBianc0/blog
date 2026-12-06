@@ -101,10 +101,15 @@
                 {{ end }}
 
                 {{ if (default false .Site.Params.colorScheme.toggle) }}
-                <li id="dark-mode-toggle">
+                <li id="dark-mode-toggle" aria-label="{{ T "darkMode" }}">
+                    <span class="color-scheme-icon color-scheme-icon--light" aria-hidden="true">
+                        {{ partial "helper/icon" "sun" }}
+                    </span>
                     {{ partial "helper/icon" "toggle-left" }}
                     {{ partial "helper/icon" "toggle-right" }}
-                    <span>{{ T "darkMode" }}</span>
+                    <span class="color-scheme-icon color-scheme-icon--dark" aria-hidden="true">
+                        {{ partial "helper/icon" "moon" }}
+                    </span>
                 </li>
                 {{ end }}
             </ol>

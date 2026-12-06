@@ -14,7 +14,7 @@ menu:
   main:
     weight: 40
     params:
-      icon: "info-circle"
+      icon: "clock"
 draft: false
 ---
 

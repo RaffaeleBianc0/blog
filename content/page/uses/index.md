@@ -9,7 +9,7 @@ menu:
   main:
     weight: 60
     params:
-      icon: info-circle
+      icon: device-desktop
 draft: true
 ---
 

@@ -14,7 +14,7 @@ menu:
   main:
     weight: 30
     params:
-      icon: "info-circle"
+      icon: "heart"
 draft: true
 ---
 

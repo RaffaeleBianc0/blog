@@ -157,6 +157,7 @@ Ecco l'elenco di quelle che ricordo di aver fatto, dalla più importante in giù
 * Tooltip su alcuni elementi dell'interfaccia, quando ci passi sopra col mouse.
 * Generazione di nuovi shortcodes Hugo (es. per creare un pulsante partendo da una immagine, o per rappresentare un {{< tasto "tasto" >}} della tastiera).
 * Popup di ricerca creato da zero, con stile aderente a quello della pagina.
+* Generazione di nuove icone SVG per il main menu, semplicemente chiedendo "genera icone appropriate per ciascuna voce del menu".
 * Modifiche minori sparse ovunque (font, dimensioni, bordi, colori, margini, davvero un po' di tutto).
 
 

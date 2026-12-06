@@ -12,7 +12,7 @@ menu:
   main:
     weight: 20
     params:
-      icon: info-circle
+      icon: rss
 draft: true
 ---
 
