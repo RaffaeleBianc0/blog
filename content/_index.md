@@ -1,7 +1,7 @@
 ---
 menu:
     main:
-        name: Blog
+        name: "blog"
         weight: -900
         params:
             icon: bubble

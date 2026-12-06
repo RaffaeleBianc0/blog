@@ -241,13 +241,13 @@ content.enabled = true
 # params.icon = "home"
 # params.newTab = false
 
-[[menu.main]]
-name = 'RSS'
-url = '/index.xml'
-weight = 99
-identifier = "rss"
-params.icon = "rss"
-params.newTab = true
+# [[menu.main]]
+# name = 'RSS'
+# url = '/index.xml'
+# weight = 99
+# identifier = "rss"
+# params.icon = "rss"
+# params.newTab = true
 
 [[menu.social]]
 identifier = "github"

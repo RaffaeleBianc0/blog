@@ -1,0 +1,28 @@
+{{- $image := .Get "image" -}}
+{{- $link := .Get "link" -}}
+{{- $target := .Get "target" -}}
+{{- if not $image -}}
+  {{- errorf "bottone-img: parametro image obbligatorio in %s" .Position -}}
+{{- end -}}
+{{- if not $link -}}
+  {{- errorf "bottone-img: parametro link obbligatorio in %s" .Position -}}
+{{- end -}}
+{{- if and $target (ne $target "_blank") -}}
+  {{- errorf "bottone-img: target supportato: _blank in %s" .Position -}}
+{{- end -}}
+{{- $parsedImage := urls.Parse $image -}}
+{{- $extension := strings.ToLower (path.Ext $parsedImage.Path) -}}
+{{- if not (in (slice ".jpg" ".png" ".webp" ".gif") $extension) -}}
+  {{- errorf "bottone-img: formato immagine non supportato (%s) in %s" $extension .Position -}}
+{{- end -}}
+{{- $imageURL := $image -}}
+{{- with .Page.Resources.GetMatch $image -}}
+  {{- $imageURL = .RelPermalink -}}
+{{- else -}}
+  {{- if not $parsedImage.IsAbs -}}
+    {{- $imageURL = $imageURL | relURL -}}
+  {{- end -}}
+{{- end -}}
+<a href="{{ $link }}"{{ with $target }} target="{{ . }}" rel="noopener noreferrer"{{ end }} style="display: inline-block; max-width: 100%; line-height: 0;">
+  <img src="{{ $imageURL }}" alt="{{ .Get "alt" }}" style="display: block; max-width: 100%; height: auto;">
+</a>

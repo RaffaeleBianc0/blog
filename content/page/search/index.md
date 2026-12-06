@@ -1,5 +1,5 @@
 ---
-title: "Cerca"
+title: "cerca"
 slug: "search"
 layout: "search"
 outputs:
@@ -7,7 +7,7 @@ outputs:
     - json
 menu:
     main:
-        weight: -20
+        weight: -700
         params: 
             icon: search
 ---

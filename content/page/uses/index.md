@@ -7,7 +7,7 @@ aliases:
   - colophon
 menu:
   main:
-    weight: 50
+    weight: 60
     params:
       icon: info-circle
 draft: true

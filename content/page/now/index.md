@@ -12,7 +12,7 @@ outputs:
   - html # override rispetto al default, in questo modo questa pagina non finisce nel feed rss
 menu:
   main:
-    weight: 20
+    weight: 40
     params:
       icon: "info-circle"
 draft: false

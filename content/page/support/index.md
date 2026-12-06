@@ -1,20 +1,19 @@
 ---
-title: Grazie
+title: "/support"
 description: 
 date: '2026-08-28'
 lastmod: '2026-10-04'
 aliases:
   - coffee
-  - support
+  - grazie
   - supportme
   - thanks
-  - grazie
   - pay
   - tip
   - tipjar
 menu:
     main: 
-        weight: -70
+        weight: 50
         params:
             icon: mug
 ---
