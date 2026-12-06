@@ -11,9 +11,10 @@ Hugo genera i microformati durante la compilazione. Non occorre aggiungere class
 - Le liste e la homepage sono marcate come `h-feed`.
 - Ogni card è un `h-entry` con titolo (`p-name`), URL (`u-url`), data di pubblicazione (`dt-published`) e riepilogo (`p-summary`).
 - Gli articoli sono marcati come `h-entry`; il titolo, il contenuto, le categorie e le date usano rispettivamente proprietà come `p-name`, `e-content`, `p-category`, `dt-published` e, quando diversa dalla data di pubblicazione, `dt-updated`.
-- Le categorie continuano a comparire una volta sopra il titolo della card. Non vengono replicate sotto la card.
 
 Il riepilogo della card usa il campo `description` se presente; altrimenti Hugo ricava un estratto dal contenuto.
+
+
 
 ### Link di identificazione e feed
 
@@ -25,6 +26,8 @@ Nell'`<head>` di ogni pagina vengono generati:
 
 I link social configurati nel menu del tema mantengono inoltre `rel="me"`.
 
+
+
 ### Webmention sugli articoli
 
 Ogni pagina articolo include automaticamente:
@@ -32,11 +35,7 @@ Ogni pagina articolo include automaticamente:
 - il caricamento lato browser delle menzioni ricevute per il permalink corrente, tramite l'API di webmention.io; le menzioni sono raggruppate per like, repost e risposte/menzioni;
 - i link che dichiarano gli endpoint Webmention e Pingback, come descritto sopra.
 
-Non è presente un form pubblico per inviare Webmention. Il blog è statico e non può applicare rate limiting lato server; l'invio viene quindi lasciato a un client fidato o a un servizio esterno con controlli adeguati.
 
-### Data di ultima modifica
-
-La data di ultima modifica viene mostrata nelle card e nell'articolo quando Hugo rileva una modifica distinta dalla data di pubblicazione. La configurazione del progetto considera i valori `lastmod`, le informazioni Git, la data di modifica del file e la data predefinita, in quest'ordine.
 
 ### H-card dell'autore
 
@@ -45,6 +44,8 @@ Ogni articolo mostra un link autore compatto con `rel="author"` e le classi `p-a
 ```go-html-template
 {{ partial "h-card.html" . }}
 ```
+
+
 
 ## 2. Cose di cui devo preoccuparmi
 
@@ -78,9 +79,13 @@ rel_me = [
 - `photo` è un'immagine sotto `assets/`; il valore d'esempio punta a `assets/img/avatar.png`.
 - `locality` e `country` sono facoltativi. L'h-card diventa visibile solo se viene inclusa esplicitamente in un template.
 
+
+
 ### Campi facoltativi del front matter
 
-Per i post ordinari non è necessario compilare campi IndieWeb aggiuntivi. Aggiungere solo quello o quelli adatti al significato del post. I valori possono essere un URL singolo oppure una lista di URL.
+Per i post ordinari non è necessario compilare campi IndieWeb aggiuntivi.  
+Aggiungere solo quello o quelli adatti al significato del post.  
+I valori possono essere un URL singolo oppure una lista di URL.
 
 #### Risposta a un contenuto
 
@@ -144,6 +149,8 @@ lastmod: "2026-12-05"
 
 La data viene mostrata solo se diversa dalla data di pubblicazione.
 
+
+
 ### Uso delle Webmention
 
 #### Ricevere menzioni
@@ -154,9 +161,15 @@ La data viene mostrata solo se diversa dalla data di pubblicazione.
 
 La visualizzazione richiede una connessione del browser all'API di webmention.io. Se non ci sono menzioni, non vengono mostrati gruppi vuoti.
 
+
+
 #### Inviare una menzione
 
-Il sito non offre un form pubblico di invio. Se vuoi inviare una Webmention, pubblica prima la pagina `source` con un link al contenuto `target`, poi usa un client o un servizio di invio fidato che inoltri la coppia `source`/`target` all'endpoint Webmention del destinatario. Il destinatario deve supportare Webmention e può rifiutare richieste non valide. Non aggiungere un form HTML aperto senza protezioni server-side: i controlli del browser non fermano bot e richieste automatizzate.
+Se vuoi inviare una Webmention, pubblica prima la pagina `source` con un link al contenuto `target`, poi usa un client o un servizio di invio fidato che inoltri la coppia `source`/`target` all'endpoint Webmention del destinatario.  
+Il destinatario deve supportare Webmention e può rifiutare richieste non valide.  
+Non aggiungere un form HTML aperto senza protezioni server-side: i controlli del browser non fermano bot e richieste automatizzate.
+
+
 
 #### Esempio di interazione tra il blog e un altro sito
 
@@ -171,6 +184,7 @@ Supponiamo che tu voglia rispondere a un articolo su `https://blog-altrui.exampl
 
 In breve, `source` è sempre la pagina che contiene il riferimento e `target` è la pagina a cui quel riferimento punta. Il link deve essere presente nella pagina sorgente: il solo campo `in_reply_to` non sostituisce il link nel testo. Gli URL d'esempio sono fittizi; l'inoltro e la visualizzazione dipendono dal supporto Webmention del sito coinvolto e dalla configurazione del dominio su webmention.io.
 
+
 ### Pubblicare automaticamente i nuovi post su Mastodon e Bluesky
 
 Il repository genera il feed RSS della homepage a:
@@ -179,7 +193,10 @@ Il repository genera il feed RSS della homepage a:
 https://www.RaffaeleBianco.it/blog/index.xml
 ```
 
-Il workflow GitHub Actions pubblica il sito dopo un push su `main`, ma **al momento non pubblica direttamente sui social**. Per automatizzare la condivisione senza inserire credenziali nel repository, si può usare un servizio RSS-to-social come Zapier. Zapier offre un trigger [RSS](https://zapier.com/apps/rss/integrations) e le azioni [Bluesky](https://zapier.com/apps/bluesky/integrations) “Create Post” e [Mastodon / Fediverse by Unshape](https://zapier.com/apps/mastodon-fediverse-by-unshape-ca/integrations) “Create Post”. La disponibilità delle azioni e le condizioni del piano possono cambiare: controllare i dettagli nel proprio account prima di attivare l'automazione.
+Il workflow GitHub Actions pubblica il sito dopo un push su `main`, ma **al momento non pubblica direttamente sui social**. Per automatizzare la condivisione senza inserire credenziali nel repository, si può usare un servizio RSS-to-social come Zapier. Zapier offre un trigger [RSS](https://zapier.com/apps/rss/integrations) e le azioni [Bluesky](https://zapier.com/apps/bluesky/integrations) “Create Post” e [Mastodon / Fediverse by Unshape](https://zapier.com/apps/mastodon-fediverse-by-unshape-ca/integrations) “Create Post”.  
+La disponibilità delle azioni e le condizioni del piano possono cambiare: controllare i dettagli nel proprio account prima di attivare l'automazione.
+
+
 
 #### Configurazione
 
@@ -198,11 +215,15 @@ Il workflow GitHub Actions pubblica il sito dopo un push su `main`, ma **al mome
 
 Il trigger parte quando il feed pubblico viene aggiornato: perciò la sequenza è **pubblicazione del sito → aggiornamento RSS → rilevamento del nuovo elemento → post social**. Gli elementi già pubblicati possono essere riletti durante la configurazione iniziale; usa l'opzione di deduplicazione del trigger e verifica il comportamento prima di abilitare l'automazione, per evitare di ripubblicare articoli vecchi. Non inserire bozze nel feed e non inviare post social da una build locale.
 
+
+
 #### Accesso e sicurezza
 
 - Collega gli account tramite l'autorizzazione fornita dal connettore. Se viene richiesto un token o una password applicativa, usa credenziali dedicate/revocabili e non la password principale dell'account.
 - Non inserire token Mastodon o password applicative Bluesky in `hugo.toml`, nel front matter o in file versionati. Il servizio di automazione deve conservarli nel proprio archivio sicuro.
 - Ricorda che il servizio scelto riceverà l'URL e i dati pubblici degli articoli e avrà il permesso di pubblicare sugli account collegati. Revoca l'accesso dal social se smetti di usare l'automazione.
+
+
 
 ### Esempio completo di front matter
 
