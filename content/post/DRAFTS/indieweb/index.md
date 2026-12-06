@@ -25,9 +25,10 @@ Per rendere il sito parte della comunità IndieWeb:
 • Dominio proprio
 • Pubblicazione prima sul proprio sito
 • Uso dei microformats
-• Integrazione di Webmention
+• Integrazione di Webmention (e gestione su [Webmention.io](https://webmention.io))
 * Check di ogni passaggio tecnico su https://indiewebify.me
-* Configurazione di Brid.gy per backfeeding e POSSE.
+* Configurazione di [Brid.gy](https://brid.gy) per backfeeding e POSSE.
+* [Telegraph](https://telegraph.p3k.io) per rastrellare tutti i link di un post e inviare le webmentions
 
 # Link
 https://indieweb.org  
