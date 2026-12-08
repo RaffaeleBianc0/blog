@@ -7,9 +7,10 @@ slug: "support"
 aliases:
   - coffee
   - grazie
+  - pay
   - supportme
   - thanks
-  - pay
+  - thankyou
   - tip
   - tipjar
 comments: true

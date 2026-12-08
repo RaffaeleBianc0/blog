@@ -16,18 +16,20 @@ menu:
     parent: "slashes"
     weight: 38
     params:
-      icon: "external-link"
+      icon: "thumb-down"
 draft: true
 ---
 
-* Il marketing furbetto, le idee geniali sono altra storia
+* Il marketing furbetto con i suoi dark pattern, le idee geniali sono altra storia
 * Il clickbait, accattonaggio online
 * La profilazione online
 * I minus habens nei social
 * Le scadenze, necessarie però NO
 * Le pubblicità dei profumi, da sempre prive di idee e di contenuti
-* Contenuti scritti da AI e pubblicati come fossero autentici
-* I dark pattern nelle UI/UX, tipo "9,99€", "Ne restano solo 2!", e le procedure di unsubscribe difficili da scovare
+* I contenuti creati da AI e spacciati per autentici
+* Le procedure di unsubscribe difficili da scovare (esempi: Amazon, Google Play)
 * La FOMO
 * Chi controlla lo smartphone mentre gli sto parlando
-* I bigotti, su qualunque tema - etnia, sessualità, religione, musica
+* I bigotti, su qualunque tema - etnia, sessualità, religione, musica, lavoro
+* Pseudo-scienze e religioni, e chi sceglie di venderle ai più fragili
+* Dover pianificare anche il tempo libero
