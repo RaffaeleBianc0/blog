@@ -49,31 +49,31 @@ In [questo articolo su Ciao Elsa](https://www.ciaoelsa.com/blog/meglio-tfr-in-az
 Quando conviene aprire la propria posizione in un FP?  
 _Subito_, idealmente appena uno inizia a lavorare, ma va bene anche lungo la carriera lavorativa, perché i vantaggi che propongono i FP sono oggettivi e validi sia ogni singolo anno sia al traguardo finale. Eccoli:
 
-1. **Contributo datoriale**  
+## Contributo datoriale
 Lo puoi ottenere solo se scegli di destinare al FPN il TFR e di versarci anche il cosiddetto "contributo volontario minimo" (circa 0,5-1,5% prelevato dalla tua busta paga ogni mese - dipende dal tuo CCNL di riferimento): **il "contributo datoriale" sono soldi in più che il tuo datore di lavoro è obbligato a versare nel tuo FPN**, pari a circa 1,5-2,5% della tua busta paga (dipende sempre dal tuo CCNL di riferimento).  
 Il contributo datoriale non è _tolto_ dalla tua busta paga, ma _aggiunto_ da parte del datore nel tuo montante del FPN: insomma è come un piccolo aumento, solo che invece di averlo in tasca te lo ritrovi già investito nel FPN.  
 **Esempio:**  
 Ipotizzando che il contributo datoriale sia di 50€/mese, per 20 anni di lavoro che mi mancano, e con un prudente tasso di interesse annuo del 2%, alla pensione mi ritroverei circa 15.000€ in più solo grazie a questa componente - ho abbozzato questi conti con [questo calcolatore online](https://extraetf.com/it/calculator/saving-plan).  
 
-1. **Vantaggi fiscali crescenti**  
+## Vantaggi fiscali crescenti
 Dopo i primi 15 anni di permanenza nella previdenza complementare **le tasse che pagherai al riscatto della tua posizione scendono dello 0,3% all’anno**: partono dal 15% se avrai maturato 1-15 anni di contribuzione, per diventare 14,7% ai 16 anni di contribuzione, eccetera fino ad arrivare al 9% (la soglia minima) per 35 anni o più di contribuzione.  
 Per inciso, il confronto tra questa tassazione (9-15%) con quella applicata al tradizionale "TFR in azienda" (23-43%) è un punto a netto favore del FP.  
 **Esempio:**  
 Ipotizzando di aver raggiunto nel FP un montante di 250.000€ alla pensione, la differenza tra 15% e 9% di tasse fa aumentare di 15.000€ l'importo netto che ti sarà erogato.  
 
-1. **Rendimenti sul lungo periodo**  
+## Rendimenti sul lungo periodo
 Come gli altri investimenti con componente azionaria fatti sul lungo periodo, **anche i FP mostrano un rendimento atteso positivo e una volatilità decrescente al crescere del tempo di permanenza** (a patto di [scegliere un comparto](#cambia-comparto) che contenga anche strumenti azionari, che di norma è l'opzione suggerita anche nei prospetti informativi per chi ha tanti anni di lavoro di fronte).  
 Quindi: più tempo ci sto dentro, più guadagno, e più è _probabile_ che guadagni.  
 Quando si avvicinerà l'età di pensionamento, eventualmente valuterò di spostare il capitale su un comparto più prudente, così da proteggere i risultati ottenuti fino a quel punto.  
 
-1. **Deduzioni**  
+## Deduzioni
 Lo scrivo qui per ultimo, ma si tratta di un vantaggio davvero interessante: **ogni anno, è possibile dedurre fiscalmente fino a max 5300€ versati nei FP** _(nuova soglia dal 2026, fino al 2025 erano 5164€)_.  
 Significa che nella dichiarazione dei redditi, ogni anno nel quale avrai aggiunto soldi alla tua pensione, pagherai l'IRPEF sul tuo imponibile decurtato della stessa cifra. Il beneficio arriva 2 mesi dopo aver presentato la dichiarazione dei redditi: **un rimborso dallo Stato in busta paga**.  
 Contribuiscono al conteggio dei 5300€/anno i contributi volontari e quelli del datore di lavoro, ma non il TFR. E se hai più FP, devi sommare i contributi su tutti (cioè la soglia dei 5300€ è _per persona_, non per singolo FP).  
 Il rimborso che riceverai è circa proporzionale alla tua aliquota IRPEF, quindi **ogni anno, se versi 5300€ nel tuo FP, ti trovi a spanne tra i 1200€ e i 2200€ di tasse in meno da pagare**.  
 Ecco 2 esempi pratici per lo scaglione IRPEF intermedio (33% - _anche questo valore è stato aggiornato nel 2026, prima era 35%_):  
-    - Mino ha versato nel 2025 **solamente il contributo minimo**, pari a 30€/mese, quindi l'azienda ha aggiunto il contributo datoriale pari a 50€/mese; quindi nell'intero 2025 ha versato (30+50)*12 = 960€, e il 33% di 960€ è **316€ circa** che gli vengono rimborsati in busta paga 2 mesi dopo la presentazione del 730 a metà 2026;  
-    - Massimo, che è un collega di Mino con lo stesso stipendio, ha la possibilità di integrare la propria pensione versando nel FP 360€ ogni mese: il totale è 360*12 = 4320€/anno, che si sommano ai 960€ calcolati nell'esempio precedente per arrivare a 5280€, a filo della soglia dei 5300€/anno. Il 33% di 5280€ è **1740€ circa**, che per Massimo è come una quattordicesima.
+- Mino ha versato nel 2025 **solamente il contributo minimo**, pari a 30€/mese, quindi l'azienda ha aggiunto il contributo datoriale pari a 50€/mese; quindi nell'intero 2025 ha versato (30+50)*12 = 960€, e il 33% di 960€ è **316€ circa** che gli vengono rimborsati in busta paga 2 mesi dopo la presentazione del 730 a metà 2026;  
+- Massimo, che è un collega di Mino con lo stesso stipendio, ha la possibilità di integrare la propria pensione versando nel FP 360€ ogni mese: il totale è 360*12 = 4320€/anno, che si sommano ai 960€ calcolati nell'esempio precedente per arrivare a 5280€, a filo della soglia dei 5300€/anno. Il 33% di 5280€ è **1740€ circa**, che per Massimo è come una quattordicesima.
 
 **LE MIE CONCLUSIONI:**  
 Quando a fine mese riesco a risparmiare qualcosa, lo verso nel mio FP, stando attento a non superare a fine anno la soglia massima per la deducibilità.  
