@@ -20,7 +20,7 @@ menu:
     parent: "slashes"
     weight: 50
     params:
-      icon: coin
+      icon: "mug"
 ---
 
 

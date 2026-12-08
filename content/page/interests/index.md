@@ -20,7 +20,7 @@ menu:
 draft: true
 ---
 
-> Questa pagina TODO link a slashpages.net dove necessario
+> WIP
 
 # Tinkering blog
 Sto ancora studiando il tema, e applicando le modifiche tecniche in modo che queste pagine aderiscano ai principi dell'indieweb nel modo più efficace possibile. Probabilmente ci scriverò un post dettagliato.
@@ -59,4 +59,3 @@ Vado al cinema, non spessissimo perché quando guardo la programmazione del week
 Vado in montagna, quando abbiamo la possibilità di ritagliarci almeno 2 giorni per staccare dalla vita normale e cambiare aria. Spero sempre che piova, perché leggere e dormire in montagna mentre sento la pioggia sul tetto è davvero una figata.
 
 # Cibo
-
