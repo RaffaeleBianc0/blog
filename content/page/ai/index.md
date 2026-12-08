@@ -13,7 +13,7 @@ outputs:
 menu:
   main:
     identifier: "ai"
-    parent: "slashpages"
+    parent: "slashes"
     weight: 10
     params:
       icon: "brain"
@@ -97,7 +97,11 @@ Non va bene: fixa questi casi in modo che sia tutto ben leggibile e utilizzabile
 ## 2026-12-08 Indentazioni, pulsante menu mobile, supporto ai sottomenu
 - Dimezza la indentazione degli elenchi puntati e numerati, a tutti i livelli di indentazione.
 
-- Nella versione mobile, il pulsante del main menu collassabile deve essere immobile in alto a destra nella viewport, nella stessa posizione di quando la pagina viene inizialmente caricata, e deve restare lì anche durante lo scrolling, in primo piano sopra al contenuto. Controlla questo posizionamento in modo che resti lo stesso se giro il dispositivo in orizzontale.
+- Nella versione mobile:
+   - il pulsante del main menu collassabile deve essere immobile in alto a destra nella viewport, nella stessa posizione di quando la pagina viene inizialmente caricata, e deve restare lì anche durante lo scrolling, in primo piano sopra al contenuto. Controlla questo posizionamento in modo che resti lo stesso se giro il dispositivo in orizzontale.
+   - Se il post è privo di ToC, allora non mostrare il pulsante ToC quando faccio scroll verso l'alto.
+   - Se clicco il pulsante ToC oppure quello per tornare in alto, allora chiudi il main menu
+   - Quando visualizzi il mainmenu, voglio il blur applicato ai contenuti sottostanti
 
 - Modifica questo progetto Hugo per aggiungere il supporto ai sottomenu (`parent` / `.Children`) nel menu principale (`site.Menus.main`) lavorando esclusivamente in override nella root del progetto, senza modificare alcun file dentro `themes/`.
 Esegui questi passaggi:

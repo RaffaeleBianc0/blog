@@ -227,10 +227,10 @@ content.enabled = true
 
 # Link statico nel menu a sinistra - IMPORTANTE: se usato, allora commentare la riga qui sopra "main = [ ]"
 [[menu.main]]
-name = '/slashpages'
-url = '/slashpages/'
+name = '/slashes'
+url = '/slashes/'
 weight = 40
-identifier = "slashpages"
+identifier = "slashes"
   [menu.main.params]
   icon = "sitemap"
   newTab = false

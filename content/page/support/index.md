@@ -16,7 +16,7 @@ comments: true
 menu:
   main: 
     identifier: "support"
-    parent: "slashpages"
+    parent: "slashes"
     weight: 50
     params:
       icon: coin

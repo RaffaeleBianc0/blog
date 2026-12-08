@@ -8,7 +8,7 @@ aliases:
 menu:
   main:
     identifier: "uses"
-    parent: "slashpages"
+    parent: "slashes"
     weight: 60
     params:
       icon: device-desktop

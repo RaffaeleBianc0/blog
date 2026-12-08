@@ -13,7 +13,7 @@ outputs:
 menu:
   main:
     identifier: "now"
-    parent: "slashpages"
+    parent: "slashes"
     weight: 40
     params:
       icon: "clock"

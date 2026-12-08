@@ -13,7 +13,7 @@ outputs:
 menu:
   main:
     identifier: "interests"
-    parent: "slashpages"
+    parent: "slashes"
     weight: 30
     params:
       icon: "heart"
