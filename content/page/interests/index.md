@@ -12,6 +12,8 @@ outputs:
   - html # override rispetto al default, in questo modo questa pagina non finisce nel feed rss
 menu:
   main:
+    identifier: "interests"
+    parent: "slashpages"
     weight: 30
     params:
       icon: "heart"

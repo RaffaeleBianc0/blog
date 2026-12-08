@@ -10,9 +10,11 @@ aliases:
   - info
 menu:
   main: 
+    identifier: "about"
+    parent: "slashpages"
     weight: 10
     params:
-      icon: info-circle
+      icon: user-circle
 ---
 
 

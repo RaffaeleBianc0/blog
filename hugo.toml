@@ -226,6 +226,15 @@ content.enabled = true
 # main = [ ]
 
 # Link statico nel menu a sinistra - IMPORTANTE: se usato, allora commentare la riga qui sopra "main = [ ]"
+[[menu.main]]
+name = '/slashpages'
+url = '/slashpages/'
+weight = 40
+identifier = "slashpages"
+  [menu.main.params]
+  icon = "sitemap"
+  newTab = false
+
 # [[menu.main]]
 # name = 'Google'
 # url = 'https://www.google.com'

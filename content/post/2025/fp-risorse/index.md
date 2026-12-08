@@ -2,7 +2,7 @@
 title: "Risorse per la finanza personale"
 description: "Le fonti di informazione e gli strumenti online che ho trovato utili"
 date: "2025-10-05"
-lastmod: '2025-12-20'
+lastmod: '2026-12-08'
 categories: 
   - "finanza personale"
 image: "images/cover.png"
@@ -116,6 +116,9 @@ Ottimo per confrontare velocemente una propria idea con alcuni celebri portafogl
 [Curvo Backtest](https://curvo.eu/backtest)  
 Semplice da usare, incentrato su strumenti europei, offre un report sintetico interessante. Il problema più grande secondo me è anche qui legato alla mancanza di dati storici per gli ETF, per cui i backtest spesso raccontano una realtà limitata agli ultimi anni.  
 Interessante la possibilità di selezionare anche gli indici, oltre agli ETF.
+
+[Backtes.to](https://www.backtes.to/?promo=SCOPRI10)  
+Ottimo strumento online di Dani&Dati, che ho conosciuto attraverso i suoi video divulgativi su YouTube.
 
 
 

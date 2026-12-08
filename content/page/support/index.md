@@ -14,10 +14,12 @@ aliases:
   - tipjar
 comments: true
 menu:
-    main: 
-        weight: 50
-        params:
-            icon: mug
+  main: 
+    identifier: "support"
+    parent: "slashpages"
+    weight: 50
+    params:
+      icon: coin
 ---
 
 

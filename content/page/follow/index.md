@@ -10,6 +10,8 @@ aliases:
   - feeds
 menu:
   main:
+    identifier: "follow"
+    parent: "slashpages"
     weight: 20
     params:
       icon: rss

@@ -12,6 +12,8 @@ outputs:
   - html # override rispetto al default, in questo modo questa pagina non finisce nel feed rss
 menu:
   main:
+    identifier: "now"
+    parent: "slashpages"
     weight: 40
     params:
       icon: "clock"

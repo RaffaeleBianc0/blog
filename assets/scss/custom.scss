@@ -1,6 +1,229 @@
 
 @import "partials/variables";
 
+/* Riduce a meta l'indentazione degli elenchi nell'articolo, anche annidati */
+.article-content {
+    ul,
+    ol {
+        padding-inline-start: 20px;
+
+        ul,
+        ol {
+            padding-inline-start: 20px;
+        }
+    }
+}
+
+/* Dimezza l'indentazione della Table of Contents a ogni livello */
+.toc-nav {
+    & > ul,
+    & > ol {
+        padding-inline-start: 0.5em;
+    }
+
+    li {
+        margin-left: calc(var(--spacing-lg) / 2);
+
+        & > ul,
+        & > ol {
+            padding-left: calc(var(--spacing-sm) / 2);
+        }
+    }
+
+    li.active-class > a,
+    ul li.active-class > a,
+    ol li.active-class > a {
+        display: block;
+        margin-left: 0 !important;
+        padding-left: calc(var(--spacing-xs) + 0.5em - var(--heading-border-size)) !important;
+    }
+}
+
+/* Sottomenu della sidebar sinistra */
+.left-sidebar #main-menu {
+    & > li:not(.menu-bottom-section) {
+        width: 100%;
+
+        & > a,
+        &.menu-item--submenu > .submenu-row > a {
+            display: flex;
+            box-sizing: border-box;
+            width: 100%;
+            min-height: 44px;
+            padding: 4px 6px;
+            border-radius: 3px;
+        }
+    }
+
+    .menu-item--submenu {
+        width: 100%;
+
+        details {
+            width: 100%;
+        }
+
+        summary {
+            list-style: none;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .submenu-toggle {
+            position: absolute;
+            top: 0;
+            right: 0;
+            z-index: 2;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 44px;
+            height: 44px;
+            cursor: pointer;
+            border-radius: 3px;
+            color: var(--body-text-color);
+
+            svg {
+                width: 22px;
+                height: 22px;
+                transition: transform 180ms ease;
+            }
+
+            &:hover,
+            &:focus-visible {
+                color: var(--menu-item-hover-color);
+                background-color: var(--menu-item-hover-bg);
+            }
+        }
+
+        details[open] > .submenu-toggle svg {
+            transform: rotate(90deg);
+        }
+
+        .submenu-row {
+            min-height: 44px;
+
+            > a {
+                padding-right: 44px;
+            }
+        }
+
+        &.current > .submenu-row > a {
+            color: var(--accent-color);
+            font-weight: bold;
+            background-color: color-mix(in srgb, var(--accent-color) 16%, transparent);
+            box-shadow:
+                0 0 0.55rem color-mix(in srgb, var(--accent-color) 45%, transparent),
+                0 0 1rem color-mix(in srgb, var(--accent-color) 20%, transparent);
+            border-radius: 3px;
+        }
+
+        .submenu {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            margin: 6px 0 0;
+            padding: 0 0 0 30px;
+            list-style: none;
+
+            li {
+                width: 100%;
+            }
+
+            a {
+                width: 100%;
+                min-height: 32px;
+                gap: var(--menu-icon-separation);
+                color: var(--body-text-color);
+                padding: 4px 6px;
+                border-radius: 3px;
+            }
+
+            svg {
+                width: 18px;
+                height: 18px;
+            }
+
+            li.current > a,
+            a:hover,
+            a:focus-visible {
+                color: var(--menu-item-hover-color);
+                background-color: var(--menu-item-hover-bg);
+            }
+
+            li.current > a {
+                font-weight: bold;
+            }
+        }
+    }
+}
+
+@media (max-width: 767px) {
+    #toggle-menu {
+        position: fixed !important;
+        top: var(--main-top-padding, 35px);
+        right: calc(var(--container-padding, 15px) + env(safe-area-inset-right, 0px));
+        z-index: 1000;
+        width: 36px;
+        height: 36px;
+        padding: 6px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: none;
+        border-radius: 3px;
+        background-color: var(--button-float-bg);
+        box-shadow: 0 3px 5px var(--button-float-shadow);
+
+        &:hover {
+            background-color: var(--button-float-bg-hover);
+            box-shadow: 0 5px 8px var(--button-float-shadow-hover);
+        }
+
+        .hamburger-box {
+            width: 24px;
+            height: 24px;
+        }
+
+        .hamburger-inner,
+        .hamburger-inner::before,
+        .hamburger-inner::after {
+            width: 24px;
+            background-color: var(--button-float-arrow);
+        }
+
+        &.is-active {
+            .hamburger-inner,
+            .hamburger-inner::before,
+            .hamburger-inner::after {
+                background-color: var(--accent-color);
+            }
+        }
+    }
+
+    .left-sidebar #main-menu {
+        position: fixed;
+        top: calc(var(--main-top-padding, 35px) + 44px);
+        right: var(--container-padding, 15px);
+        bottom: 20px;
+        left: var(--container-padding, 15px);
+        z-index: 999;
+        width: auto;
+        height: auto;
+        max-height: none;
+        margin: 0;
+        border-radius: var(--card-border-radius);
+        box-shadow: var(--shadow-l2);
+        padding: var(--spacing-2xl);
+        overflow-y: auto;
+
+        .menu-item--submenu .submenu {
+            padding-left: 24px;
+        }
+    }
+}
+
 .webmention-send-form {
     color: var(--card-text-color-main);
 

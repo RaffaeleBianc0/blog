@@ -2,11 +2,11 @@
 title: "Software free che uso (anche) sul PC aziendale"
 description: "... rispettando licenze d'uso e privilegi utente limitati"
 date: "2026-08-20"
-lastmod: "2026-11-16"
+lastmod: "2026-12-08"
 categories: 
   - "tecnologia"
 image: "images/software.jpg"
-draft: false
+# draft: true
 ---
 
 A lavoro uso il notebook che mi è stato assegnato dall'azienda, e questo utilizzo è soggetto a policy che valgono per tutti i dipendenti.  
@@ -37,6 +37,8 @@ Incidentalmente, da quando uso scoop ho scoperto anche un bel po' di tool da con
 # Applicazioni free
 Di seguito faccio un rapido cenno alle app free anche per uso business alle quali non voglio più rinunciare.
 
+
+
 ## 7-Zip
 **Sostituisce:** WinZip, WinRAR, Cartelle compresse di Windows  
 **Website:** https://www.7-zip.org  
@@ -44,6 +46,8 @@ Di seguito faccio un rapido cenno alle app free anche per uso business alle qual
 
 Programma essenziale nella sua estetica ancorata ai primi anni 2000, e perciò veloce ed efficace.  
 Il supporto al formato .7z è stato aggiunto in Win11, ma la praticità dell'originale 7-Zip per creare ed estrarre archivi tutto da menu contestuale di Explorer resta finora imbattuta.
+
+
 
 ## VSCode
 **Sostituisce:** Blocco note, Notepad++  
@@ -96,6 +100,8 @@ Poi ci sono una quantità di altre funzioni che non sto usando, tra effetti, aut
 
 Tutto questo ben di dio non intralcia l'uso "snello" che era un punto forte di PicPick, perché sono tutti comandi disponibili nell'iconcina nella tray che vai a cercare solo se ti servono, ma per l'uso quotidiano ti basta un click sulla stessa iconcina o un colpo di STAMP sulla tastiera, e fai il tuo screenshot.
 
+
+
 ## nomacs
 **Sostituisce:** app "Foto" e "Microsoft Designer" di Windows, XnView, IrfanView  
 **Website:** https://nomacs.org  
@@ -104,3 +110,17 @@ Tutto questo ben di dio non intralcia l'uso "snello" che era un punto forte di P
 Velocissimo visualizzatore di immagini.  
 Già questo basta a farmelo preferire alla app di default "Foto" distribuita con Windows, che è lenta in modo imbarazzante.  
 Stesso discorso per le possibilità di modifica delle immagini, nettamente superiori a quelle del default "Microsoft Designer" sempre distribuito con Win11.
+
+
+
+## restic
+**Sostituisce:** qualsiasi software/metodo di backup locale  
+**Website:** https://restic.net  
+**scoop:** `scoop install restic`
+
+Tool opensource a linea di comando che ha tutte le caratteristiche necessarie a supportare un buon piano di backup locale:  
+* **versioning**, perché se ti becchi un ransomware e il nuovo backup sovrascrive quello precedente hai perso tutto
+* **cifratura**, perché se ti rubano il backup almeno non riescono ad accedere ai dati
+* **deduplicazione**, per occupare meno spazio sul supporto
+* **performance**, è davvero velocissimo ad analizzare interi dischi e backuppare solo le cose cambiate
+* è **scriptabile**, così da controllarne l'esecuzione in modo preciso (es. percorsi, schedulazione, log, report a schermo)

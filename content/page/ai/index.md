@@ -4,7 +4,6 @@ description: "Utilizzo delle AI in questo blog"
 date: 2026-12-04
 lastmod: 2026-12-08
 slug: "ai"
-parent: "slashpages"
 # image: "cover.jpeg"
 comments: true
 readingTime: true
@@ -13,10 +12,12 @@ outputs:
   - html # override rispetto al default, in questo modo questa pagina non finisce nel feed rss
 menu:
   main:
-    weight: 40
+    identifier: "ai"
+    parent: "slashpages"
+    weight: 10
     params:
-      # icon: "info-circle"
-draft: false
+      icon: "brain"
+# draft: true
 ---
 
 > WIP: pagina in costruzione
@@ -72,7 +73,7 @@ Requisiti da implementare:
 
 
 
-## 2026-12-07 Modifiche alla homepage raffaelebianco.it
+## 2026-12-07 Modifiche estetiche alla homepage raffaelebianco.it
 Riguardo ai link mostrati in questa pagina: 
 - aggiungi le mie slashpages con l'icona più significativa (presa dalla stessa fonte delle altre icone presenti): /slashpages, /about, /now, /support, /uses.
 - mostrali in almeno 2 colonne che abbiano lo stesso numero di elementi.
@@ -84,9 +85,25 @@ Riguardo ai link mostrati in questa pagina:
 
 
 
-## 2026-12-08 Ancora modifiche alla homepage raffaelebianco.it
+## 2026-12-08 Risorse in locale, bugfix sul layout responsive
 - Per tutte le resources caricate da altri siti (es. fontawesome), scarica il file in locale e referenzia quello. Verifica che l'aspetto estetico del sito non sia cambiato alla fine di questo task, su tutti i layout responsive presenti.
 - Quando Y viewport < 330 circa (trova tu il range corretto), parte del contenuto viene tagliato fuori dalla viewport.
 - Quando viewport = 772x716 circa (trova tu i range corretti), vengono mostrate solo le icone dei link anche se c'è spazio per i testi.
 - Quando Y viewport < 288 circa (trova tu il range corretto), i testi dei link spariscono e restano icone piccole e poco ergonomiche. 
 Non va bene: fixa questi casi in modo che sia tutto ben leggibile e utilizzabile da mobile.
+
+
+
+## 2026-12-08 Indentazioni, pulsante menu mobile, supporto ai sottomenu
+- Dimezza la indentazione degli elenchi puntati e numerati, a tutti i livelli di indentazione.
+
+- Nella versione mobile, il pulsante del main menu collassabile deve essere immobile in alto a destra nella viewport, nella stessa posizione di quando la pagina viene inizialmente caricata, e deve restare lì anche durante lo scrolling, in primo piano sopra al contenuto. Controlla questo posizionamento in modo che resti lo stesso se giro il dispositivo in orizzontale.
+
+- Modifica questo progetto Hugo per aggiungere il supporto ai sottomenu (`parent` / `.Children`) nel menu principale (`site.Menus.main`) lavorando esclusivamente in override nella root del progetto, senza modificare alcun file dentro `themes/`.
+Esegui questi passaggi:
+1. Analizza la struttura attuale del tema in `themes/hugo-theme-stack/` (in particolare `layouts/partials/sidebar/left.html` e i relativi fogli di stile SCSS del menu) per replicare fedelmente markup, classi, icone Tabler (`params.icon`) e stato attivo (`.IsMenuCurrent` / `.HasMenuCurrent`).
+2. Crea o aggiorna l'override `layouts/partials/sidebar/left.html` affinché ogni voce di `site.Menus.main`:
+   - Continui a funzionare normalmente se non ha figli (`.HasChildren` falso).
+   - Se ha figli (`.HasChildren` vero), renderizzi la voce padre e una lista annidata per `.Children` (supportando anche `params.icon` e `params.newTab` sulle voci figlie), mantenendo il sottomenu espanso automaticamente quando il padre o una delle voci figlie è la pagina attiva, oppure espandibile/richiudibile al click senza dipendenze esterne.
+3. Aggiungi gli stili necessari in `assets/scss/custom.scss` (creandolo se non esiste) in modo che i sottomenu si integrino visivamente con la sidebar di Stack (rientro coerente, allineamento icone/testo, spaziatura, stato hover/active, dark mode e menu mobile).
+4. Verifica che non ci siano errori di sintassi Go template o SCSS eseguendo `hugo --gc --minify` o controllando i file modificati, ed elenca brevemente i file creati/modificati e come testarli.

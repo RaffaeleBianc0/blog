@@ -4,5 +4,5 @@ menu:
         name: "blog"
         weight: -900
         params:
-            icon: bubble
+            icon: article
 ---

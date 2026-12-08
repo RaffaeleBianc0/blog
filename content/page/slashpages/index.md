@@ -10,12 +10,7 @@ readingTime: true
 toc: true
 outputs:
   - html # override rispetto al default, in questo modo questa pagina non finisce nel feed rss
-menu:
-  main:
-    weight: 40
-    params:
-      # icon: "info-circle"
-draft: false
+# draft: true
 ---
 
 > WIP: pagina in costruzione

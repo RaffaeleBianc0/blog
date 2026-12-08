@@ -7,6 +7,8 @@ aliases:
   - colophon
 menu:
   main:
+    identifier: "uses"
+    parent: "slashpages"
     weight: 60
     params:
       icon: device-desktop

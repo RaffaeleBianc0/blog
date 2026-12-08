@@ -7,5 +7,5 @@ menu:
     main:
         weight: -800
         params: 
-            icon: archives
+            icon: archive
 ---
