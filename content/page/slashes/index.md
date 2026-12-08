@@ -19,7 +19,6 @@ Una delle convenzioni dell'[IndieWeb](https://indieweb.org/) è quella di avere 
 
 Le slash pages più utilizzate sono descritte in [Slashpages.net](https://slashpages.net).
 
-Si tratta di una scelta di buon senso, che avevo fatto prima di scoprire l'IndieWeb.  
-Avevo le pagine "Info" (oggi [/about](/about)) e "Grazie" (oggi [/support](/support)), e piano piano ne ho aggiunte altre.
-
-Le trovi tutte nel menu principale, sotto a "/slashes" - che a sua volta è una slash page standard.
+Si tratta di una scelta di buon senso, che avevo fatto prima di scoprire l'IndieWeb: avevo le pagine "Info" (oggi [/about](/about)) e "Grazie" (oggi [/support](/support)).  
+Piano piano ne ho aggiunte altre, quelle che per me hanno senso.  
+Le trovi tutte nel menu principale, sotto a **"/slashes"** - che a sua volta è una slash page.
