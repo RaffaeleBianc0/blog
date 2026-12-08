@@ -1,8 +1,8 @@
 ---
 title: "/about"
 description: Cosa c'è in questo blog
-date: '2024-02-04'
-lastmod: '2026-10-24'
+date: "2024-02-04"
+lastmod: "2026-10-24"
 slug: "about"
 aliases:
   - about-me
@@ -14,7 +14,7 @@ menu:
     parent: "slashes"
     weight: 10
     params:
-      icon: user-circle
+      icon: "info-circle"
 ---
 
 

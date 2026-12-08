@@ -23,6 +23,11 @@ TODO
 
 
 
+# DONE
+[Account Pixelfed](https://pixelfed.uno/raffaelebianco), la versione federata di Instagram. Già uso poco i social in generale, ancora meno pubblico foto su Instagram... quindi non credo che userò Pixelfed.
+
+
+
 # Link
 https://jointhefediverse.net  
 Spiegazione sintetica di cosa sia il fediverso.
