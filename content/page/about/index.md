@@ -9,10 +9,10 @@ aliases:
   - contact
   - info
 menu:
-    main: 
-        weight: 10
-        params:
-            icon: info-circle
+  main: 
+    weight: 10
+    params:
+      icon: info-circle
 ---
 
 

@@ -72,6 +72,9 @@
       {{ end }}
     {{ end }}
 
+{{/*  
+Gli ultimi aggiornamenti non vengono renderizzati in produzione.
+Quindi li commento:
     <li>🔄 <strong>Ultimi aggiornamenti:</strong>
       <ul class="recent-updates">
         {{ range first 5 ($posts.ByLastmod.Reverse) }}
@@ -91,6 +94,7 @@
         {{ end }}
       </ul>
     </li>
+*/}}
 
   </ul>
 </div>
