@@ -54,9 +54,10 @@ Il supporto al formato .7z è stato aggiunto in Win11, ma la praticità dell'ori
 **Website:** https://code.visualstudio.com/  
 **scoop:** `scoop install vscode`
 
-Questo è l'editor di testo che preferisco da quando è uscito.  
+Questo è l'editor di testo che preferisco, fin da quando è uscito.  
 È un po' pesante, ma le funzioni che offre compensano ampiamente il mezzo secondo in più che ci mette ad avviarsi (il che accade una volta alla settimana, perché ce l'ho costantemente aperto).  
 Vedo molti colleghi affezionati a [Notepad++](https://notepad-plus-plus.org/), programma eccellente che usavo prima di VSCode, e che a volte mi torna ancora utile per aprire file giganteschi (es. alcuni log "maturati" per mesi); ma la comodità e la potenza di VSCode per l'uso quotidiano sono secondo me superiori.  
+Se poi consideriamo l'integrazione con GitHub Copilot e la quantità di crediti free utilizzabili ogni mese per sviluppare qualunque idea in qualunque linguaggio di programmazione e di markup... il paragone perde di significato, e VSCode diventa uno degli strumenti migliori per fare davvero di tutto.
 
 Queste sono le estensioni principali che mi sono utilissime nel lavoro che faccio (le trovi tutte con la ricerca integrata nel pannello delle estensioni di VSCode, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd>):
 

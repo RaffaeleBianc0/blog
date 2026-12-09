@@ -7,9 +7,43 @@
         const closeDrawer = document.getElementById("close-drawer");
         const toggleMenu = document.getElementById("toggle-menu");
         const mainMenu = document.getElementById("main-menu");
+        const leftSidebar = mainMenu?.closest(".left-sidebar");
+        const desktopSidebar = window.matchMedia("(min-width: 768px)");
         const tocLinks = document.querySelectorAll("#toc-drawer li a");
         let lastScrollY = window.scrollY;
         let lastShowY = window.scrollY;
+        let sidebarOverflowFrame = 0;
+
+        function updateSidebarOverflow() {
+            if (!mainMenu || !leftSidebar) {
+                return;
+            }
+
+            leftSidebar.classList.remove("menu-overflow", "sidebar-scrollable");
+            if (!desktopSidebar.matches || mainMenu.scrollHeight <= mainMenu.clientHeight + 1) {
+                return;
+            }
+
+            leftSidebar.classList.add("menu-overflow");
+            if (mainMenu.scrollHeight > mainMenu.clientHeight + 1) {
+                leftSidebar.classList.add("sidebar-scrollable");
+            }
+        }
+
+        function scheduleSidebarOverflowUpdate() {
+            cancelAnimationFrame(sidebarOverflowFrame);
+            sidebarOverflowFrame = requestAnimationFrame(() => {
+                sidebarOverflowFrame = requestAnimationFrame(() => {
+                    sidebarOverflowFrame = 0;
+                    updateSidebarOverflow();
+                });
+            });
+        }
+
+        scheduleSidebarOverflowUpdate();
+        window.addEventListener("resize", scheduleSidebarOverflowUpdate);
+        desktopSidebar.addEventListener("change", scheduleSidebarOverflowUpdate);
+        mainMenu?.addEventListener("toggle", scheduleSidebarOverflowUpdate, true);
 
         function closeMainMenu() {
             if (!document.body.classList.contains("show-menu")) {

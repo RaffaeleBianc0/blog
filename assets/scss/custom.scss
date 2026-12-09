@@ -237,6 +237,35 @@
     }
 }
 
+@media (min-width: 768px) {
+    .left-sidebar {
+        max-height: 100vh;
+        max-height: 100dvh;
+    }
+
+    .left-sidebar.menu-overflow > header .site-avatar {
+        display: none;
+    }
+
+    .left-sidebar.sidebar-scrollable {
+        overflow-x: hidden;
+        overflow-y: auto;
+        overscroll-behavior-y: contain;
+        scrollbar-width: none;
+
+        &::-webkit-scrollbar {
+            display: none;
+        }
+    }
+
+    .left-sidebar.sidebar-scrollable #main-menu {
+        flex: 0 0 auto;
+        height: auto;
+        max-height: none;
+        overflow: visible;
+    }
+}
+
 .webmention-send-form {
     color: var(--card-text-color-main);
 

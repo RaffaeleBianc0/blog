@@ -19,7 +19,7 @@ menu:
 
 
 
-![](rb2018bevande.jpg) ![](rb1.jpg) ![](rb2023jb.jpg) ![](rb2.jpg)
+![](images/rb2018bevande.jpg) ![](images/rb1.jpg) ![](images/rb2023jb.jpg) ![](images/rb2.jpg)
 
 Mi capita di aver **voglia di scrivere**, soprattutto di informatica e musica che ho fatto.  
 
@@ -42,4 +42,4 @@ Se fai click su ["Archivi"](/blog/archivi) trovi tutti i contenuti organizzati p
 Qualche statistica così giusto per:
 {{< stats >}}
 
-![](rb4.jpg) ![](rb5.jpg) ![](rb6.jpg) ![](avatar-colori.png) 
+![](images/rb4.jpg) ![](images/rb5.jpg) ![](images/rb6.jpg) ![](images/avatar-colori.png) 
