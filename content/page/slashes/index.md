@@ -1,8 +1,8 @@
 ---
 title: "/slashes"
-description: "Slash pages: cosa, come, perché"
+description: "Slash pages: questa poteva anche restare solo una voce del menu, e invece eccola qua, pagina come le altre, la sbruffona"
 date: 2026-12-08
-lastmod: 2026-12-08
+lastmod: 2026-12-09
 slug: "slashes"
 # image: "cover.jpeg"
 comments: true
@@ -15,10 +15,11 @@ outputs:
 
 
 
-Una delle convenzioni dell'[IndieWeb](https://indieweb.org/) è quella di avere alcuni contenuti del proprio sito pubblicati su pagine con nomi standard, posizionate al primo livello: ecco perché si chiamano "_slash_ pages".  
+Una delle convenzioni dell'[IndieWeb](https://indieweb.org/) è quella di avere alcuni contenuti del proprio sito pubblicati come **"slash pages"**, che sono pagine con nomi standard e posizionate al primo livello, cioè subito dopo lo _slash_ nell'indirizzo.
 
 Le slash pages più utilizzate sono descritte in [Slashpages.net](https://slashpages.net).
 
-Si tratta di una scelta di buon senso, che avevo fatto prima di scoprire l'IndieWeb: avevo le pagine "Info" (oggi [/about](/about)) e "Grazie" (oggi [/support](/support)).  
-Piano piano ne ho aggiunte altre, quelle che per me hanno senso.  
-Le trovi tutte nel menu principale, sotto a **"/slashes"** - che a sua volta è una slash page.
+Usarle in un sito personale (anzi in generale su qualunque sito web) mi sembra una scelta sensata.  
+Avevo iniziato con le pagine "Info" (oggi [/about](/about)) e "Grazie" (oggi [/support](/support)).  
+Poi ho scoperto l'elenco di quelle convenzionali, e ho deciso di scegliere quelle che mi piacevano e di aggiungerle qui, con i nomi convenzionali in inglese, rinominando anche le mie due così da avere tutto bello omogeneo.  
+Le trovi nel menu principale sotto a **"/slashes"** - che a sua volta è una slash page! 😉
