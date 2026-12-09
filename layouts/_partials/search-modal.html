@@ -37,11 +37,51 @@
         const searchPath = new URL(searchForm.action, window.location.href).pathname;
         const searchLink = Array.from(document.querySelectorAll("#main-menu a"))
             .find(link => new URL(link.href, window.location.href).pathname === searchPath);
+        const desktopSearch = window.matchMedia("(min-width: 768px)");
+        const searchResults = searchDialog.querySelector(".search-result");
 
         searchLink?.addEventListener("click", event => {
             event.preventDefault();
             searchDialog.showModal();
+            positionSearchDialog();
             searchDialog.querySelector("input")?.focus({ preventScroll: true });
+        });
+
+        function positionSearchDialog() {
+            if (!searchDialog.open) return;
+
+            if (!desktopSearch.matches || !searchLink) {
+                searchDialog.style.removeProperty("--search-modal-left");
+                searchDialog.style.removeProperty("--search-modal-top");
+                return;
+            }
+
+            const menu = document.getElementById("main-menu");
+            if (!menu) return;
+
+            const dialogRect = searchDialog.getBoundingClientRect();
+            const inputRect = searchForm.querySelector("input").getBoundingClientRect();
+            const linkRect = searchLink.getBoundingClientRect();
+            const menuRect = menu.getBoundingClientRect();
+            const inputCenterOffset = inputRect.top - dialogRect.top + inputRect.height / 2;
+
+            searchDialog.style.setProperty("--search-modal-left", `${menuRect.right + 12}px`);
+            searchDialog.style.setProperty("--search-modal-top", `${linkRect.top + linkRect.height / 2 - inputCenterOffset}px`);
+        }
+
+        if (searchResults) {
+            new MutationObserver(() => {
+                searchDialog.classList.toggle("has-results", !searchResults.classList.contains("hidden"));
+            }).observe(searchResults, { attributes: true, attributeFilter: ["class"] });
+        }
+
+        window.addEventListener("resize", positionSearchDialog);
+        desktopSearch.addEventListener("change", positionSearchDialog);
+
+        searchDialog.addEventListener("keydown", event => {
+            if (event.key !== "Escape") return;
+            event.preventDefault();
+            searchDialog.close();
         });
 
         searchDialog.addEventListener("cancel", event => {

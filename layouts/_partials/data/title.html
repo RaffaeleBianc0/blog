@@ -1,0 +1,17 @@
+{{- $pageTitle := .Title -}}
+{{- $siteTitle := .Site.Title -}}
+{{- $paginator := partial "helper/paginator.html" . -}}
+
+{{- $title := slice -}}
+
+{{- if and $paginator $paginator.HasPrev -}}
+    {{ $title = $title | append (printf "Page %d" $paginator.PageNumber) }}
+{{- end -}}
+
+{{- $pageTitle = default $siteTitle $pageTitle -}}
+{{- if not .IsHome -}}
+    {{- $pageTitle = printf "%s • %s" $pageTitle $siteTitle -}}
+{{- end -}}
+{{- $title = $title | append $pageTitle -}}
+
+{{ return delimit $title " - " }}
