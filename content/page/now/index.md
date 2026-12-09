@@ -42,7 +42,7 @@ Sembra di tornare a quel feeling di "nuovo e libero" che si respirava nel web di
 
 # Podcast
 Ascolto di solito 7-8 ore di podcast alla settimana, quasi il 100% del tempo nel quale sono da solo in auto.  
-Quello che ascolto è nella slash page dedicata [/podroll]({{< ref "podroll.md" >}}).
+Quello che ascolto è in [/podroll]({{< ref "podroll.md" >}}).
 
 
 

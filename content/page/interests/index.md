@@ -23,18 +23,20 @@ draft: true
 > WIP
 
 # Tinkering blog
-Sto ancora studiando il tema, e applicando le modifiche tecniche in modo che queste pagine aderiscano ai principi dell'indieweb nel modo più efficace possibile. Probabilmente ci scriverò un post dettagliato.
+Sto studiando il tema "IndieWeb", e applicando le modifiche tecniche in modo che queste pagine aderiscano ai princìpi nel modo più efficace possibile. Probabilmente ci scriverò un post dettagliato.
 
 # Leggo libri
 Leggo libri quasi esclusivamente elettronici, soprattutto saggistica (finanza personale, sviluppo personale, rapporto uomo-tecnologia) perché mi piace imparare cose nuove, ma anche altri generi meno impegnativi (biografie di musicisti, romanzi distopici e fantasy) perché non ho sempre voglia di cose da "studiare", ogni tanto voglio semplicemente "leggere" e farmi prendere da una storia.
 
 # Podcast
-Continuo da anni l'ascolto regolare e metodico di podcast, praticamente il 95% del tempo in cui sono alla guida da solo, qualche ora ogni settimana. I temi principali sono sempre tecnologia, finanza personale, retrocomputing, ma anche un po' di attualità per stemperare e per non restare proprio fuori dal mondo.
+Continuo da anni l'ascolto regolare e metodico di podcast.  
+I temi principali sono sempre tecnologia, finanza personale, retrocomputing, ma anche un po' di attualità per stemperare e per non restare proprio fuori dal mondo.  
+Trovi tutto in [/podroll]({{< ref "podroll.md" >}}).
 
 # Reddit e blog
 Ho mollato un po' la presa sui social mainstream (ci ho scritto un post), ma continuo a leggere online cose su Reddit e su qualche blog quando capita.  
-Reddit è un po' "il forum dei forum" e spesso ci trovo spunti interessanti sia sui temi che già conosco, sia su temi nuovi che vale la pena sbirciare.  
-Nei blog invece ci trovo i contenuti più lunghi, da masticare con calma, su cui riflettere un po' di più quando ne vale la pena. E poi c'è quel feeling un po' amarcord del web che più mi piaceva, quello che c'era prima dei social, dove ognuno decideva contenuto e forma senza preoccuparsi dei like o dell'ADHD altrui - insomma come faccio io qua.
+Reddit è un po' "il forum dei forum" e, al netto di un certo rumore di fondo fatto di sarcasmo superfluo e di frustrazione di alcuni, a volte ci trovo spunti interessanti sia sui temi che già conosco, sia su temi nuovi che vale la pena sbirciare.  
+Nei blog invece ci trovo i contenuti più lunghi, da masticare con calma, su cui riflettere un po' di più quando ne vale la pena. E poi c'è quel feeling del web che più mi piaceva, quello che c'era prima dei social, dove ognuno decideva contenuto e forma senza preoccuparsi dei like o dell'ADHD altrui - insomma come faccio io qua. Mi sembra tutto più autentico, senza gli stramaledetti algoritmi tra i piedi.
 
 # Scrivo
 Sto continuando a scrivere in questo blog, non spesso come vorrei, perché in questo periodo sto dedicando molta cura alla parte tecnica invece che ai contenuti.  
@@ -56,6 +58,7 @@ Partecipo a visite guidate nei paraggi, è il nostro modo di occupare qualche or
 Vado al cinema, non spessissimo perché quando guardo la programmazione del weekend di solito i film che mi piacciono sono pochi o addirittura nessuno, ma qualche titolo di fantascienza o qualche idea diversa dal "solito" ogni tanto merita.
 
 # Montagna
-Vado in montagna, quando abbiamo la possibilità di ritagliarci almeno 2 giorni per staccare dalla vita normale e cambiare aria. Spero sempre che piova, perché leggere e dormire in montagna mentre sento la pioggia sul tetto è davvero una figata.
+Andiamo in montagna, quando abbiamo la possibilità di ritagliarci almeno 2 giorni per staccare dalla vita normale e cambiare aria. Spero sempre che piova, perché leggere e dormire in montagna mentre sento la pioggia sul tetto è davvero una figata.
 
 # Cibo
+Il punto di contatto più frequente con gli amici: che sia a casa o al ristorante...
