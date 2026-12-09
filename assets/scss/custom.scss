@@ -14,31 +14,6 @@
     }
 }
 
-/* Dimezza l'indentazione della Table of Contents a ogni livello */
-.toc-nav {
-    & > ul,
-    & > ol {
-        padding-inline-start: 0.5em;
-    }
-
-    li {
-        margin-left: calc(var(--spacing-lg) / 2);
-
-        & > ul,
-        & > ol {
-            padding-left: calc(var(--spacing-sm) / 2);
-        }
-    }
-
-    li.active-class > a,
-    ul li.active-class > a,
-    ol li.active-class > a {
-        display: block;
-        margin-left: 0 !important;
-        padding-left: calc(var(--spacing-xs) + 0.5em - var(--heading-border-size)) !important;
-    }
-}
-
 /* Sottomenu della sidebar sinistra */
 .left-sidebar #main-menu {
     gap: 0;
