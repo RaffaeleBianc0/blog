@@ -1,7 +1,8 @@
 ---
 title: "/uses"
-description: "Strumenti e software che utilizzo"
+description: "Gli strumenti che utilizzo"
 date: "2026-11-25"
+lastmod: '2026-12-10'
 slug: "uses"
 # aliases:
 #   - 
@@ -15,11 +16,29 @@ menu:
 draft: true
 ---
 
+> Directory: https://uses.tech
 
 
-# Gestione di questo sito
 
-E **scrivo in un editor di testo**, non proprio in Blocco Note perché insomma dai, però comunque caratteri monospaziati crudi e diretti, quello che metto a schermo arriva online così come lo ho fatto io, _old school_, senza intermediazioni di correttori ortografici o intelligenze artificiali, cerco invece di tenere viva un po' di *intelligenza artigianale* (questa la ho letta online) almeno nella scrittura, sennò davvero non avrebbe senso avere un blog e basterebbero i soliti post fast-food nei social. Uso le AI per le immagini di copertina e per le modifiche più tecniche.
+# Questo sito
+
+L'hosting è [il piano base "Topname" di Tophost](https://www.tophost.it/registrazione-dominio/), una azienda italiana dai prezzi imbattibili con un discreto supporto clienti: con il piano Topname ho esattamente quanto mi serve per un sito statico, e cioè nome a dominio, 1 GB di spazio web, 1 mailbox (che non uso), e supporto ad HTTPS. Niente PHP, niente MySQL.  
+
+L'intero sito (homepage [raffaelebianco.it](https://www.raffaelebianco.it) + blog) è statico: solo file, nessun database.  
+
+La homepage è un file HTML che ho trovato in forma di template HTML5 gratuito ed ho editato pesantemente.  
+Il javascript che produce l'[effetto Ken Burns](https://it.wikipedia.org/wiki/Effetto_Ken_Burns) nello sfondo lo ho trovato in un secondo tempo e aggiunto nel codice.  
+Le icone sono quelle free di [Font Awesome](https://fontawesome.com/) e di [Tabler](https://tabler.io/icons).  
+I font sono presi dalla sterminata libreria di [Google Fonts](https://fonts.google.com).  
+Il conteggio delle visite è gestito senza cookies tramite [Umami](https://umami.is).  
+La homepage integra già i [microformats](https://indieweb.org/microformats) per la compliance con l'[IndieWeb](https://indieweb.org/) e i tag per l'autenticazione [IndieAuth](https://indieweb.org/IndieAuth) tramite il mio dominio.  
+La homepage consente l'installazione del sito su smartphone in forma di app [PWA](https://it.wikipedia.org/wiki/Progressive_Web_App) - feature che ho implementato più per gioco che per una reale utilità.  
+
+Le pagine del blog sono invece generate e aggiornate con un [SSG](https://en.wikipedia.org/wiki/Static_site_generator), attraverso il workflow che ora descrivo.  
+Con [scoop](https://scoop.sh/) ho installato nel PC [Hugo](https://gohugo.io/).    
+Nella mia cartella Documenti ho creato la root locale del blog, in modo che entri automaticamente nei miei piani di backup e versionamento (che accadono grazie a [restic](https://restic.net) e [Google Drive](https://drive.google.com/drive/)).
+
+# TODO
 
 
 **Visual Studio Code**
