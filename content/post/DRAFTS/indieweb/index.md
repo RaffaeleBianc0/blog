@@ -46,5 +46,6 @@ Qualche spunto di riflessione su come supportare il movimento IndieWeb. Qualche 
 https://www.coryd.dev/posts/2026/im-not-excited-about-tech-anymore  
 Uno sfogo molto condivisibile contro tutto ciò che c'è di sbagliato nella tecnologia oggi.
 
-http://theindex.fyi  
+https://theindex.fyi  
 Un meta-indice dedicato all'IndieWeb che raccoglie e classifica 38 directory, motori di ricerca, aggregatori RSS e webring pensati per scoprire siti personali e blog indipendenti, lontani dalle piattaforme centralizzate e dagli algoritmi. Un po' quello che facevano Yahoo e altri nei primi anni del web.
+
