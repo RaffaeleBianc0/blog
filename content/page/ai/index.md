@@ -92,7 +92,7 @@ Quelli che seguono sono un piccolo sottoinsieme dei prompt che ho utilizzato, ch
 
 
 
-## 2026-12-04 Implementazione standard IndieWeb
+## Implementazione standard IndieWeb
 _(prompt costruito con suggerimenti di Gemini, ed eseguito da Copilot in VSCode)_  
 
 Sei un ingegnere web specializzato in Hugo e standard IndieWeb (Microformats2, Webmention, RelMeAuth, POSSE).
@@ -118,7 +118,7 @@ Requisiti da implementare:
 
 
 
-## 2026-12-07 Modifiche alla homepage raffaelebianco.it
+## Modifiche alla homepage raffaelebianco.it
 Riguardo ai link mostrati in questa pagina: 
 - aggiungi le mie slashpages con l'icona più significativa (presa dalla stessa fonte delle altre icone presenti): /slashpages, /about, /now, /support, /uses.
 - mostrali in almeno 2 colonne che abbiano lo stesso numero di elementi.
@@ -130,7 +130,7 @@ Riguardo ai link mostrati in questa pagina:
 
 
 
-## 2026-12-08 Risorse in locale, layout responsive
+## Risorse in locale, layout responsive
 - Per tutte le resources caricate da altri siti (es. fontawesome), scarica il file in locale e referenzia quello. Verifica che l'aspetto estetico del sito non sia cambiato alla fine di questo task, su tutti i layout responsive presenti.
 - Quando Y viewport < 330 circa (trova tu il range corretto), parte del contenuto viene tagliato fuori dalla viewport.
 - Quando viewport = 772x716 circa (trova tu i range corretti), vengono mostrate solo le icone dei link anche se c'è spazio per i testi.
@@ -139,7 +139,7 @@ Non va bene: fixa questi casi in modo che sia tutto ben leggibile e utilizzabile
 
 
 
-## 2026-12-08 Indentazioni, menu mobile, sottomenu
+## Indentazioni, menu mobile, sottomenu
 - Dimezza la indentazione degli elenchi puntati e numerati, a tutti i livelli di indentazione.
 - Nella versione mobile:
    - il pulsante del main menu collassabile deve essere immobile in alto a destra nella viewport, nella stessa posizione di quando la pagina viene inizialmente caricata, e deve restare lì anche durante lo scrolling, in primo piano sopra al contenuto. Controlla questo posizionamento in modo che resti lo stesso se giro il dispositivo in orizzontale.
@@ -157,5 +157,5 @@ Esegui questi passaggi:
 
 
 
-## 2026-12-09 Manifest PWA
+## Manifest PWA
 Da mobile, lo smartphone mi propone "installa mywebsite": dove posso controllare le opzioni di questa funzionalità? ad esempio vorrei sostituire "mywebsite" con "Raffaele Bianco (homepage)".
