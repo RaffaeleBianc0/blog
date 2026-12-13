@@ -9,8 +9,8 @@ image: "images/cover.jpg"
 draft: false
 ---
 
-Nel [post sul "digital detox"]({{< ref "digital-detox.md" >}}) avevo scritto cosa faccio per la mia igiene digitale **"interna"**, cioè la cura delle proprie facoltà fisiche e mentali.  
-Qui invece scrivo cosa faccio per la mia igiene digitale **"esterna"**, cioè la cura dei propri dati che stanno "lì fuori" appunto.  
+Nel [post sul "digital detox"]({{< ref "digital-detox.md" >}}) avevo scritto cosa faccio per la mia igiene digitale **"interna"**, cioè la cura delle proprie facoltà fisiche e mentali nel rapporto col digitale.  
+Qui invece scrivo cosa faccio per la mia igiene digitale **"esterna"**, cioè la cura dei miei dati, che stanno "lì fuori" appunto, distribuiti tra dispositivi e cloud.  
 
 
 
@@ -21,26 +21,27 @@ Tutti noi possediamo dati digitali, e proteggerli da errori, furti, danneggiamen
 
 # Introduzione
 Il tema è **importante e sottovalutato** secondo me: dovrebbe far parte della conoscenza di chiunque abbia un accesso a internet, anche tua mamma con lo smartphone, anche tuo nonno col tablet.  
-Dovrebbe essere ovvio, perché da qualche decennio _"il digitale"_ è pervasivo, l'esempio più ovvio è lo smartphone che abbiamo tutti e che ci serve per identità banca investimenti pagamenti antifurto serrature telecamere documenti amici ricordi appuntamenti lavoro appunti musica... c'è dentro la gran maggioranza delle cose della vita.  
+Dovrebbe essere ovvio, perché da qualche decennio _"il digitale"_ è pervasivo, l'esempio nº1 è lo smartphone che ci serve per identità banca investimenti pagamenti antifurto serrature telecamere documenti amici ricordi appuntamenti lavoro appunti musica... c'è dentro la gran maggioranza delle cose della vita.  
 
-Perché? Perché con questa appendice digitale le cose della vita le gestisci tutte in un modo ovviamente molto più pratico ed efficace.  
+Perché è così centrale?  
+Perché la digitalizzazione rende molto più pratica ed efficace qualunque gestione di informazioni, nessuna esclusa.  
 Prendi per esempio i tuoi documenti cartacei: possono danneggiarsi col tempo, puoi perderli, e li hai in un posto solo anche quando ti servono altrove.  
 Invece quelli digitali li puoi archiviare ordinatamente, sono ricercabili, li puoi duplicare N volte e depositare in più posti accessibili con tutti i tuoi dispositivi via internet, e così facendo non possono essere compromessi da alcuna catastrofe naturale né da alcun malintenzionato - a condizione di **applicare una corretta _igiene digitale_**, che è il punto di questo post.  
 
-Credo serva più consapevolezza su **come proteggersi dagli eventi brutti**: danneggiamento, smarrimento o furto del dispositivo, e furto di credenziali, che per inciso non è un'evenienza così remota perché è già accaduto ai database di Meta, Linkedin, Twitter, Yahoo, Adobe, Sony, Uber, Canva, LastPass, AT&T, T-Mobile, e chissà quanti altri rimasti in silenzio, e chissà quanti altri ancora che non se ne sono nemmeno accorti.  
+Sono convinto che manchi consapevolezza su **come proteggersi dagli eventi brutti**: danneggiamento, smarrimento o furto del dispositivo, e furto di credenziali, che per inciso non è un'evenienza così remota perché è già accaduto ai database degli account utente di Meta, Linkedin, Twitter, Yahoo, Adobe, Sony, Uber, Canva, LastPass, AT&T, T-Mobile, e chissà quanti altri rimasti in silenzio, e chissà quanti altri ancora che non se ne sono nemmeno accorti.  
 I furti di dati avvengono soprattutto sui server delle aziende di cui sei cliente, e telefono e PC si possono rompere/perdere/rubare. I fianchi esposti sono tanti.  
 
 Pensa a questi scenari per esempio:
 
-* Sei all'estero, hai con te portafoglio e smartphone. Vieni aggredito e scippato. **Nel telefono c'era mezza vita**, 5000 foto che non ricordi se sono già tutte backuppate o meno, tutti i contatti, una nota con dentro tutte le tue password leggibili, le app della banca, lo SPID, e tante altre cose.  
-Poco probabile? [Qui](https://www.phonearena.com/news/iphone-passcode-thief-reveals-secrets_id153697) parlano di un tizio che ha rubato il telefono a centinaia di persone, riuscendo a sottrarre loro una cifra totale stimata tra 1 e 2 milioni di dollari prima di finire in carcere.  
+* Sei all'estero, hai con te portafoglio e smartphone. Vieni aggredito e scippato. **Nel telefono c'era mezza vita**, 5000 foto che non sei sicuro che siano tutte backuppate, tutti i contatti, una nota con dentro tutte le tue password leggibili, le app della banca, lo SPID, e tante altre cose.  
+Poco probabile? [Qui](https://www.phonearena.com/news/iphone-passcode-thief-reveals-secrets_id153697) parlano di un tizio che ha rubato il telefono a centinaia di persone, riuscendo a sottrarre loro una cifra totale stimata tra 1 e 2 milioni di dollari prima di essere beccato.  
 
-* Un team di hacker acquista nel dark web il database degli account di Linkedin, che era stato già sottratto nel 2012. C'è dentro anche il tuo account. La tua password Linkedin era la stessa fin da quando hai creato l'account, **non la hai mai cambiata**, è quella che usi sempre per le "cose poco importanti", quella lì breve e facile, la hai usata anche su Facebook, Twitter, il sito del fantacalcio e altri 40-50 posti che nemmeno ricordi. Un amico ti scrive che stanno uscendo post strani a nome tuo su Facebook, con un sacco di tag. Provi ad accedere ma ti hanno già rubato l'account perché email e password sono le stesse che hai usato su Linkedin e gli hacker hanno fatto "credential stuffing" e ti hanno già cambiato la password dappertutto in pochi secondi. Peccato quella volta non aver attivato **la 2FA perché era tanto scomoda**. Lo smartphone ti segnala che devi rifare l'autenticazione Google: ti hanno cambiato la password anche lì, non accedi più a GMail. SPID banca posta ospedale e tutti i tuoi account hanno _quello_ come tuo indirizzo email di riferimento. Ci sono dentro 20+ anni di email archiviate, ma soprattutto con lo stesso account si accede al tuo calendario, alle tue foto, ai tuoi indirizzi di casa e lavoro, a tutti i tuoi file in Google Drive. Su Linkedin pubblicano una foto molto ambigua usando il tuo account rubato, e taggando l'azienda per cui lavori. Il tuo capo ti telefona.  
-Tutto questo casino solo per colpa di una password imbarazzante che usi da anni ovunque.
+* Un team di hacker acquista nel dark web il database degli account di Linkedin, che era stato già sottratto nel 2012. C'è dentro anche il tuo account. La tua password Linkedin era la stessa fin da quando hai creato l'account, **non la hai mai cambiata**, è quella che usi sempre per le "cose poco importanti", quella lì breve e facile, la hai usata anche su Facebook, Twitter, il sito del fantacalcio e altri 40-50 posti che nemmeno ricordi. Un amico ti scrive che stanno uscendo post strani a nome tuo su Facebook, con un sacco di tag. Provi ad accedere ma ti hanno già rubato l'account perché email e password sono le stesse che hai usato su Linkedin e gli hacker hanno fatto "credential stuffing" e ti hanno già cambiato la password dappertutto in pochi secondi. Peccato quella volta non aver attivato **la 2FA perché era tanto scomoda**. Lo smartphone ti segnala che devi rifare l'autenticazione Google: ti hanno cambiato la password anche lì, cavoli ti eri ripromesso di modificarla qualche mese fa e te ne sei dimenticato, e adesso non accedi più a GMail. SPID banca posta ospedale e tutti i tuoi account hanno _quello_ come tuo indirizzo email di riferimento. Ci sono dentro 15 anni di email archiviate, ma soprattutto con lo stesso account si accede al tuo calendario, alle tue foto, ai tuoi indirizzi di casa e lavoro, a tutti i tuoi file in Google Drive. Su Linkedin pubblicano una foto molto ambigua usando il tuo account rubato, e taggando l'azienda per cui lavori. Il tuo capo ti telefona.  
+Tutto questo casino solo per colpa di una password sempliciotta che usi da anni ovunque.
 
 **"Paranoia"** dici?  
 Io dico che la chiami così solo fino a quando non ti capita, e preferisco fare il possibile per evitarlo.  
-E succede davvero, non è mica teoria astratta: le ho ricevute le chiamate di qualche amico che "non si avvia più il computer, devo finire di scrivere la tesi di laurea e ce la ho solo dentro lì", oppure "ho rotto il telefono, come recupero tutte le foto?", o ancora "credo di avere un virus nel telefono, cosa devo fare?", sono casi diversi rispetto all'attacco di malintenzionati, ma la protezione di fondo necessaria a prevenirli è praticamente la stessa.
+E succede davvero, i tuoi dati sono "sempre in pericolo", non è mica teoria astratta: le ho ricevute le chiamate dell'amico che "non si avvia più il computer, devo finire di scrivere la tesi di laurea e ce la ho solo dentro lì", oppure "ho rotto il telefono, come recupero tutte le foto?", o ancora "credo di avere un virus, cosa devo fare?", non ci sono solo gli hacker cattivi, ma la protezione di fondo necessaria a prevenire i casini è praticamente la stessa.
 
 Sotto scrivo delle soluzioni che ho adottato.  
 Ho iniziato tanti anni fa a documentarmi e ad applicare quello che imparavo, e sto migliorando ancora qualcosa ogni tanto perché il tema mi appassiona.  
@@ -62,8 +63,8 @@ Se sblocchi il cellulare con un gesto sulla griglia 3x3 come si faceva con i pri
 
 Devi scegliere un **PIN di almeno 6 cifre**, meglio 8-10 se il dispositivo te lo consente (alla brutta aggiungi qualche "0" all'inizio del tuo vecchio PIN da 4 cifre), o meglio ancora una **password alfabetica più lunga**, per esempio 2-3 parole consecutive (e così ottieni una buona **sicurezza**).  
 
-Paura che sia scomodo? Sbagliato: _non digiterai quasi mai questo PIN/password_, perché attivi anche il **riconoscimento dell'impronta digitale** che ormai tutti i telefoni prevedono (e così ottieni il massimo della **praticità**, addirittura più veloce dello swipe).  
-Io registro sempre più di un dito, in modo che sia comodo sbloccare il dispositivo sia quando lo impugni (pollice), sia quando è appoggiato alla tua destra (indice dx), sia quando è appoggiato alla tua sinistra (indice sx). Tre minuti in più appena acquistato il telefono, _migliaia_ di sblocchi comodi negli anni a seguire.  
+Paura che sia scomodo? Sbagliato: _non digiterai quasi mai questo PIN/password_, perché attivi anche il **riconoscimento dell'impronta digitale** che ormai tutti i telefoni prevedono (e così ottieni il massimo della **praticità**, più veloce di così non si può).  
+Io registro sempre più di un dito, in modo che sia comodo sbloccare il dispositivo sia quando lo impugni (pollice), sia quando è appoggiato alla destra (indice dx), sia quando è appoggiato alla sinistra (indice sx). Tre minuti in più appena acquistato il telefono, _migliaia_ di sblocchi comodi negli anni a seguire.  
 L'impronta digitale è una specie di "sostituto" del PIN/password su quel dispositivo: ecco perché Android ti chiede di impostare obbligatoriamente PIN/password _prima_ dell'impronta.  
 
 **RISULTATO**: userai sempre l'impronta, e raramente il telefono ti chiederà di digitare il PIN/password (es. una volta ogni 3 giorni, e ad ogni riavvio). Il potenziale ladro che sta per rubarti il telefono non potrà vedere facilmente cosa digiti sullo schermo _("shoulder surfing")_ prima di passare all'azione, e così non ti sblocca il telefono appena rubato, tutti i tuoi dati sono al sicuro, e hai la possibilità di rintracciare il telefono e di cancellare tutte le tue informazioni da remoto (vedi sotto).
