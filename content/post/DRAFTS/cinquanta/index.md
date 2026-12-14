@@ -1,6 +1,6 @@
 ---
 title: "Cinquanta"
-description: "TODO"
+description: "Riassunto eventi principali nel mondo durante i miei primi 50 anni"
 date: "2026-12-11"
 lastmod: "2026-12-14"
 categories: 
