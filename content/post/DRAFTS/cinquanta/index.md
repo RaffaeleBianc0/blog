@@ -20,107 +20,97 @@ draft: true
 
 # TL;DR
 Compio 50 anni.  
-Quale miglior occasione per un bel post #amarcord, dentro al quale cacciare le cose accadute ogni anno che sono per me significative - per qualunque motivo non per forza _life-changing_.
+Quale miglior occasione per un bel post #amarcord, dentro al quale cacciare le cose accadute ogni anno che sono per me significative, per qualunque motivo anche se non per forza _life-changing_.
 
 
 
 # 1976
 Nasco.  
-E' l'anno del terremoto in Friuli, mia mamma lo ha vissuto in ospedale quando stava per partorirmi.  
-In Cina muore Mao Tse-Tung, che conosco soprattutto come simbolo di roba vecchia, "dell'epoca di Mao Tse-Tung".  
-Vola per la prima volta il Concorde, ricordo che era fighissimo, molto più veloce degli altri aerei di linea, consumava un fottio, e soprattutto aveva il muso che si abbassava per agevolare la visuale dei piloti durante decollo e/o atterraggio, e da bimbo mi chiedevo "ma perché non fanno tutti gli aerei con questo sistema?".  
-E' anche l'anno di fondazione di Apple, azienda protagonista delle più accese diatribe nerd (Apple VS Windows, Apple VS Android, Apple VS qualunquecosa), nelle quali per me è sempre stata _dall'altra parte_ come si meritano tutte le aziende che funzionano soprattutto grazie al proprio reparto marketing.  
-Nasce Microsoft come marchio registrato, e ancora oggi sono "cliente" di questa azienda nella gran parte delle mie attività.  
-JVC lancia il formato VHS in Giappone. Quante videocassette ho registrato da bimbo, il 75% delle quali era l'intera filmografia di Bud Spencer e Terence Hill man mano che uscivano in TV.  
-Nasce la CPU Zilog Z80, uno dei progetti del nostro Federico Faggin, e cuore di tanti home computer (ZX Spectrum, MSX, Amstrad CPC) che sono esistiti nello stesso periodo del mio adorato Commodore 64.  
-Nasce anche la crittografia a chiave pubblica, la base matematica su cui si regge ancora oggi la sicurezza di internet.
+E' l'anno del **terremoto in Friuli**, mia mamma lo ha vissuto in ospedale quando stava per partorirmi.  
+In Cina muore **Mao Tse-Tung**, che conosco solo come simbolo di roba vecchia, "dell'epoca di Mao Tse-Tung".  
+Vola per la prima volta il **Concorde**, ricordo che era fighissimo, molto più veloce degli altri aerei di linea, consumava un fottìo, e soprattutto aveva il muso che si abbassava per agevolare la visuale dei piloti durante decollo e/o atterraggio, e da bimbo mi chiedevo "ma perché non fanno tutti gli aerei con questo sistema? va' che figata!".  
+E' anche l'anno di fondazione di **Apple**, azienda protagonista delle più accese diatribe nerd (Apple VS Windows, Apple VS Android, Apple VS qualunquecosa), nelle quali per me è sempre stata _dall'altra parte_ come si meritano tutte le aziende che funzionano soprattutto grazie al proprio reparto marketing.  
+Nasce **Microsoft** come marchio registrato, e ancora oggi sono "cliente" di questa azienda nella gran parte delle mie attività.  
+JVC lancia il formato **VHS** in Giappone. Quante videocassette ho registrato da bimbo, il 75% delle quali era l'intera filmografia di Bud Spencer e Terence Hill man mano che uscivano in TV.  
+Nasce la CPU **Zilog Z80**, uno dei progetti del nostro Federico Faggin, e cuore di tanti home computer (ZX Spectrum, MSX, Amstrad CPC) che sono esistiti nello stesso periodo del mio adorato Commodore 64.  
+Nasce anche la **crittografia a chiave pubblica**, la base matematica su cui si regge ancora oggi la sicurezza di internet.
 
 # 1977
-Muore Elvis Presley. Non che mi sia mai piaciuta la sua musica, però il rock sì, parecchio, e lui c'entra ben qualcosa.  
-Viene mozzata l'ultima testa con la ghigliottina in Francia, che è anche l'ultima esecuzione capitale in tutta Europa.  
-Ultimo caso al mondo di vaiolo, la prima malattia umana nella storia a essere debellata grazie a una campagna vaccinale globale; ma non l'ultima, e nonostante questo esistono i no-vax.  
-La NASA lancia due sonde interstellari con a bordo il Voyager Golden Record, un disco d'oro con suoni, immagini e musica della Terra, incluso Chuck Berry; oggi sono gli oggetti costruiti dall'uomo più lontani nello spazio. Quand'ero piccolo provavo ad immaginarmi il giradischi alieno su cui sarebbe stato appoggiato questo disco.  
-Ma soprattutto esce il primo Star Wars, senza il quale non avremmo mai avuto dieci anni più tardi uno dei film che ricordo con più affetto: SpaceBalls.  
-Esce l'Atari 2600, console domestica con cartucce intercambiabili, la prima di una lunga serie.
-Nasce Oracle, che porta sul mercato il primo database relazionale SQL commerciale; tutta la mia vita professionale ha avuto a che fare anche con questo tipo di software, anche se quasi mai quello di Oracle.
+Muore **Elvis Presley**. Non che mi sia mai piaciuta la sua musica, però il rock sì, parecchio, e lui c'entra ben qualcosa.  
+Viene mozzata l'ultima testa con la **ghigliottina** in Francia, che è anche l'ultima esecuzione capitale in tutta Europa.  
+Ultimo caso al mondo di **vaiolo**, la prima malattia umana nella storia a essere debellata grazie a una campagna vaccinale globale; ma non l'ultima, e nonostante questo esistono i no-vax.  
+La NASA lancia due sonde interstellari con a bordo il **Voyager Golden Record**, un disco d'oro con suoni, immagini e musica della Terra, incluso Chuck Berry; oggi sono gli oggetti costruiti dall'uomo più lontani nello spazio. Quand'ero piccolo provavo ad immaginarmi il giradischi alieno su cui sarebbe stato appoggiato questo disco.  
+Ma soprattutto esce il primo **Star Wars**, senza il quale non avremmo mai avuto dieci anni più tardi uno dei film che ricordo con più affetto: **Spaceballs**.  
+Esce l'**Atari 2600**, console domestica con cartucce intercambiabili, la prima di una lunga serie.
+Nasce **Oracle**, che porta sul mercato il primo database relazionale SQL commerciale; tutta la mia vita professionale ha avuto a che fare anche con questo tipo di software, anche se quasi mai quello di Oracle.
 
 # 1978
 Il caso Aldo Moro, l'elezione di Giovanni Paolo II, la chiusura dei manicomi, la prima bimba nata con fecondazione in vitro.  
-Ma soprattutto nasce l'Intel 8086, capostipite dell'architettura x86 che sta alla base del funzionamento dei PC di cui faccio (ab)uso ancora oggi e chissà per quanti anni ancora, spero.  
-Compare il primo spam via email su ARPANET: in pratica internet comincia a dare fastidio molto prima di esistere.  
-Esce in Giappone Space Invaders, l'arcade di Taito che fa esplodere l'industria dei videogiochi da sala, causando perfino una temporanea carenza delle monetine necessarie per giocarci.
-Viene messa online la prima BBS a Chicago, inaugurando l'era delle bacheche elettroniche via modem: molti anni dopo ho usato le BBS non tramite telefono, ma tramite radio, grazie a mio papà che quando era radioamatore aveva interfacciato il 286 con un modem credo autocostruito, con il quale collegarsi ad alcune BBS dalle quali scaricavo le versioni aggiornate di PKZIP, ARJ, VSCAN, VSHIELD e tanti altri famosi programmi per MS-DOS.
-Texas Instruments mette sul mercato il Grillo Parlante, un giocattolo educativo che introduce per la prima volta la sintesi vocale su singolo chip (LPC) a basso costo. Ce l'aveva mio fratello almeno 7 anni più tardi. "Riprova e controlla!".  
+Ma soprattutto nasce l'Intel 8086, capostipite dell'**architettura x86** che sta alla base del funzionamento dei PC di cui faccio (ab)uso ancora oggi e chissà per quanti anni ancora, spero.  
+Compare il primo **spam via email** su ARPANET: in pratica internet comincia a dare fastidio molto prima di esistere.  
+Esce in Giappone **Space Invaders**, l'arcade di Taito che fa esplodere l'industria dei videogiochi da sala, causando perfino una temporanea carenza delle monetine necessarie per giocarci.
+Viene messa online la prima **BBS** a Chicago, inaugurando l'era delle bacheche elettroniche via modem: molti anni dopo ho usato le BBS non tramite telefono, ma tramite radio, grazie a mio papà che quando era radioamatore aveva interfacciato il 286 con un modem credo autocostruito, con il quale collegarsi ad alcune BBS dalle quali scaricavo le versioni aggiornate di PKZIP, ARJ, VSCAN, VSHIELD e tanti altri famosi programmi per MS-DOS.
+Texas Instruments mette sul mercato il **Grillo Parlante**, un giocattolo educativo che introduce per la prima volta la sintesi vocale su singolo chip (LPC) a basso costo. Ce l'aveva mio fratello almeno 7 anni più tardi. _"Riprova e controlla!"_.  
 
 # 1979
 Margaret Thatcher è la prima donna Primo Ministro del Regno Unito.  
-Nasce VisiCalc, il primo antenato di Excel.  
-Nasce Usenet, la rete di messaggi antenata di forum, Reddit, e Gruppi Facebook, senza il moderno cancro algoritmico naturalmente.  
-Nasce il Sony Walkman, il primo lettore di musicassette portatile, e con lui il concetto di musica personale in mobilità.  
-Esce anche la CPU Motorola 68000 che negli anni '80 diventerà il cuore di workstation Unix, Apple Macintosh, Atari ST e soprattutto Commodore Amiga, l'erede spirituale del Commodore 64, il computer con cui i miei amici più fortunati giocavano sulla TV di casa videogame che avevano la stessa qualità di quelli che potevo giocare solo nei cabinati in giro per i bar di Oderzo o nelle sale giochi.  
+Nasce VisiCalc, il **primo antenato di Excel**.  
+Nasce **Usenet**, la rete di messaggi antenata di forum, Reddit, e Gruppi Facebook, senza il moderno cancro algoritmico naturalmente.  
+Nasce il **Sony Walkman**, il primo lettore di musicassette portatile, e con lui il concetto di musica personale in mobilità.  
+Esce anche la CPU **Motorola 68000** che negli anni '80 diventerà il cuore di workstation Unix, Apple Macintosh, Atari ST e soprattutto Commodore Amiga, l'erede spirituale del Commodore 64, il computer con cui i miei amici più fortunati giocavano sulla TV di casa videogame che avevano la stessa qualità di quelli che potevo giocare solo nei cabinati in giro per i bar di Oderzo o nelle sale giochi.  
 
 # 1980
 Strage di Bologna, strage di Ustica, terremoto dell'Irpinia, assassinio di John Lennon, nasce la CNN.  
-Pac-Man è il primo personaggio di un videogame ad "uscire" dalle sale giochi per diventare un'icona pop conosciuta da chiunque. A me non ha mai divertito granché, né il personaggio né il videogame, ma son gusti.  
-Nascono i videogame portatili Nintendo Game & Watch, quelli a cristalli liquidi col ritmo scandito da beep, ne ho avuti un paio da bambino - ma più probabilmente dei cloni, ce n'erano tantissimi.  
-Nasce QDOS, di cui l'anno dopo Microsoft acquisirà i diritti per ribattezzarlo PC-DOS e più avanti MS-DOS, il sistema operativo di buona parte della mia vita, dove ho imparato tante cose; sembrerà strano ma molte di quelle cose le uso ancora quasi quotidianamente, soprattutto a lavoro.  
-Nasce il Commodore VIC-20, il primo computer nella storia a superare il milione di unità vendute.  
+**Pac-Man** è il primo personaggio di un videogame ad "uscire" dalle sale giochi per diventare un'icona pop conosciuta da chiunque. A me non ha mai divertito granché, né il personaggio né il videogame, ma son gusti.  
+Nascono i videogame portatili **Nintendo Game & Watch**, quelli a cristalli liquidi col ritmo scandito da beep, ne ho avuti un paio da bambino - ma più probabilmente dei cloni, ce n'erano tantissimi.  
+Nasce **QDOS**, di cui l'anno dopo Microsoft acquisirà i diritti per ribattezzarlo PC-DOS e più avanti MS-DOS, il sistema operativo di buona parte della mia vita, dove ho imparato tante cose; sembrerà strano ma molte di quelle cose le uso ancora quasi quotidianamente, soprattutto a lavoro.  
+Nasce il **Commodore VIC-20**, il primo computer nella storia a superare il milione di unità vendute.  
 
 # 1981
 Attentato a Giovanni Paolo II, primi casi riconosciuti di AIDS, matrimonio di Carlo e Diana, inaugurazione del TGV in Francia, primo lancio dello Space Shuttle.  
-Nascita di MTV, il primo video trasmesso è "Video Killed the Radio Star" che conosciamo tutti. Di MTV il ricordo più vivido che ho è la sorpresa di vedere il metal in TV nella trasmissione "Headbanger's balls", dove ho visto per la prima volta il video di "One" dei Metallica, caposaldo della loro discografia prima di diventare una band mainstream, e anche il video di "Wasted years" dei miei amati Iron Maiden, che prima di quel momento nemmeno sapevo avessero mai fatto un videoclip, pensavo che i videoclip fossero roba per gli sfigati del pop commerciale.  
-Nasce l'IBM PC 5150, basato su CPU Intel 8088 e sistema operativo PC-DOS / MS-DOS 1.0, inaugurando una architettura aperta che sarà la base per tutti i PC "assemblati" sui quali metterò le mani una quindicina di anni più tardi.  
-Esce nelle sale giochi Donkey Kong, il videogame Nintendo nel quale fa il suo esordio anche Mario, l'idraulico che diventerà ben più famoso del gorilla protagonista. A me il mondo Nintendo, tutto così coccoloso e semplificato, non è mai piaciuto granché, fin dai tempi del NES che un amico aveva e che mi sembrava già troppo "semplice" rispetto a quello che vedevo sul mio Commodore 64.  
+Nascita di **MTV**, il primo video trasmesso è "Video Killed the Radio Star" che conosciamo tutti. Di MTV il ricordo più vivido che ho è la sorpresa di vedere il metal in TV nella trasmissione "Headbanger's balls", dove ho visto per la prima volta il video di "One" dei Metallica, caposaldo della loro discografia prima di diventare una band mainstream, e anche il video di "Wasted years" dei miei amati Iron Maiden, che prima di quel momento nemmeno sapevo avessero mai fatto un videoclip, pensavo che i videoclip fossero roba per gli sfigati del pop commerciale.  
+Nasce l'**IBM PC 5150**, basato su CPU Intel 8088 e sistema operativo PC-DOS / MS-DOS 1.0, inaugurando una architettura aperta che sarà la base per tutti i PC "assemblati" sui quali metterò le mani una quindicina di anni più tardi.  
+Esce nelle sale giochi **Donkey Kong**, il videogame Nintendo nel quale fa il suo esordio anche Mario, l'idraulico che diventerà ben più famoso del gorilla protagonista. A me il mondo Nintendo, tutto così coccoloso e semplificato, non è mai piaciuto granché, fin dai tempi del NES che un amico aveva e che mi sembrava già troppo "semplice" rispetto a quello che vedevo sul mio Commodore 64.  
 
 # 1982
 Esce Thriller di Michael Jackson, l'Italia vince ai mondiali di calcio, viene lanciato commercialmente il compact disc.  
-Nasce lo standard MIDI, che consentirà di far dialogare tra loro strumenti musicali elettronici come tastiere, PC, controller vari; mi è servito per ricevere il tempo nel mio metronomo elettronico Yamaha quando suonavo la batteria con il click in cuffia sincronizzato con le basi eseguite dal tastierista.  
-Autodesk lancia AutoCAD 1.0, il software che porterà la progettazione CAD nei personal computer, antesignano dei software CAD 3D con cui ho a che fare (tangenzialmente) nel mio lavoro dal 2003.  
-Esce Tron, il primo film a fare uso estensivo di computer grafica 3D. Il primo esempio di grafica 3D della mia vita è stato probabilmente il videogame International 3D Tennis su C64, uscito molti anni dopo, oltremodo lento quindi non "divertente" nel senso che uno si aspetta normalmente da un videogame di tennis, ma il fatto di essere 3D autentico era per me rivoluzionario.  
-Definizione di TCP/IP come protocollo principale di ARPANET, ed ancora oggi protocollo alla base di tutte le reti di computer, compreso internet.  
-Ma soprattutto il Commodore 64 invade il mercato e la mia infanzia, diventerà il computer più venduto nella storia dell'informatica.  
-Esce nello stesso anno anche lo Sinclair ZX Spectrum, il rivale diretto del C64.  
+Nasce lo standard **MIDI**, che consentirà di far dialogare tra loro strumenti musicali elettronici come tastiere, PC, controller vari; mi è servito per ricevere il tempo nel mio metronomo elettronico Yamaha quando suonavo la batteria con il click in cuffia sincronizzato con le basi eseguite dal tastierista.  
+Autodesk lancia **AutoCAD 1.0**, il software che porterà la progettazione CAD nei personal computer, antesignano dei software CAD 3D con cui ho a che fare (tangenzialmente) nel mio lavoro dal 2003.  
+Esce Tron, il primo film a fare uso estensivo di **computer grafica 3D**. Il primo esempio di grafica 3D della mia vita è stato probabilmente il videogame International 3D Tennis su C64, uscito molti anni dopo, oltremodo lento quindi non "divertente" nel senso che uno si aspetta normalmente da un videogame di tennis, ma il fatto di essere 3D autentico era per me rivoluzionario.  
+Definizione di **TCP/IP** come protocollo principale di ARPANET, ed ancora oggi protocollo alla base di tutte le reti di computer, compreso internet.  
+Ma soprattutto il **Commodore 64** invade il mercato e la mia infanzia, diventerà il computer più venduto nella storia dell'informatica.  
+Esce nello stesso anno anche lo **Sinclair ZX Spectrum**, il rivale diretto del C64.  
 
 # 1983
 - Introduzione del protocollo TCP/IP su ARPANET
-- Sistema DNS
-- Linguaggio C++ (prima implementazione commerciale/esterna)
-- GNU Project
+- Sistema **DNS**
+- Linguaggio **C++** (prima implementazione commerciale/esterna)
+- **GNU Project**
 
 # 1984
-- Assassinio di Indira Gandhi
-- Disastro chimico di Bhopal
-- Giochi olimpici di Los Angeles
 - Lancio del primo Macintosh
 - CD-ROM per dati
 - Domain Name System (.com, .org, .edu)
 
 # 1985
 - Michail Gorbačëv segretario generale del PCUS
-- Scoperta del relitto del *Titanic*
+- Scoperta del relitto del Titanic
 - Accordi di Schengen (prima firma)
 - Live Aid
 - Windows 1.0
 - Nintendo Entertainment System (NES)
-- Scoperta del relitto del Titanic con sonar/ROV
 
 # 1986
 - Disastro nucleare di Černobyl'
 - Disastro dello Space Shuttle Challenger
-- Attentato alla discoteca La Belle di Berlino
 - Apertura del maxiprocesso di Palermo
 - Primo worm di Internet (BIND/Unix exploit vari)
 
 # 1987
 - Crack di Wall Street (Lunedì nero)
-- Trattato INF tra Stati Uniti e URSS
-- Prima Intifada
 - GIF 87a
 
 # 1988
-- Disastro aereo di Lockerbie
-- Fine della guerra Iran-Iraq
-- Terremoto in Armenia
 - Elezione di George H. W. Bush
 - JPEG (avvio standardizzazione)
 - Primo cavo transoceanico in fibra ottica (TAT-8)
@@ -128,7 +118,6 @@ Esce nello stesso anno anche lo Sinclair ZX Spectrum, il rivale diretto del C64.
 # 1989
 - Caduta del muro di Berlino
 - Proteste di piazza Tienanmen
-- Rivoluzione romena
 - Proposta del World Wide Web (CERN)
 - Game Boy
 
@@ -144,7 +133,6 @@ Esce nello stesso anno anche lo Sinclair ZX Spectrum, il rivale diretto del C64.
 - Dissoluzione dell'Unione Sovietica
 - Guerra del Golfo
 - Indipendenza di Croazia e Slovenia
-- Fine dell'apartheid (abrogazione delle leggi principali in Sudafrica)
 - Linux (primo rilascio del kernel)
 - Apertura del World Wide Web al pubblico
 - GSM (prima chiamata commerciale)
@@ -153,15 +141,12 @@ Esce nello stesso anno anche lo Sinclair ZX Spectrum, il rivale diretto del C64.
 # 1992
 - Trattato di Maastricht
 - Stragi di Capaci e via D'Amelio
-- Conferenza di Rio sull'ambiente
 - Inchiesta Mani pulite
 - Primo SMS commerciale
 - Windows 3.1
 
 # 1993
 - Dissoluzione della Cecoslovacchia
-- Accordi di Oslo
-- Attentato al World Trade Center
 - Nascita dell'Unione Europea (entrata in vigore di Maastricht)
 - Mosaic (browser grafico)
 - Pentium (Intel)
@@ -169,17 +154,12 @@ Esce nello stesso anno anche lo Sinclair ZX Spectrum, il rivale diretto del C64.
 
 # 1994
 - Elezione di Nelson Mandela presidente del Sudafrica
-- Genocidio del Ruanda
-- Apertura dell'Eurotunnel
 - Mondiali di calcio negli Stati Uniti
 - Netscape Navigator
 - QR code
 - PlayStation
 
 # 1995
-- Ingresso di Austria, Finlandia e Svezia nell'UE
-- Accordi di Dayton
-- Attentato di Oklahoma City
 - Attacco con gas sarin nella metropolitana di Tokyo
 - Windows 95
 - Java e JavaScript
@@ -188,8 +168,6 @@ Esce nello stesso anno anche lo Sinclair ZX Spectrum, il rivale diretto del C64.
 
 # 1996
 - Clonazione della pecora Dolly
-- Giochi olimpici di Atlanta
-- Accordi di pace in Cecenia (Hassavyurt)
 - Elezione di Romano Prodi in Italia
 - Deep Blue batte Kasparov (prima partita)
 - Hotmail
@@ -198,7 +176,6 @@ Esce nello stesso anno anche lo Sinclair ZX Spectrum, il rivale diretto del C64.
 # 1997
 Clippy
 - Restituzione di Hong Kong alla Cina
-- Protocollo di Kyoto
 - Morte di Diana Spencer
 - Atterraggio di Mars Pathfinder
 - Deep Blue batte Kasparov nel match
@@ -206,9 +183,7 @@ Clippy
 - Netflix (fondazione)
 
 # 1998
-- Accordo del Venerdì Santo in Irlanda del Nord
 - Fondazione di Google
-- Crisi finanziaria russa
 - Lancio del primo modulo della Stazione Spaziale Internazionale
 - Fondazione di Google
 - MP3 player portatili (Rio PMP300)
@@ -216,8 +191,6 @@ Clippy
 # 1999
 - Introduzione dell'euro (scritturale)
 - Guerra del Kosovo
-- Terremoto di İzmit in Turchia
-- Ritorno di Macao alla Cina
 - Napster
 - Bluetooth (specifiche 1.0)
 - GeForce 256
@@ -226,8 +199,6 @@ Clippy
 Y2K
 - Elezioni presidenziali USA (Bush vs Gore)
 - Giochi olimpici di Sydney
-- Incontro intercoreano a Pyongyang
-- Fine del conflitto in Irlanda del Nord (istituzioni attive)
 - USB Flash Drive
 - Wikipedia (fase iniziale/Nupedia)
 - PlayStation 2
@@ -243,15 +214,12 @@ IE6
 
 # 2002
 - Entrata in circolazione dell'euro (monete e banconote)
-- Creazione della Corte penale internazionale
-- Attentato di Bali
 - Mozilla Firefox (Phoenix)
 - LinkedIn
 - Roomba
 
 # 2003
 - MySpace
-- Invasione dell'Iraq
 - Completamento del Progetto Genoma Umano
 - Epidemia di SARS
 - Disastro dello Space Shuttle Columbia
@@ -262,17 +230,13 @@ IE6
 # 2004
 - Allargamento dell'UE a 10 nuovi Stati
 - Tsunami dell'Oceano Indiano
-- Attentati di Madrid
-- Rivoluzione arancione in Ucraina
 - Facebook
 - Gmail
 - Firefox 1.0
 
 # 2005
-- Attentati di Londra
 - Uragano Katrina
 - Morte di Giovanni Paolo II ed elezione di Benedetto XVI
-- Referendum costituzionale in Francia (bocciatura Costituzione UE)
 - YouTube
 - Git
 - Google Maps
@@ -281,7 +245,6 @@ IE6
 - Mondiali di calcio in Germania (vittoria dell'Italia)
 - Condanna a morte di Saddam Hussein
 - Lancio di Twitter
-- Riclassificazione di Plutone come pianeta nano
 - Amazon Web Services (EC2/S3)
 - Wii
 
@@ -289,7 +252,6 @@ IE6
 - Vista
 - Inizio della crisi dei mutui subprime
 - Lancio del primo iPhone
-- Trattato di Lisbona
 - Elezione di Nicolas Sarkozy
 - Kindle
 - Android (annuncio/Open Handset Alliance)
@@ -297,25 +259,18 @@ IE6
 # 2008
 - Fallimento di Lehman Brothers e crisi finanziaria globale
 - Elezione di Barack Obama
-- Giochi olimpici di Pechino
-- Terremoto del Sichuan
 - Bitcoin (whitepaper e genesi)
 - Chrome
 - App Store e Android Market
 
 # 2009
-- Inizio della presidenza Obama
 - Pandemia di influenza A (H1N1)
 - Terremoto dell'Aquila
-- Accordi di Copenaghen sul clima
 - Blocco genesi di Bitcoin
 - WhatsApp
 
 # 2010
-- Disastro della piattaforma Deepwater Horizon
 - Terremoto di Haiti
-- Inizio delle Primavere arabe
-- Expo di Shanghai
 - iPad
 - Instagram
 - Stuxnet
