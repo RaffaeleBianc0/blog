@@ -1,0 +1,448 @@
+---
+title: "Cinquanta"
+description: "TODO"
+date: "2026-12-11"
+lastmod: "2026-12-14"
+categories: 
+  - "amarcord"
+image: "images/cover.png"
+draft: true
+---
+
+
+{{< tasto "Ctrl" >}}+{{< tasto "⬆️Shift" >}}+{{< tasto "Esc" >}} 
+
+"<a href='/blog/categories/amarcord/'>amarcord</a>"
+
+![](images/rainmeter.jpg)  
+
+{{< bottone link="https://github.com/zhongyang219/TrafficMonitor/blob/master/README_en-us.md" >}} TrafficMonitor (inglese) su GitHub {{< /bottone >}}  
+
+# TL;DR
+Compio 50 anni.  
+Quale miglior occasione per un bel post #amarcord, dentro al quale cacciare le cose accadute ogni anno che sono per me significative - per qualunque motivo non per forza _life-changing_.
+
+
+
+# 1976
+Vabbé nasco.  
+- Fondazione di Apple
+
+
+# 1977
+- Primo volo del Boeing 747 Shuttle Carrier / lancio del Space Shuttle Enterprise (test)
+- Lancio delle sonde Voyager 1 e Voyager 2
+- Morte di Elvis Presley
+- Primo film di *Star Wars*
+
+# 1978
+- Rapimento e omicidio di Aldo Moro
+- Elezione di Giovanni Paolo II
+- Nascita di Louise Brown, prima bimba nata con fecondazione in vitro
+- Accordi di Camp David
+- Intel 8086
+- Primo spam via email su ARPANET
+
+# 1979
+- Rivoluzione iraniana
+- Invasione sovietica dell'Afghanistan
+- Margaret Thatcher prima donna Primo Ministro del Regno Unito
+- VisiCalc (primo foglio di calcolo)
+- Compaq/Hayes modem standardizzazione iniziale e Usenet
+
+# 1980
+- Strage di Bologna
+- Terremoto dell'Irpinia
+- Assassinio di John Lennon
+- IBM PC-DOS / QDOS
+- Pac-Man in sala giochi
+
+# 1981
+- Primo volo dello Space Shuttle Columbia
+- Attentato a Giovanni Paolo II
+- Primi casi riconosciuti di AIDS
+- Matrimonio di Carlo e Diana
+
+# 1982
+- Guerra delle Falkland
+- Mondiali di calcio in Spagna (vittoria dell'Italia)
+- Entrata in vigore della Convenzione ONU sul diritto del mare
+- Commodore 64
+- Standard MIDI
+- Introduzione di TCP/IP come protocollo principale di ARPANET
+
+# 1983
+- Introduzione del protocollo TCP/IP su ARPANET
+- Sistema DNS
+- Linguaggio C++ (prima implementazione commerciale/esterna)
+- GNU Project
+
+# 1984
+- Assassinio di Indira Gandhi
+- Disastro chimico di Bhopal
+- Giochi olimpici di Los Angeles
+- Lancio del primo Macintosh
+- CD-ROM per dati
+- Domain Name System (.com, .org, .edu)
+
+# 1985
+- Michail Gorbačëv segretario generale del PCUS
+- Scoperta del relitto del *Titanic*
+- Accordi di Schengen (prima firma)
+- Live Aid
+- Windows 1.0
+- Nintendo Entertainment System (NES)
+- Scoperta del relitto del Titanic con sonar/ROV
+
+# 1986
+- Disastro nucleare di Černobyl'
+- Disastro dello Space Shuttle Challenger
+- Attentato alla discoteca La Belle di Berlino
+- Apertura del maxiprocesso di Palermo
+- Primo worm di Internet (BIND/Unix exploit vari)
+
+# 1987
+- Crack di Wall Street (Lunedì nero)
+- Trattato INF tra Stati Uniti e URSS
+- Prima Intifada
+- GIF 87a
+
+# 1988
+- Disastro aereo di Lockerbie
+- Fine della guerra Iran-Iraq
+- Terremoto in Armenia
+- Elezione di George H. W. Bush
+- JPEG (avvio standardizzazione)
+- Primo cavo transoceanico in fibra ottica (TAT-8)
+
+# 1989
+- Caduta del muro di Berlino
+- Proteste di piazza Tienanmen
+- Rivoluzione romena
+- Proposta del World Wide Web (CERN)
+- Game Boy
+
+# 1990
+- Riunificazione della Germania
+- Liberazione di Nelson Mandela
+- Lancio del telescopio spaziale Hubble
+- Invasione del Kuwait da parte dell'Iraq
+- HTML iniziale e primo browser/server HTTP
+- Adobe Photoshop 1.0
+
+# 1991
+- Dissoluzione dell'Unione Sovietica
+- Guerra del Golfo
+- Indipendenza di Croazia e Slovenia
+- Fine dell'apartheid (abrogazione delle leggi principali in Sudafrica)
+- Linux (primo rilascio del kernel)
+- Apertura del World Wide Web al pubblico
+- GSM (prima chiamata commerciale)
+- MP3 (approvazione standard)
+
+# 1992
+- Trattato di Maastricht
+- Stragi di Capaci e via D'Amelio
+- Conferenza di Rio sull'ambiente
+- Inchiesta Mani pulite
+- Primo SMS commerciale
+- Windows 3.1
+
+# 1993
+- Dissoluzione della Cecoslovacchia
+- Accordi di Oslo
+- Attentato al World Trade Center
+- Nascita dell'Unione Europea (entrata in vigore di Maastricht)
+- Mosaic (browser grafico)
+- Pentium (Intel)
+- Doom
+
+# 1994
+- Elezione di Nelson Mandela presidente del Sudafrica
+- Genocidio del Ruanda
+- Apertura dell'Eurotunnel
+- Mondiali di calcio negli Stati Uniti
+- Netscape Navigator
+- QR code
+- PlayStation
+
+# 1995
+- Ingresso di Austria, Finlandia e Svezia nell'UE
+- Accordi di Dayton
+- Attentato di Oklahoma City
+- Attacco con gas sarin nella metropolitana di Tokyo
+- Windows 95
+- Java e JavaScript
+- Lancio di Amazon ed eBay
+- DVD (specifiche)
+
+# 1996
+- Clonazione della pecora Dolly
+- Giochi olimpici di Atlanta
+- Accordi di pace in Cecenia (Hassavyurt)
+- Elezione di Romano Prodi in Italia
+- Deep Blue batte Kasparov (prima partita)
+- Hotmail
+- Palm Pilot
+
+# 1997
+Clippy
+- Restituzione di Hong Kong alla Cina
+- Protocollo di Kyoto
+- Morte di Diana Spencer
+- Atterraggio di Mars Pathfinder
+- Deep Blue batte Kasparov nel match
+- Wi-Fi (IEEE 802.11)
+- Netflix (fondazione)
+
+# 1998
+- Accordo del Venerdì Santo in Irlanda del Nord
+- Fondazione di Google
+- Crisi finanziaria russa
+- Lancio del primo modulo della Stazione Spaziale Internazionale
+- Fondazione di Google
+- MP3 player portatili (Rio PMP300)
+
+# 1999
+- Introduzione dell'euro (scritturale)
+- Guerra del Kosovo
+- Terremoto di İzmit in Turchia
+- Ritorno di Macao alla Cina
+- Napster
+- Bluetooth (specifiche 1.0)
+- GeForce 256
+
+# 2000
+Y2K
+- Elezioni presidenziali USA (Bush vs Gore)
+- Giochi olimpici di Sydney
+- Incontro intercoreano a Pyongyang
+- Fine del conflitto in Irlanda del Nord (istituzioni attive)
+- USB Flash Drive
+- Wikipedia (fase iniziale/Nupedia)
+- PlayStation 2
+
+# 2001
+IE6
+- Attentati dell'11 settembre
+- Invasione dell'Afghanistan
+- Lancio di Wikipedia
+- iPod e iTunes
+- Windows XP
+- Xbox
+
+# 2002
+- Entrata in circolazione dell'euro (monete e banconote)
+- Creazione della Corte penale internazionale
+- Attentato di Bali
+- Mozilla Firefox (Phoenix)
+- LinkedIn
+- Roomba
+
+# 2003
+- MySpace
+- Invasione dell'Iraq
+- Completamento del Progetto Genoma Umano
+- Epidemia di SARS
+- Disastro dello Space Shuttle Columbia
+- iTunes Store
+- WordPress
+- Skype
+
+# 2004
+- Allargamento dell'UE a 10 nuovi Stati
+- Tsunami dell'Oceano Indiano
+- Attentati di Madrid
+- Rivoluzione arancione in Ucraina
+- Facebook
+- Gmail
+- Firefox 1.0
+
+# 2005
+- Attentati di Londra
+- Uragano Katrina
+- Morte di Giovanni Paolo II ed elezione di Benedetto XVI
+- Referendum costituzionale in Francia (bocciatura Costituzione UE)
+- YouTube
+- Git
+- Google Maps
+
+# 2006
+- Mondiali di calcio in Germania (vittoria dell'Italia)
+- Condanna a morte di Saddam Hussein
+- Lancio di Twitter
+- Riclassificazione di Plutone come pianeta nano
+- Amazon Web Services (EC2/S3)
+- Wii
+
+# 2007
+- Vista
+- Inizio della crisi dei mutui subprime
+- Lancio del primo iPhone
+- Trattato di Lisbona
+- Elezione di Nicolas Sarkozy
+- Kindle
+- Android (annuncio/Open Handset Alliance)
+
+# 2008
+- Fallimento di Lehman Brothers e crisi finanziaria globale
+- Elezione di Barack Obama
+- Giochi olimpici di Pechino
+- Terremoto del Sichuan
+- Bitcoin (whitepaper e genesi)
+- Chrome
+- App Store e Android Market
+
+# 2009
+- Inizio della presidenza Obama
+- Pandemia di influenza A (H1N1)
+- Terremoto dell'Aquila
+- Accordi di Copenaghen sul clima
+- Blocco genesi di Bitcoin
+- WhatsApp
+
+# 2010
+- Disastro della piattaforma Deepwater Horizon
+- Terremoto di Haiti
+- Inizio delle Primavere arabe
+- Expo di Shanghai
+- iPad
+- Instagram
+- Stuxnet
+
+# 2011
+- Morte di Osama bin Laden
+- Disastro nucleare di Fukushima
+- Guerra civile in Libia e morte di Mu'ammar Gheddafi
+- Dimissioni di Silvio Berlusconi
+- Siri
+- Watson vince a Jeopardy!
+- Snapchat
+
+# 2012
+- Atterraggio del rover Curiosity su Marte
+- Giochi olimpici di Londra
+- Scoperta del bosone di Higgs
+- Rielezione di Barack Obama
+- AlexNet / svolta Deep Learning
+- Raspberry Pi
+
+# 2013
+- Elezione di Papa Francesco
+- Inizio delle proteste di Euromaidan in Ucraina
+- Rivelazioni di Edward Snowden sulla NSA
+- Morte di Nelson Mandela
+- PlayStation 4 e Xbox One
+- Ethereum (whitepaper)
+
+# 2014
+- Annessione della Crimea da parte della Russia
+- Epidemia di Ebola in Africa occidentale
+- Giochi olimpici invernali di Soči
+- Scomparsa del volo Malaysia Airlines MH370
+- Docker 1.0
+- Swift (Apple)
+
+# 2015
+- Accordo di Parigi sul clima
+- Accordo sul nucleare iraniano
+- Attentati di Parigi del 13 novembre
+- Crisi dei migranti in Europa
+- AlphaGo batte campione europeo
+- TensorFlow (open source)
+- Apple Watch
+
+# 2016
+- Referendum sulla Brexit nel Regno Unito
+- Elezione di Donald Trump
+- Accordo di pace in Colombia (FARC)
+- Terremoti nel Centro Italia
+- AlphaGo batte Lee Sedol
+- Pokémon GO
+- Waymo (spin-off)
+
+# 2017
+- Inizio del primo mandato di Donald Trump
+- Referendum sull'indipendenza della Catalogna
+- Attacco chimico a Khan Shaykhun
+- Sconfitta territoriale dell'ISIS in Iraq
+- Paper "Attention Is All You Need" (Transformer)
+- Nintendo Switch
+- Picco del primo boom Bitcoin
+
+# 2018
+- Incontro tra Donald Trump e Kim Jong-un a Singapore
+- Crollo del ponte Morandi a Genova
+- Giochi olimpici invernali di Pyeongchang
+- Entrata in vigore del GDPR nell'UE
+- BERT
+- GitHub acquisita da Microsoft
+
+# 2019
+- Incendio della cattedrale di Notre-Dame a Parigi
+- Prime segnalazioni di COVID-19 a Wuhan
+- Proteste a Hong Kong
+- Vittoria elettorale di Boris Johnson
+- Prima immagine di un buco nero (EHT)
+- GPT-2
+- Avvio commerciale 5G
+
+# 2020
+- Adobe Flash ritirato
+- Pandemia di COVID-19
+- Brexit effettiva (uscita formale dall'UE)
+- Elezione di Joe Biden
+- Accordi di Abramo
+- Apple Silicon (M1)
+- GPT-3
+- AlphaFold 2
+
+# 2021
+- Assalto a Capitol Hill
+- Ritiro USA dall'Afghanistan e ritorno dei Talebani
+- Giochi olimpici di Tokyo
+- Lancio del telescopio James Webb
+- GitHub Copilot (anteprima)
+- Windows 11
+
+# 2022
+- ChatGPT
+- Invasione russa dell'Ucraina
+- Morte di Elisabetta II
+- Mondiali di calcio in Qatar
+- Raggiungimento degli 8 miliardi di abitanti sulla Terra
+- Stable Diffusion
+- James Webb (prime immagini)
+
+# 2023
+- Twitter viene ribattezzato "X"
+- Inizio della guerra Israele-Hamas
+- Incoronazione di Carlo III
+- Alluvioni in Emilia-Romagna
+- Accordo UE sull'AI Act (intesa politica)
+- GPT-4
+- Vision Pro (annuncio)
+
+# 2024
+- Elezioni presidenziali negli Stati Uniti (ritorno di Donald Trump)
+- Giochi olimpici di Parigi
+- Caduta del regime di Bashar al-Assad in Siria
+- Elezioni del Parlamento europeo
+- Sora / modelli video generativi su larga scala
+- Claude 3.5 / Gemini 1.5-2.0
+- Blackwell (NVIDIA)
+
+# 2025
+- Inizio del secondo mandato di Donald Trump
+- Giubileo ordinario della Chiesa cattolica
+- Elezione di Papa Leone XIV
+- Expo di Osaka
+- Modelli di ragionamento (reasoning) open-weight e proprietari di massa
+- Agenti software integrati in IDE e OS
+
+# 2026
+- Giochi olimpici invernali di Milano-Cortina
+- Mondiali di calcio in Nord America (Canada, Messico, USA)
+- Missione Artemis II (volo lunare con equipaggio)
+- Elezioni di medio termine negli Stati Uniti
+- Adozione diffusa di modelli multimodali nativi e agenti locali
