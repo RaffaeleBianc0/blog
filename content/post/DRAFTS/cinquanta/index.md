@@ -25,51 +25,48 @@ Quale miglior occasione per un bel post #amarcord, dentro al quale cacciare le c
 
 
 # 1976
-Vabbé nasco.  
-- Fondazione di Apple
-
+Nasco.  
+E' l'anno del terremoto in Friuli, mia mamma lo ha vissuto in ospedale quando stava per partorirmi.  
+In Cina muore Mao Tse-Tung, che conosco soprattutto come simbolo di roba vecchia, "dell'epoca di Mao Tse-Tung".  
+Vola per la prima volta il Concorde, ricordo che era fighissimo, molto più veloce degli altri aerei di linea, consumava un fottio, e soprattutto aveva il muso che si abbassava per agevolare la visuale dei piloti durante decollo e/o atterraggio, e da bimbo mi chiedevo "ma perché non fanno tutti gli aerei con questo sistema?".  
+E' anche l'anno di fondazione di Apple, azienda protagonista delle più accese diatribe nerd (Apple VS Windows, Apple VS Android, Apple VS qualunquecosa), nelle quali per me è sempre stata _dall'altra parte_ come si meritano tutte le aziende che funzionano soprattutto grazie al proprio reparto marketing.  
+Nasce Microsoft come marchio registrato, e ancora oggi sono "cliente" di questa azienda nella gran parte delle mie attività.  
+JVC lancia il formato VHS in Giappone. Quante videocassette ho registrato da bimbo, il 75% delle quali era l'intera filmografia di Bud Spencer e Terence Hill man mano che uscivano in TV.  
+Nasce la CPU Zilog Z80, uno dei progetti del nostro Federico Faggin, e cuore di tanti home computer (ZX Spectrum, MSX, Amstrad CPC) che sono esistiti nello stesso periodo del mio adorato Commodore 64.  
+Nasce anche la crittografia a chiave pubblica, la base matematica su cui si regge ancora oggi la sicurezza di internet.
 
 # 1977
-- Primo volo del Boeing 747 Shuttle Carrier / lancio del Space Shuttle Enterprise (test)
-- Lancio delle sonde Voyager 1 e Voyager 2
-- Morte di Elvis Presley
-- Primo film di *Star Wars*
+Muore Elvis Presley. Non che mi sia mai piaciuta la sua musica, però il rock sì, parecchio, e lui c'entra ben qualcosa.  
+Viene mozzata l'ultima testa con la ghigliottina in Francia, che è anche l'ultima esecuzione capitale in tutta Europa.  
+Ultimo caso al mondo di vaiolo, la prima malattia umana nella storia a essere debellata grazie a una campagna vaccinale globale; ma non l'ultima, e nonostante questo esistono i no-vax.  
+La NASA lancia due sonde interstellari con a bordo il Voyager Golden Record, un disco d'oro con suoni, immagini e musica della Terra, incluso Chuck Berry; oggi sono gli oggetti costruiti dall'uomo più lontani nello spazio. Quand'ero piccolo provavo ad immaginarmi il giradischi alieno su cui sarebbe stato appoggiato questo disco.  
+Ma soprattutto esce il primo Star Wars, senza il quale non avremmo mai avuto dieci anni più tardi uno dei film che ricordo con più affetto: SpaceBalls.  
+Esce l'Atari 2600, console domestica con cartucce intercambiabili, la prima di una lunga serie.
+Nasce Oracle, che porta sul mercato il primo database relazionale SQL commerciale; tutta la mia vita professionale ha avuto a che fare anche con questo tipo di software, anche se quasi mai quello di Oracle.
 
 # 1978
-- Rapimento e omicidio di Aldo Moro
-- Elezione di Giovanni Paolo II
-- Nascita di Louise Brown, prima bimba nata con fecondazione in vitro
-- Accordi di Camp David
-- Intel 8086
-- Primo spam via email su ARPANET
+Il caso Aldo Moro, l'elezione di Giovanni Paolo II, la prima bimba nata con fecondazione in vitro.  
+Ma soprattutto nasce l'Intel 8086, capostipite dell'architettura x86 che sta alla base del funzionamento dei PC ancora oggi.  
+E compare il primo spam via email su ARPANET: in pratica internet comincia a dare fastidio molto prima di esistere.
 
 # 1979
-- Rivoluzione iraniana
-- Invasione sovietica dell'Afghanistan
-- Margaret Thatcher prima donna Primo Ministro del Regno Unito
-- VisiCalc (primo foglio di calcolo)
-- Compaq/Hayes modem standardizzazione iniziale e Usenet
+Margaret Thatcher è la prima donna Primo Ministro del Regno Unito.  
+Nasce VisiCalc, il primo antenato di Excel.  
+Nasce Usenet, la rete di messaggi antenata di forum, Reddit, e Gruppi Facebook, senza il moderno cancro algoritmico naturalmente.
 
 # 1980
-- Strage di Bologna
-- Terremoto dell'Irpinia
-- Assassinio di John Lennon
-- IBM PC-DOS / QDOS
-- Pac-Man in sala giochi
+Strage di Bologna, terremoto dell'Irpinia, assassinio di John Lennon.  
+Nasce QDOS, di cui l'anno dopo Microsoft acquisirà i diritti per ribattezzarlo PC-DOS e più avanti MS-DOS, il sistema operativo di buona parte della mia vita, dove ho imparato tante cose, alcune delle quali utilizzo ancora quotidianamente per lavoro.  
+Pac-Man è il primo videogame ad "uscire" dalle sale giochi per diventare un'icona pop conosciuta da chiunque.
 
 # 1981
-- Primo volo dello Space Shuttle Columbia
-- Attentato a Giovanni Paolo II
-- Primi casi riconosciuti di AIDS
-- Matrimonio di Carlo e Diana
+Attentato a Giovanni Paolo II, primi casi riconosciuti di AIDS, matrimonio di Carlo e Diana.
 
 # 1982
-- Guerra delle Falkland
-- Mondiali di calcio in Spagna (vittoria dell'Italia)
-- Entrata in vigore della Convenzione ONU sul diritto del mare
-- Commodore 64
-- Standard MIDI
-- Introduzione di TCP/IP come protocollo principale di ARPANET
+L'Italia vince ai mondiali di calcio in Spagna.  
+Nasce lo standard MIDI, che consente di far dialogare tra loro strumenti musicali elettronici come tastiere, PC, controller vari.  
+Introduzione di TCP/IP come protocollo principale di ARPANET, ed ancora oggi protocollo alla base di tutte le reti di computer, compreso internet.
+Ma soprattutto il Commodore 64 invade il mercato e la mia infanzia.  
 
 # 1983
 - Introduzione del protocollo TCP/IP su ARPANET
