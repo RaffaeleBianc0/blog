@@ -45,9 +45,12 @@ Esce l'Atari 2600, console domestica con cartucce intercambiabili, la prima di u
 Nasce Oracle, che porta sul mercato il primo database relazionale SQL commerciale; tutta la mia vita professionale ha avuto a che fare anche con questo tipo di software, anche se quasi mai quello di Oracle.
 
 # 1978
-Il caso Aldo Moro, l'elezione di Giovanni Paolo II, la prima bimba nata con fecondazione in vitro.  
+Il caso Aldo Moro, l'elezione di Giovanni Paolo II, la chiusura dei manicomi, la prima bimba nata con fecondazione in vitro.  
 Ma soprattutto nasce l'Intel 8086, capostipite dell'architettura x86 che sta alla base del funzionamento dei PC ancora oggi.  
-E compare il primo spam via email su ARPANET: in pratica internet comincia a dare fastidio molto prima di esistere.
+E compare il primo spam via email su ARPANET: in pratica internet comincia a dare fastidio molto prima di esistere.  
+Esce in Giappone Space Invaders, l'arcade di Taito che fa esplodere l'industria dei videogiochi da sala, causando perfino una temporanea carenza delle monetine necessarie per giocarci.
+Viene messa online la prima BBS a Chicago, inaugurando l'era delle bacheche elettroniche via modem: molti anni dopo ho usato le BBS non tramite telefono, ma tramite radio, grazie a mio papà che quando era radioamatore aveva interfacciato il 286 con un modem credo autocostruito, con il quale collegarsi ad alcune BBS dalle quali scaricavo le versioni aggiornate di PKZIP, ARJ, VSCAN, VSHIELD e tanti altri famosi programmi per MS-DOS.
+Texas Instruments mette sul mercato il Grillo Parlante, un giocattolo educativo che introduce per la prima volta la sintesi vocale su singolo chip (LPC) a basso costo. Ce l'aveva mio fratello almeno 7 anni più tardi. "Riprova e controlla!".  
 
 # 1979
 Margaret Thatcher è la prima donna Primo Ministro del Regno Unito.  
