@@ -82,19 +82,15 @@ Ma soprattutto il **Commodore 64** invade il mercato e la mia infanzia, diventer
 Esce nello stesso anno anche lo **Sinclair ZX Spectrum**, il rivale diretto del C64.  
 
 # 1983
-Arresto di Enzo Tortora.
+Arresto di Enzo Tortora.  
+Esce l'**Apple Lisa**, il primo personal computer commerciale con interfaccia grafica e mouse, che come spesso accade in casa Apple è tecnicamente una bomba ma esageratamente costoso.  
+Prime specifiche ufficiali del Domain Name System (**DNS**, RFC 882 e RFC 883) per sostituire il file statico HOSTS.TXT ormai ingestibile; interessante che il file "hosts" si usi ancora oggi per forzare la risoluzione degli hostname su IP a piacere.  
+Bjarne Stroustrup progetta le funzionalità chiave del linguaggio **C++**, protagonista dello sviluppo software ancora oggi e pure di un paio di miei esami universitari.  
+Richard Stallman annuncia su Usenet il progetto **GNU** per creare un sistema operativo libero compatibile con Unix, gettando le basi filosofiche e tecniche del software libero, e in seguito dell'ecosistema GNU/Linux, che uso attualmente con grande soddisfazione sui computer meno potenti e che sto meditando di adottare anche per l'uso quotidiano su PC personale.  
 
-- Sistema **DNS** Nel novembre 1983 Paul Mockapetris pubblica le prime specifiche ufficiali del Domain Name System (RFC 882 e RFC 883) per sostituire il file statico HOSTS.TXT ormai ingestibile (la prima implementazione operativa arriverà l'anno dopo, nel 1984).
-- Linguaggio **C++** Nel 1983 Bjarne Stroustrup rinomina il suo "C with Classes" in C++ e ne introduce le funzionalità chiave (funzioni virtuali, overloading, riferimenti), ma la prima release commerciale (Cfront 1.0) e il libro di riferimento escono nell'ottobre 1985.
-- **GNU Project** Richard Stallman annuncia su Usenet il progetto GNU per creare un sistema operativo libero compatibile con Unix, gettando le basi filosofiche e tecniche del software libero (e in seguito dell'ecosistema GNU/Linux).
+TODO DA QUI
 
-Crisi dei videogiochi del 1983 (USA): Il mercato nordamericano delle console collassa sotto il peso di cloni scadenti e cartucce invendute (simbolo: la sepoltura delle copie di E.T. di Atari nel deserto del New Mexico), spianando la strada agli home computer (come il C64) e, poco dopo, al dominio giapponese.
-
-Lancio del Nintendo Famicom in Giappone (15 luglio): Esce la console a 8 bit che in Occidente diventerà il NES (1985), salvando e rifondando l'industria videoludica.
-
-Apple Lisa (gennaio): Primo personal computer commerciale di massa con interfaccia grafica (GUI) e mouse; tecnicamente rivoluzionario, ma commercialmente stroncato dal prezzo proibitivo (quasi 10.000 dollari).
-
-Microsoft Word 1.0 e annuncio di Windows 1.0 (ottobre–novembre): Esce la prima versione di Word per MS-DOS (con supporto al mouse) e Bill Gates annuncia ufficialmente Windows 1.0 (che però uscirà solo due anni dopo, nel novembre 1985).
+Microsoft Word 1.0 e annuncio di Windows 1.0 (ottobre–novembre): Esce la prima versione di Word per MS-DOS (con supporto al mouse) e Bill Gates annuncia ufficialmente Windows 1.0 (che però uscirà solo due anni dopo, nel novembre 1985).  
 
 Motorola DynaTAC 8000X (approvazione FCC settembre 1983, vendita 1984): Il primo telefono cellulare portatile approvato per l'uso commerciale ("il mattone").
 
