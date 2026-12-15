@@ -83,31 +83,33 @@ Esce nello stesso anno anche lo **Sinclair ZX Spectrum**, il rivale diretto del 
 
 # 1983
 Arresto di Enzo Tortora.  
-Esce l'**Apple Lisa**, il primo personal computer commerciale con interfaccia grafica e mouse, che come spesso accade in casa Apple è tecnicamente una bomba ma esageratamente costoso.  
+Esce l'**Apple Lisa**, il primo personal computer commerciale con interfaccia grafica e mouse, che come spesso accade in casa Apple è tecnicamente ok ma esageratamente costoso.  
 Prime specifiche ufficiali del Domain Name System (**DNS**, RFC 882 e RFC 883) per sostituire il file statico HOSTS.TXT ormai ingestibile; interessante che il file "hosts" si usi ancora oggi per forzare la risoluzione degli hostname su IP a piacere.  
-Bjarne Stroustrup progetta le funzionalità chiave del linguaggio **C++**, protagonista dello sviluppo software ancora oggi e pure di un paio di miei esami universitari.  
-Richard Stallman annuncia su Usenet il progetto **GNU** per creare un sistema operativo libero compatibile con Unix, gettando le basi filosofiche e tecniche del software libero, e in seguito dell'ecosistema GNU/Linux, che uso attualmente con grande soddisfazione sui computer meno potenti e che sto meditando di adottare anche per l'uso quotidiano su PC personale.  
-
-TODO DA QUI
-
-Microsoft Word 1.0 e annuncio di Windows 1.0 (ottobre–novembre): Esce la prima versione di Word per MS-DOS (con supporto al mouse) e Bill Gates annuncia ufficialmente Windows 1.0 (che però uscirà solo due anni dopo, nel novembre 1985).  
-
-Motorola DynaTAC 8000X (approvazione FCC settembre 1983, vendita 1984): Il primo telefono cellulare portatile approvato per l'uso commerciale ("il mattone").
-
-CD-ROM e standard MIDI sul mercato: Debuttano al pubblico i primi synth MIDI interoperabili (gennaio) e Philips/Sony definiscono lo standard Yellow Book per usare il Compact Disc come supporto dati (CD-ROM).
+Bjarne Stroustrup progetta le funzionalità chiave del linguaggio **C++**, protagonista dello sviluppo software ancora oggi e pure di almeno un paio di miei esami universitari.  
+Richard Stallman annuncia su Usenet il progetto **GNU** per creare un sistema operativo libero compatibile con Unix, gettando le basi filosofiche e tecniche del software libero, e in seguito dell'ecosistema GNU/Linux; Linux uso ancora oggi con soddisfazione sui computer meno potenti, e sto meditando di adottarlo anche per l'uso quotidiano sul PC personale.  
+Microsoft rilascia Word 1.0 per MS-DOS, e annuncia i lavori in corso su Windows 1.0; credo di averlo anche provato sul PC 8086 di un amico, quando si smanettava con DOS, GWBasic e Turbo Pascal.  
+Viene approvato per l'uso commerciale il primo telefono cellulare portatile, il "mattone" Motorola DynaTAC 8000X. Il primo cellulare TACS che avrei usato invece sarebbe arrivato 13 anni più tardi.  
+Philips/Sony definiscono lo standard Yellow Book per usare il Compact Disc come supporto dati (CD-ROM); quanti ne avrei masterizzati una quindicina d'anni più tardi!
 
 # 1984
-- Lancio del primo Macintosh
-- CD-ROM per dati
-- Domain Name System (.com, .org, .edu)
+Apple ci riprova: con il lancio del primo **Macintosh** porta l'interfaccia grafica e il mouse sulle scrivanie, stavolta ad un prezzo più accessibile - ammesso di considerare 2495$ del 1984, corrispondenti a circa 7550€ nel 2026, un prezzo "accessibile" per un computer.  
+William Gibson scrive **Neuromante**, il romanzo che definisce l'immaginario cyberpunk, che mi affascina da fine anni '90. Già in coda di lettura, prima o poi ci arrivo.   
+Michael Dell fonda nella sua stanza del dormitorio universitario la **Dell Computer**, azienda che rivoluzionerà il mercato dei PC grazie alla vendita diretta su misura, nonché mio marchio preferito di PC per moltissimi anni, fino a quando ho scoperto i ThinkPad.  
+Esce lo **Psion Organiser**, il primo palmare tascabile; ne ho visti un paio, sognavo di averne uno, ma forse ancora di più sognavo di poter avere un _motivo_ per cui mi fosse utile davvero.  
+Aleksej Pažitnov crea **Tetris**, una di quelle idee semplici ma geniali, che ho giocato un po' ovunque: il mitico cabinato dove fare i doppi, l'ottima versione per GameBoy (anche questa molto divertente in doppio, per chi ha potuto provare la connessione di 2 GameBoy via cavo), le orrende versioni per PC e C64, e tante re-interpretazioni sul tema un po' dappertutto.  
+Esce anche **Elite**, un videogame di cui ho sempre letto grandi lodi, ma che non ho nemmeno mai visto. Rimedierò. Forse.
+Vengono messi in funzione i primi **DNS** e definiti i primi domini di primo livello (come .com, .org, .edu).  
+Nasce lo standard IBM **PC/AT con Intel 80286**, fissando lo standard hardware del decennio. Papà aveva portato a casa un 286 su un gigantesco case tower, che è stato il PC su cui ho imparato più informatica tra tutti.  
 
 # 1985
-- Michail Gorbačëv segretario generale del PCUS
-- Scoperta del relitto del Titanic
-- Accordi di Schengen (prima firma)
-- Live Aid
-- Windows 1.0
-- Nintendo Entertainment System (NES)
+**Michail Gorbačëv** diventa segretario generale del PCUS, avviando glasnost' e perestrojka, qualunque cosa siano. Io mi ricordo solo la macchia sulla pelata. Ero piccolo.  
+Si scopre il relitto del **Titanic**, protagonista di uno dei film più famosi e devo dire pure bello, non per la parte romantica che mi interessa poco, ma per tutto il resto.  
+Si tiene il **Live Aid**, gigantesco concerto per beneficienza.  
+Si scopre il **buco nell'ozono** sopra l'Antartide, protagonista delle discussioni sull'ambiente per decenni, prima che "global warming" diventasse più trendy.  
+**Francesco Cossiga** viene eletto Presidente della Repubblica; mi ricordo che era soprannominato "il picconatore", anche Forattini lo disegnava sempre col piccone.  
+Commodore lancia l'**Amiga 1000**, un personal computer rivoluzionario e molto avanti rispetto ai PC e ai Mac dell'epoca.
+Intel presenta l'**80386**, CPU che porta l'architettura x86 a 32 bit; dopo il 286, in casa abbiamo avuto almeno fino al 1995 un 386DX-40, che era una variante AMD a 40MHz appunto, quindi un po' più veloce dei 33MHz massimi dell'originale Intel; ricordo che ci usavo Deluxe Paint II, Windows 3.1, e tanti videogame.  
+Esce **Super Mario Bros.** per NES, definendo lo standard moderno dei videogiochi platform a scorrimento orizzontale.  
 
 # 1986
 - Disastro nucleare di Černobyl'
