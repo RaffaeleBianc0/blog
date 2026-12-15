@@ -82,14 +82,14 @@ Ma soprattutto il **Commodore 64** invade il mercato e la mia infanzia, diventer
 Esce nello stesso anno anche lo **Sinclair ZX Spectrum**, il rivale diretto del C64.  
 
 # 1983
-Arresto di Enzo Tortora.  
-Esce l'**Apple Lisa**, il primo personal computer commerciale con interfaccia grafica e mouse, che come spesso accade in casa Apple è tecnicamente ok ma esageratamente costoso.  
+Arresto di Enzo **Tortora**.  
+Esce l'**Apple Lisa**, il primo personal computer commerciale con interfaccia grafica e mouse, che come spesso accade in casa Apple è tecnicamente ok ma esageratamente costoso: 10000$ (del 1983, che equivalgono a circa 32500$ del 2026).  
 Prime specifiche ufficiali del Domain Name System (**DNS**, RFC 882 e RFC 883) per sostituire il file statico HOSTS.TXT ormai ingestibile; interessante che il file "hosts" si usi ancora oggi per forzare la risoluzione degli hostname su IP a piacere.  
 Bjarne Stroustrup progetta le funzionalità chiave del linguaggio **C++**, protagonista dello sviluppo software ancora oggi e pure di almeno un paio di miei esami universitari.  
 Richard Stallman annuncia su Usenet il progetto **GNU** per creare un sistema operativo libero compatibile con Unix, gettando le basi filosofiche e tecniche del software libero, e in seguito dell'ecosistema GNU/Linux; Linux uso ancora oggi con soddisfazione sui computer meno potenti, e sto meditando di adottarlo anche per l'uso quotidiano sul PC personale.  
-Microsoft rilascia Word 1.0 per MS-DOS, e annuncia i lavori in corso su Windows 1.0; credo di averlo anche provato sul PC 8086 di un amico, quando si smanettava con DOS, GWBasic e Turbo Pascal.  
-Viene approvato per l'uso commerciale il primo telefono cellulare portatile, il "mattone" Motorola DynaTAC 8000X. Il primo cellulare TACS che avrei usato invece sarebbe arrivato 13 anni più tardi.  
-Philips/Sony definiscono lo standard Yellow Book per usare il Compact Disc come supporto dati (CD-ROM); quanti ne avrei masterizzati una quindicina d'anni più tardi!
+Microsoft rilascia **Word 1.0** per MS-DOS, e annuncia i lavori in corso su **Windows 1.0**; credo di averlo anche provato sul PC 8086 di un amico, quando si smanettava con DOS, GWBasic e Turbo Pascal.  
+Viene approvato per l'uso commerciale il **primo telefono cellulare portatile**, il "mattone" Motorola DynaTAC 8000X. Il primo cellulare TACS che avrei usato invece sarebbe arrivato 13 anni più tardi, sempre di Motorola.  
+Philips/Sony definiscono lo standard Yellow Book per usare il Compact Disc come supporto dati (**CD-ROM**); quanti ne avrei masterizzati una quindicina d'anni più tardi!
 
 # 1984
 Apple ci riprova: con il lancio del primo **Macintosh** porta l'interfaccia grafica e il mouse sulle scrivanie, stavolta ad un prezzo più accessibile - ammesso di considerare 2495$ del 1984, corrispondenti a circa 7550€ nel 2026, un prezzo "accessibile" per un computer.  
@@ -112,10 +112,16 @@ Intel presenta l'**80386**, CPU che porta l'architettura x86 a 32 bit; dopo il 2
 Esce **Super Mario Bros.** per NES, definendo lo standard moderno dei videogiochi platform a scorrimento orizzontale.  
 
 # 1986
-- Disastro nucleare di Černobyl'
-- Disastro dello Space Shuttle Challenger
-- Apertura del maxiprocesso di Palermo
-- Primo worm di Internet (BIND/Unix exploit vari)
+A **Černobyl'** esplode un reattore provocando la più grave catastrofe nucleare civile della storia, spargendo una nube radioattiva su gran parte d'Europa e segnando in modo irreversibile il dibattito sull'energia atomica. Ricordo i nonni che improvvisamente smisero di raccogliere la verdura dall'orto, e il referendum sul nucleare di qualche tempo dopo pesantemente pilotato a fini politici, dove la democrazia ha mostrato ancora una volta i suoi limiti.  
+**Esplode lo Space Shuttle Challenger** 73 secondi dopo il decollo da Cape Canaveral, in diretta televisiva mondiale. Mi sono sempre chiesto che livello pazzesco di complessità c'è in questi progetti, per farli esplodere al lancio nonostante la quantità di risorse messe in campo.  
+Si apre il **maxiprocesso di Palermo**, il più imponente procedimento penale mai celebrato contro Cosa Nostra, istruito dal pool antimafia guidato da Giovanni Falcone e Paolo Borsellino sulla base delle rivelazioni di Tommaso Buscetta.  
+L'Argentina vince i Mondiali di calcio in Messico trascinata da Diego Armando **Maradona**, autore nella stessa partita contro l'Inghilterra sia del "gol del secolo", sia della celebre "Mano de Dios". Non mi interessa il giuoco del pallone da quando ho finito le elementari, però questo gol rubato mi ha sempre fatto uno schifo marcio fin da bambino.  
+In Italia scoppia lo scandalo del **vino al metanolo**, che scopro solo ora potesse causare cecità permanente e morte.  
+Si diffonde **Brain**, il primo virus informatico della storia per sistemi MS-DOS, che si diffonde replicandosi nel boot sector dei floppy disk.  
+Steve Jobs acquista la divisione grafica della Lucasfilm da George Lucas e fonda la **Pixar**, destinata a rivoluzionare il cinema d'animazione digitale, e nel 2026 ancora protagonista di questo genere.  
+IBM lancia il PC Convertible, il suo primo computer portatile dotato dei nuovi **floppy disk rigidi da 3,5 pollici** da 720 KB al posto dei vecchi dischi flessibili (i veri "floppy" appunto) da 5,25 pollici. E anche i 3,5" si potevano forare con un accessorio meccanico per ottenere degli inaffidabili floppy con il doppio di capacità, 1,44MB, ma stavolta anche senza girarli sottosopra come i 5,25", cioè lo spazio raddoppiava tutto sulla stessa facciata. Più tardi nella storia sarebbe uscito anche lo standard a 2,88MB, di nuovo il doppio di prima, ma ormai era tardi, giravano già i CDROM.  
+Nasce lo standard industriale **SCSI**, che si pronuncia _skàsi_ per oscuri motivi; ho avuto uno scanner e la coppia lettore CD + masterizzatore della Plextor che si collegavano al PC tramite questo protocollo, serviva una scheda SCSI dedicata da installare dentro al PC, con mille fastidi legati ai driver, altro che "plug'n'play".  
+Esce **The Legend of Zelda** su Nintendo, il primo di una delle saghe più famose della storia dei videogiochi. Non ci ho mai giocato.  
 
 # 1987
 - Crack di Wall Street (Lunedì nero)
