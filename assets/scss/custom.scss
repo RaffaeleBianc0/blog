@@ -625,6 +625,20 @@ footer.site-footer {
   overflow: hidden;
 }
 
+.article-list--compact .article-image {
+  flex: 0 0 var(--image-size);
+  width: var(--image-size);
+  height: var(--image-size);
+  aspect-ratio: 1;
+}
+
+.article-list--compact .article-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .article-list--compact article.article--draft {
   background: #806b00;
   color: #fff;
