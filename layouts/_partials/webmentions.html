@@ -4,6 +4,11 @@
     {{ range (slice "like-of" "repost-of" "in-reply-to") }}
         <div class="webmentions-group" data-kind="{{ . }}" aria-live="polite"></div>
     {{ end }}
+    <div hidden>
+        {{ range (slice "world" "brand-bluesky" "brand-facebook" "brand-instagram" "brand-linkedin" "brand-mastodon" "brand-soundcloud" "brand-youtube") }}
+            <template data-webmention-icon="{{ . }}">{{ partial "helper/icon.html" . }}</template>
+        {{ end }}
+    </div>
 </section>
 <script>
 (() => {
@@ -14,6 +19,38 @@
     api.searchParams.set("target", container.dataset.target);
     api.searchParams.set("domain", container.dataset.domain);
     api.searchParams.set("per-page", "100");
+
+    const iconTemplates = new Map(
+        [...container.querySelectorAll("template[data-webmention-icon]")].map(template => [
+            template.dataset.webmentionIcon,
+            template
+        ])
+    );
+    const platformIcon = mention => {
+        const profile = mention.author && mention.author.url;
+        try {
+            const host = new URL(profile || mention["wm-source"]).hostname.toLowerCase();
+            if (host === "bsky.app" || host.endsWith(".bsky.social")) return "brand-bluesky";
+            if (host === "facebook.com" || host.endsWith(".facebook.com") || host === "fb.com") return "brand-facebook";
+            if (host === "instagram.com" || host.endsWith(".instagram.com")) return "brand-instagram";
+            if (host === "linkedin.com" || host.endsWith(".linkedin.com")) return "brand-linkedin";
+            if (host === "soundcloud.com" || host.endsWith(".soundcloud.com")) return "brand-soundcloud";
+            if (host === "youtube.com" || host.endsWith(".youtube.com") || host === "youtu.be") return "brand-youtube";
+            if (host.includes("mastodon") || host.endsWith(".social") && /\/@[^/]+/.test(new URL(profile || mention["wm-source"]).pathname)) {
+                return "brand-mastodon";
+            }
+        } catch {
+            return "world";
+        }
+        return "world";
+    };
+    const makeIcon = name => {
+        const template = iconTemplates.get(name) || iconTemplates.get("world");
+        const icon = template.content.firstElementChild.cloneNode(true);
+        icon.classList.add("webmentions-platform-icon");
+        icon.setAttribute("aria-hidden", "true");
+        return icon;
+    };
 
     fetch(api)
         .then(response => {
@@ -44,19 +81,31 @@
                 if (!group) continue;
                 const heading = document.createElement("h3");
                 heading.textContent = label;
-                const list = document.createElement("ul");
-                for (const mention of mentions) {
-                    const item = document.createElement("li");
-                    item.className = "h-cite";
+                const list = document.createElement("p");
+                list.className = "webmentions-list";
+                for (const [index, mention] of mentions.entries()) {
+                    if (index) list.append(document.createTextNode(", "));
+                    const item = document.createElement("span");
+                    item.className = "h-cite webmentions-entry";
                     const link = document.createElement("a");
                     link.className = "u-url p-name";
                     link.href = mention["wm-source"];
-                    link.textContent = (mention.author && mention.author.name) || mention["wm-source"];
+                    link.append(makeIcon(platformIcon(mention)));
+                    const author = mention.author || {};
+                    if (author.photo) {
+                        const avatar = document.createElement("img");
+                        avatar.className = "webmentions-avatar";
+                        avatar.src = author.photo;
+                        avatar.alt = "";
+                        avatar.loading = "lazy";
+                        link.append(avatar);
+                    }
+                    link.append(document.createTextNode(author.name || mention["wm-source"]));
                     item.append(link);
                     if (mention.content && mention.content.text) {
-                        const content = document.createElement("p");
+                        const content = document.createElement("span");
                         content.className = "p-content";
-                        content.textContent = mention.content.text;
+                        content.textContent = ` — ${mention.content.text}`;
                         item.append(content);
                     }
                     list.append(item);

@@ -936,18 +936,33 @@ strong, b {
     font-size: 1.8rem;
 }
 
-.webmentions-group ul {
+.webmentions-list {
     margin: 0;
-    padding-left: 20px;
 }
 
-.webmentions-group li,
-.webmentions-group p {
+.webmentions-group p,
+.webmentions-entry {
     color: var(--card-text-color-secondary);
 }
 
 .webmentions-group a {
     color: var(--accent-color);
+}
+
+.webmentions-platform-icon {
+    width: 1em;
+    height: 1em;
+    margin-right: .25em;
+    vertical-align: -.15em;
+}
+
+.webmentions-avatar {
+    width: 1em;
+    height: 1em;
+    margin-right: .25em;
+    border-radius: 50%;
+    object-fit: cover;
+    vertical-align: -.15em;
 }
 
 .syndications {
