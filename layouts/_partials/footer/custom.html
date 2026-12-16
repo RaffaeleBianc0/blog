@@ -40,9 +40,51 @@
             });
         }
 
+        function updateSubmenuExpansion() {
+            if (!mainMenu) {
+                return;
+            }
+
+            const submenus = Array.from(mainMenu.querySelectorAll("details"));
+            if (submenus.length === 0) {
+                return;
+            }
+
+            if (desktopSidebar.matches) {
+                leftSidebar?.classList.remove("menu-overflow", "sidebar-scrollable");
+            }
+
+            const wasShown = mainMenu.classList.contains("show");
+            if (!desktopSidebar.matches && !wasShown) {
+                mainMenu.classList.add("show");
+            }
+
+            submenus.forEach(submenu => {
+                submenu.open = true;
+            });
+            const fitsViewport = mainMenu.scrollHeight <= mainMenu.clientHeight + 1;
+
+            submenus.forEach(submenu => {
+                submenu.open = fitsViewport;
+            });
+            if (!desktopSidebar.matches && !wasShown) {
+                mainMenu.classList.remove("show");
+            }
+            scheduleSidebarOverflowUpdate();
+        }
+
+        function scheduleSubmenuExpansionUpdate() {
+            requestAnimationFrame(() => {
+                requestAnimationFrame(updateSubmenuExpansion);
+            });
+        }
+
         scheduleSidebarOverflowUpdate();
+        scheduleSubmenuExpansionUpdate();
         window.addEventListener("resize", scheduleSidebarOverflowUpdate);
+        window.addEventListener("resize", scheduleSubmenuExpansionUpdate);
         desktopSidebar.addEventListener("change", scheduleSidebarOverflowUpdate);
+        desktopSidebar.addEventListener("change", scheduleSubmenuExpansionUpdate);
         mainMenu?.addEventListener("toggle", scheduleSidebarOverflowUpdate, true);
 
         function closeMainMenu() {
