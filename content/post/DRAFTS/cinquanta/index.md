@@ -12,7 +12,7 @@ draft: true
 
 {{< tasto "Ctrl" >}}+{{< tasto "⬆️Shift" >}}+{{< tasto "Esc" >}} 
 
-"<a href='/blog/categories/amarcord/'>amarcord</a>"
+"<a href='{{< ref "/categories/amarcord" >}}'>amarcord</a>"
 
 ![](images/rainmeter.jpg)  
 

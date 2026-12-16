@@ -12,7 +12,7 @@ image: "images/folder.png"
 
 {{< spotify type="album" id="7Cndhh8sRBGTEYOGdgcALV" width="100%" height="600" >}}
 
-Secondo album registrato con [Il Dallas](/blog/p/il-dallas), pubblicato il 23 maggio 2022.
+Secondo album registrato con [Il Dallas]({{< ref "/post/2004-2019/ildallas" >}}), pubblicato il 23 maggio 2022.
 
 Per ascoltarlo anche su piattaforme diverse da Spotify, clicca qui:
 

@@ -10,7 +10,7 @@ image: "images/copertina-polisportiva.jpg"
 
 {{< youtube y7cuNPOUfTM >}}
 
-Con [Il Dallas](/blog/p/il-dallas) abbiamo registrato questo pezzo, e interpretato alcuni dei personaggi nel video.  
+Con [Il Dallas]({{< ref "/post/2004-2019/ildallas" >}}) abbiamo registrato questo pezzo, e interpretato alcuni dei personaggi nel video.\
 Il risultato è forse la miglior cosa realizzata con la band.
 
 * * *

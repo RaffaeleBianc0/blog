@@ -34,7 +34,7 @@ Questo post è il primo della serie, dove ho raccolto "pillole" sul tema della f
 Non c'è pretesa di insegnare nulla né di essere esaustivo, ma magari innesco un po' di curiosità su argomenti che potresti aver snobbato per colpa di qualche pregiudizio.  
 **Non troverai suggerimenti di investimento o di acquisto o altro spam molesto**, quelle sono cose per professionisti.  
 
-Cliccando sulla [categoria "Finanza personale"](/blog/categories/finanza-personale) trovi altri post sullo stesso tema.
+Cliccando sulla [categoria "Finanza personale"]({{< ref "/categories/finanza-personale" >}}) trovi altri post sullo stesso tema.
 
 
 

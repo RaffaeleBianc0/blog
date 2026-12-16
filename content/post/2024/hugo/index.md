@@ -14,7 +14,7 @@ In questo post ti racconto della ristrutturazione di questo blog per portarlo al
 
 # Cosa e quando
 
-Fino al 2024 questo blog era hostato su [Wordpress.com](http://Wordpress.com), ne parlo nella [storia di questo sito](/blog/p/storia-di-questo-sito-web/#2015-blog-su-wordpress).
+Fino al 2024 questo blog era hostato su [Wordpress.com](http://Wordpress.com), ne parlo nella [storia di questo sito]({{< ref "/post/2025/storia-del-sito#2015-blog-su-wordpress" >}}).
 
 A inizio 2024 ho scoperto dell'esistenza degli [SSG _(Static Site Generators)_](https://en.wikipedia.org/wiki/Static_site_generator), software che trasformano contenuti scritti in [Markdown](https://en.wikipedia.org/wiki/Markdown) in siti web veloci e con le funzionalità che servono ad un blog.  
 L'idea mi è sembrata intelligente, perché separa la flessibilità lato amministrativo (es. la configurazione di moduli, di un tema, l'uso di template e snippet/partials, l'uso di categorie e tag, eccetera) dal sito web pubblicato, un po' come fa chi scrive codice, lo compila, e pubblica solo l'applicazione ottenuta.

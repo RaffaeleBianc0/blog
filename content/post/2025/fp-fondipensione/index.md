@@ -11,7 +11,7 @@ image: "images/cover.png"
 
 
 
-Questa pagina è soprattutto per **chi lavora come dipendente**, anche chi sceglie di non occuparsi degli altri aspetti della [finanza personale](/blog/categories/finanza-personale).  
+Questa pagina è soprattutto per **chi lavora come dipendente**, anche chi sceglie di non occuparsi degli altri aspetti della [finanza personale]({{< ref "/categories/finanza-personale" >}}).\
 Ci sono un paio di considerazioni che andrebbero fatte appena possibile durante la carriera lavorativa, per massimizzare i vantaggi sul lungo termine. Io queste considerazioni le ho fatte con 15 anni di ritardo, e non voglio nemmeno fare i conti su quanti soldi ho perso nella mia pensione futura a causa di questa negligenza.
 
 Userò spesso le abbreviazioni FP, FPN, FPA:

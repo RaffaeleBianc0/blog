@@ -26,7 +26,7 @@ Credo che si tratti solo del gusto di avere le cose sempre sott'occhio, magari i
 
 
 # 40+ anni di "cruscotti"
-Questo post fa parte della categoria "<a href='/blog/categories/amarcord/'>amarcord</a>" perché in questo capitolo riassumo cosa ho usato durante i miei anni sul PC per ottenere quello che ho descritto qui sopra.  
+Questo post fa parte della categoria "<a href='{{< ref "/categories/amarcord" >}}'>amarcord</a>" perché in questo capitolo riassumo cosa ho usato durante i miei anni sul PC per ottenere quello che ho descritto qui sopra.
 
 ## Prodromi
 Con una infanzia a base di Supercar, Automan, Commodore 64, classifiche delle mie auto preferite compilate in base a quanto mi piaceva il cruscotto (mica l'auto), e ore passate a sognare sul Postalmarket, ma non sulle pagine alle quali hai appena pensato, bensì sulle pagine degli orologi Casio... io dico che il tarlo mi sia nato da bambino.

@@ -50,7 +50,7 @@ Una volta terminato il push, GitHub esegue automaticamente una Action che fa que
 
 
 # PKM
-[Obsidian](https://obsidian.md/) per organizzare note e appunti, sia per uso personale (poco) che per lavoro (tanto). La mia installazione personale di Obsidian [raccoglie anche i miei highlights di KOReader](/blog/p/pimpmykindle/#archiviazione-highlights-in-obsidian).
+[Obsidian](https://obsidian.md/) per organizzare note e appunti, sia per uso personale (poco) che per lavoro (tanto). La mia installazione personale di Obsidian [raccoglie anche i miei highlights di KOReader]({{< ref "/post/2026/pimpmykindle#archiviazione-highlights-in-obsidian" >}}).
 
 
 

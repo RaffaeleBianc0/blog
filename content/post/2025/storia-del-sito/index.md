@@ -141,4 +141,4 @@ E ho continuato nel tempo aggiungendo le cose che trovi anche qui, per la maggio
 
 # 2024: sito statico con Hugo
 
-La versione attuale di questo blog merita una pagina per conto suo: [Hugo](/blog/p/hugo).
+La versione attuale di questo blog merita una pagina per conto suo: [Hugo]({{< ref "/post/2024/hugo" >}}).

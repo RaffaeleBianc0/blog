@@ -9,7 +9,7 @@ categories:
 image: "images/davide-urla.png"
 ---
 
-"Polvere" è il primo singolo pubblicato dalla band di cui sono stato batterista, [Il Dallas](/blog/p/il-dallas).
+"Polvere" è il primo singolo pubblicato dalla band di cui sono stato batterista, [Il Dallas]({{< ref "/post/2004-2019/ildallas" >}}).
 
 {{< youtube j6S8xbNPwRA >}}
 
