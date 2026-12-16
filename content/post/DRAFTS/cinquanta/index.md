@@ -1,6 +1,6 @@
 ---
-title: "Cinquanta"
-description: "Gli eventi principali nel mondo durante i miei primi 50 anni"
+title: "Cinquanta (1976-1986)"
+description: "Cose successe nel mondo durante i miei primi 50 anni"
 date: "2026-12-11"
 lastmod: "2026-12-16"
 categories: 
@@ -11,9 +11,12 @@ draft: true
 
 
 
-# TL;DR
 Compio 50 anni.  
-Non c'è miglior occasione per un bel post [amarcord]({{< ref "/categories/amarcord" >}}), dentro al quale cacciare le cose accadute ogni anno che mi ricordo, e per ciascuna un piccolo collegamento con la mia vita.
+Non c'è miglior occasione per un bel post [amarcord]({{< ref "/categories/amarcord" >}}), dentro al quale cacciare le cose accadute ogni anno, o almeno quelle di cui ho qualche ricordo, e per ciascuna un piccolo collegamento con la mia vita.
+
+Divido i 50 anni in 5 blocchi, così riesco a pubblicarli un po' alla volta e non è un malloppone unico.  
+
+Questo è il post 1/5.
 
 
 
@@ -23,10 +26,10 @@ E' l'anno del **terremoto in Friuli**, mia mamma lo ha vissuto in ospedale quand
 In Cina muore **Mao Tse-Tung**, che conosco solo come simbolo di roba vecchia, "dell'epoca di Mao Tse-Tung".  
 Vola per la prima volta il **Concorde**, ricordo che era fighissimo, molto più veloce degli altri aerei di linea, consumava un fottìo, e soprattutto aveva il muso che si abbassava per agevolare la visuale dei piloti durante decollo e/o atterraggio, e da bimbo mi chiedevo "ma perché non fanno tutti gli aerei con questo sistema? va' che figata!".  
 E' anche l'anno di fondazione di **Apple**, azienda protagonista delle più accese diatribe nerd (Apple VS Windows, Apple VS Android, Apple VS qualunquecosa), nelle quali per me è sempre stata _dall'altra parte_ come si meritano tutte le aziende che funzionano soprattutto grazie al proprio reparto marketing.  
-Nasce **Microsoft** come marchio registrato, e ancora oggi sono "cliente" di questa azienda nella gran parte delle mie attività, senza esserne quasi mai contento (ma questo non sorprende nessuno).  
-JVC lancia il formato **VHS** in Giappone. Quante videocassette ho registrato da bimbo, il 75% delle quali erano tutti i film di Bud Spencer e Terence Hill man mano che uscivano in TV.  
+Nasce **Microsoft** come marchio registrato, e ancora oggi sono "cliente" di questa azienda nella gran parte delle mie attività, senza esserne quasi mai contento, ma chi lo è mai stato?  
+JVC lancia il formato **VHS**. Quante videocassette ho registrato da bimbo, il 75% delle quali erano tutti i film di Bud Spencer e Terence Hill man mano che uscivano in TV.  
 Nasce la CPU **Zilog Z80**, uno dei progetti del nostro Federico Faggin, e cuore di tanti home computer (ZX Spectrum, MSX, Amstrad CPC) che sono esistiti nello stesso periodo del mio adorato Commodore 64.  
-Nasce anche la **crittografia a chiave pubblica**, la base matematica su cui si regge ancora oggi la sicurezza di internet; un tema che mi affascina da sempre.
+Nasce anche la **crittografia a chiave pubblica**, la base matematica su cui si regge ancora oggi la sicurezza di internet; un tema che mi affascina da sempre, un altro di quei pilastri geniali della modernità che passa inosservato.
 
 # 1977
 Muore **Elvis Presley**. Non che mi sia mai piaciuta la sua musica, però il rock sì, parecchio, e lui c'entra ben qualcosa.  
@@ -39,7 +42,7 @@ Nasce **Oracle**, che porta sul mercato il primo database relazionale SQL commer
 
 # 1978
 Il caso Aldo Moro, l'elezione di Giovanni Paolo II, la chiusura dei manicomi, la prima bimba nata con fecondazione in vitro.  
-Ma soprattutto nasce l'Intel 8086, capostipite dell'**architettura x86** che sta alla base del funzionamento dei PC di cui faccio (ab)uso ancora oggi e chissà per quanti anni ancora.  
+Nasce l'Intel 8086, capostipite dell'**architettura x86** che sta alla base del funzionamento dei PC di cui faccio (ab)uso ancora oggi e chissà per quanti anni ancora.  
 Compare il primo **spam via email** su ARPANET: in pratica internet comincia a dare fastidio prima ancora di esistere.  
 Esce in Giappone **Space Invaders**, l'arcade di Taito che fa esplodere l'industria dei videogiochi da sala, causando perfino una temporanea carenza delle monetine necessarie per giocarci; è un gioco che mi ha sempre messo un po' a disagio, credo per l'avvicinarsi ansiogeno delle file di alieni.  
 Viene messa online la prima **BBS** a Chicago, inaugurando l'era delle bacheche elettroniche via modem; molti anni dopo ho usato anche io le BBS non tramite telefono, ma tramite radio, grazie a mio papà che quando era radioamatore aveva interfacciato il 286 con un modem credo autocostruito, con il quale collegarsi ad alcune BBS. Evitavo di scrivere nelle bacheche, perché in quel momento impersonavo papà, mentre invece scaricavo le versioni aggiornate di PKZIP, ARJ, VSCAN, VSHIELD e tanti altri famosi programmi per MS-DOS su cui smanettavo.  
