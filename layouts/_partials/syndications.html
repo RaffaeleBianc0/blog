@@ -10,7 +10,24 @@
         {{- range $url := $syndications }}
             {{- $parsedURL := urls.Parse $url -}}
             {{- $domain := strings.TrimPrefix "www." $parsedURL.Hostname -}}
-        <li><a class="u-syndication" rel="syndication" href="{{ $url | safeURL }}">{{ $domain }}</a></li>
+            {{- $host := strings.ToLower $parsedURL.Hostname -}}
+            {{- $icon := "world" -}}
+            {{- if or (eq $host "bsky.app") (strings.HasSuffix $host ".bsky.social") -}}
+                {{- $icon = "brand-bluesky" -}}
+            {{- else if or (eq $host "facebook.com") (strings.HasSuffix $host ".facebook.com") (eq $host "fb.com") -}}
+                {{- $icon = "brand-facebook" -}}
+            {{- else if or (eq $host "instagram.com") (strings.HasSuffix $host ".instagram.com") -}}
+                {{- $icon = "brand-instagram" -}}
+            {{- else if or (eq $host "linkedin.com") (strings.HasSuffix $host ".linkedin.com") -}}
+                {{- $icon = "brand-linkedin" -}}
+            {{- else if or (strings.Contains $host "mastodon") (and (strings.HasSuffix $host ".social") (findRE "/@[^/]+" $parsedURL.Path)) -}}
+                {{- $icon = "brand-mastodon" -}}
+            {{- else if or (eq $host "soundcloud.com") (strings.HasSuffix $host ".soundcloud.com") -}}
+                {{- $icon = "brand-soundcloud" -}}
+            {{- else if or (eq $host "youtube.com") (strings.HasSuffix $host ".youtube.com") (eq $host "youtu.be") -}}
+                {{- $icon = "brand-youtube" -}}
+            {{- end -}}
+        <li><a class="u-syndication" rel="syndication" href="{{ $url | safeURL }}"><span class="syndication-platform-icon" aria-hidden="true">{{ partial "helper/icon.html" $icon }}</span>{{ $domain }}</a></li>
         {{- end }}
     </ul>
 </section>

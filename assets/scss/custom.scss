@@ -992,6 +992,17 @@ strong, b {
     color: var(--accent-color);
 }
 
+.syndication-platform-icon {
+    display: inline-flex;
+    margin-right: .25em;
+    vertical-align: -.15em;
+}
+
+.syndication-platform-icon svg {
+    width: 1em;
+    height: 1em;
+}
+
 /* Stile per il titolo dei commenti */
 .comments-title {
     color: var(--body-text-color);

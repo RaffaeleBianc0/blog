@@ -6,6 +6,9 @@ lastmod: "2026-12-16"
 categories: 
   - "tecnologia"
 image: "images/cover.webp"
+syndication:
+  - "https://mastodon.uno/@raffaelebianco/117798155475553042"
+  - "https://bsky.app/profile/raffaelebianco.bsky.social/post/3n4swkj4yqm2p"
 draft: false
 ---
 

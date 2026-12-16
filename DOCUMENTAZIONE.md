@@ -139,6 +139,7 @@ syndication:
 ```
 
 Ogni URL viene pubblicato come link `u-syndication` con `rel="syndication"`.
+I link riconosciuti mostrano l'icona della piattaforma; per gli altri viene usata un'icona generica.
 
 #### Data di ultima modifica
 

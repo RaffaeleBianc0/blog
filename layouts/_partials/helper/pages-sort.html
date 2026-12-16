@@ -1,0 +1,9 @@
+{{- $pages := .Pages -}}
+
+{{- if .Context.IsHome -}}
+    {{- $pages = sort (sort $pages "Lastmod" "desc") "Date" "desc" -}}
+{{- else if eq .Context.Site.Params.SortBy "lastmod" -}}
+    {{- $pages = $pages.ByLastmod.Reverse -}}
+{{- end -}}
+
+{{- return $pages -}}
