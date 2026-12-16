@@ -1,7 +1,7 @@
 ---
 title: "Resistance is futile"
 description: "Ma quanti dati ha raccolto su di me Google?"
-date: "2026-12-12"
+date: "2026-12-10"
 lastmod: "2026-12-16"
 categories: 
   - "tecnologia"

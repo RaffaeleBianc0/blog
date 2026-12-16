@@ -7,6 +7,9 @@ categories:
   - "amarcord"
   - "tecnologia"
 image: "images/cover.jpeg"
+syndication:
+  - "https://mastodon.uno/@raffaelebianco/117798350063670393"
+  - "https://bsky.app/profile/raffaelebianco.bsky.social/post/3n4szd5sirr23"
 draft: false
 ---
 
@@ -21,7 +24,7 @@ Divido i 50 anni in 5 blocchi, così riesco a pubblicarli un po' alla volta e no
 
 # 1976
 Nasco.  
-E' l'anno del **terremoto in Friuli**, mia mamma lo ha vissuto in ospedale quando stava per partorirmi.  
+E' l'anno del **terremoto in Friuli**, mia mamma lo ha vissuto (anche se da distante) in ospedale durante una visita, qualche mese prima che io nascessi.  
 In Cina muore **Mao Tse-Tung**, che conosco solo come simbolo di roba vecchia, "dell'epoca di Mao Tse-Tung".  
 Vola per la prima volta il **Concorde**, ricordo che era fighissimo, molto più veloce degli altri aerei di linea, consumava un fottìo, e soprattutto aveva il muso che si abbassava per agevolare la visuale dei piloti durante decollo e/o atterraggio, e da bimbo mi chiedevo "ma perché non fanno tutti gli aerei con questo sistema? va' che figata!".  
 E' anche l'anno di fondazione di **Apple**, azienda protagonista delle più accese diatribe nerd (Apple VS Windows, Apple VS Android, Apple VS qualunquecosa), nelle quali per me è sempre stata _dall'altra parte_ come si meritano tutte le aziende che funzionano soprattutto grazie al proprio reparto marketing.  
