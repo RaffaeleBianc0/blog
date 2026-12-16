@@ -181,16 +181,16 @@ favicon = "img/favicon.ico" # sotto la cartella /assets
 type = "categories"
 
   [params.widgets.homepage.params]
-  limit = 10
+  limit = 20
 
 # [[params.widgets.homepage]]
 # type = "kofi"
 
-[[params.widgets.homepage]]
-type = "tag-cloud"
+# [[params.widgets.homepage]]
+# type = "tag-cloud"
 
-  [params.widgets.homepage.params]
-  limit = 10
+#   [params.widgets.homepage.params]
+#   limit = 20
 
 [[params.widgets.homepage]]
 type = "archives"
