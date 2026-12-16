@@ -5,7 +5,7 @@ date: "2026-12-11"
 lastmod: "2026-12-14"
 categories: 
   - "amarcord"
-image: "images/cover.png"
+image: "images/cover.jpeg"
 draft: true
 ---
 
