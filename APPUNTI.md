@@ -246,3 +246,20 @@ Testo della risposta. Inserire nel contenuto un link al post a cui si risponde.
 ```
 
 I campi di esempio vanno adattati al post effettivo; non è necessario inserire `in_reply_to` o `syndication` se non sono pertinenti.
+
+
+## Aprire il mainmenu tramite URL
+
+Per condividere un link che, una volta aperto su mobile, mostri subito il menu principale, aggiungere `?menu=open` all'URL della pagina:
+
+```text
+https://www.RaffaeleBianco.it/blog/uses/?menu=open
+```
+
+Per aprire anche una voce con sottovoci, aggiungere `expand` con l'identificatore della voce configurato in `hugo.toml`. Per esempio, `/slashes` ha `identifier = "slashes"`:
+
+```text
+https://www.RaffaeleBianco.it/blog/uses/?menu=open&expand=slashes
+```
+
+`expand=slashes` da solo apre comunque il menu su mobile. Per espandere un'altra voce, sostituire `slashes` con il suo identificatore. Su desktop il menu è già visibile: il parametro espande la voce richiesta senza attivare il comportamento di apertura mobile.

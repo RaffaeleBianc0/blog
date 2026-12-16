@@ -20,6 +20,23 @@ let Stack = {
          */
         menu();
 
+        const menuParams = new URLSearchParams(window.location.search);
+        const expandMenuId = menuParams.get('expand');
+        const expandableMenuItem = expandMenuId
+            ? Array.from(document.querySelectorAll<HTMLElement>('#main-menu [data-menu-id]'))
+                .find(item => item.dataset.menuId === expandMenuId)
+            : undefined;
+        const submenu = expandableMenuItem?.querySelector('details');
+        if (submenu) {
+            submenu.open = true;
+        }
+
+        if ((menuParams.get('menu') === 'open' || submenu) && window.matchMedia('(max-width: 767px)').matches) {
+            document.body.classList.add('show-menu');
+            document.getElementById('main-menu')?.classList.add('show');
+            document.getElementById('toggle-menu')?.classList.add('is-active');
+        }
+
         const articleContent = document.querySelector('.article-content') as HTMLElement;
         if (articleContent) {
             setupSmoothAnchors();

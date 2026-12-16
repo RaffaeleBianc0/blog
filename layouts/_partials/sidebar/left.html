@@ -65,7 +65,7 @@
         {{ $childActive := or (eq $currentPage.RelPermalink .URL) ($currentPage.IsMenuCurrent "main" .) }}
         {{ if $childActive }}{{ $expanded = true }}{{ end }}
         {{ end }}
-        <li class="menu-item menu-item--submenu{{ if $parentActive }} current{{ end }}">
+        <li class="menu-item menu-item--submenu{{ if $parentActive }} current{{ end }}" data-menu-id="{{ .Identifier }}">
             <div class="submenu-row">
                 <a href="{{ .URL }}" {{ if eq .Params.newTab true }}target="_blank" {{ end }}>
                     {{ $icon := default .Pre .Params.Icon }}

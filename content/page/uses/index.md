@@ -55,7 +55,7 @@ Una volta terminato il push, GitHub esegue automaticamente una Action che fa que
 
 
 # Lettura
-[Kindle Paperwhite 3 + jailbreak + KOReader]({{< ref "pimp-my-kindle.md" >}}) per leggere ebook.  
+[Kindle Paperwhite 3 + jailbreak + KOReader]({{< ref "pimpmykindle.md#archiviazione-highlights-in-obsidian" >}}) per leggere ebook.  
 [Calibre](https://calibre-ebook.com/) per gestire la libreria di ebook sul PC.  
 [Segnalibri magnetici](https://link.amazon/B0dbWnEZb) per i pochissimi libri di carta che ancora mi capita di leggere.
 
