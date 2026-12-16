@@ -1,6 +1,6 @@
 ---
 title: "Digital detox"
-description: "Trucchetti per degustare la modernità (invece di abbuffarsi)"
+description: "Degustare la modernità senza abbuffarsi"
 date: "2026-09-10"
 lastmod: "2026-10-29"
 categories: 

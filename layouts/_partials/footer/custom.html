@@ -10,9 +10,20 @@
         const leftSidebar = mainMenu?.closest(".left-sidebar");
         const desktopSidebar = window.matchMedia("(min-width: 768px)");
         const tocLinks = document.querySelectorAll("#toc-drawer li a");
+        const coverDetails = document.querySelectorAll(".article-page .main-article.has-image .article-details");
         let lastScrollY = window.scrollY;
         let lastShowY = window.scrollY;
         let sidebarOverflowFrame = 0;
+
+        const coverHeightObserver = new ResizeObserver(entries => {
+            entries.forEach(entry => {
+                const header = entry.target.closest(".article-header");
+                if (header) {
+                    header.style.minHeight = `${entry.target.getBoundingClientRect().height * 1.5}px`;
+                }
+            });
+        });
+        coverDetails.forEach(details => coverHeightObserver.observe(details));
 
         function updateSidebarOverflow() {
             if (!mainMenu || !leftSidebar) {
