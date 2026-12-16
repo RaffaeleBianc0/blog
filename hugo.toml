@@ -174,8 +174,8 @@ favicon = "img/favicon.ico" # sotto la cartella /assets
     [params.comments.cusdis]
     # id = "131e48ee-ab16-4076-a340-394cf7c60e9e"
 
-# [[params.widgets.homepage]]
-# type = "search"
+[[params.widgets.homepage]]
+type = "search"
 
 [[params.widgets.homepage]]
 type = "categories"

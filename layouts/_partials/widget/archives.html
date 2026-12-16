@@ -51,13 +51,9 @@
             const years = [...list.querySelectorAll("[data-archive-year]")];
             const older = list.querySelector("[data-archive-older]");
             const olderLink = older.querySelector("a");
+            const searchWidget = sidebar.querySelector(".search-form");
 
-            function fitArchiveWidget() {
-                if (!window.matchMedia("(min-width: 1024px)").matches) {
-                    years.forEach(year => year.hidden = false);
-                    return;
-                }
-
+            function fitArchiveYears() {
                 const yearHeights = years.map(year => {
                     const wasHidden = year.hidden;
                     year.hidden = false;
@@ -84,6 +80,28 @@
                 years.forEach((year, index) => year.hidden = index >= visibleYears);
                 const nextYearLink = years[visibleYears]?.querySelector("a");
                 olderLink.href = nextYearLink ? nextYearLink.href : "{{ $archivesPage.RelPermalink }}";
+            }
+
+            function fitArchiveWidget() {
+                if (!window.matchMedia("(min-width: 1024px)").matches) {
+                    years.forEach(year => year.hidden = false);
+                    widget.hidden = false;
+                    if (searchWidget) searchWidget.hidden = false;
+                    return;
+                }
+
+                widget.hidden = false;
+                if (searchWidget) searchWidget.hidden = false;
+                fitArchiveYears();
+
+                if (sidebar.scrollHeight > window.innerHeight && searchWidget) {
+                    searchWidget.hidden = true;
+                    fitArchiveYears();
+                }
+
+                if (sidebar.scrollHeight > window.innerHeight) {
+                    widget.hidden = true;
+                }
             }
 
             fitArchiveWidget();

@@ -1045,6 +1045,10 @@ strong, b {
     color: var(--menu-item-hover-color);
 }
 
+.right-sidebar > .widget[hidden] {
+    display: none;
+}
+
 .social-menu a:hover svg,
 .social-menu a:hover i,
 .social-menu a:hover span,
