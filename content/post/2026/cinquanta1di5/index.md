@@ -96,7 +96,7 @@ William Gibson scrive **Neuromante**, il romanzo che definisce l'immaginario cyb
 Michael Dell fonda nella sua stanza del dormitorio universitario la **Dell Computer**, azienda che rivoluzionerà il mercato dei PC grazie alla vendita diretta su misura, nonché mio marchio preferito di PC per moltissimi anni, fino a quando ho scoperto i ThinkPad.  
 Esce lo **Psion Organiser**, il primo palmare tascabile; ne ho visti un paio, sognavo di averne uno, ma forse ancora di più sognavo di poter avere un _motivo_ per cui mi fosse utile davvero.  
 Aleksej Pažitnov crea **Tetris**, una di quelle idee semplici ma geniali, che ho giocato un po' ovunque: il mitico cabinato dove fare i doppi, l'ottima versione per GameBoy (anche questa molto divertente in doppio, per chi ha potuto provare la connessione di 2 GameBoy via cavo), le orrende versioni per PC e C64, e tante re-interpretazioni sul tema un po' dappertutto.  
-Esce anche **Elite**, un videogame di cui ho sempre letto grandi lodi, ma che non ho nemmeno mai visto. Rimedierò. Forse.
+Esce anche **Elite**, un videogame di cui ho sempre letto grandi lodi, ma che non ho nemmeno mai visto. Rimedierò. Forse.  
 Nasce lo standard IBM **PC/AT con Intel 80286**, fissando lo standard hardware del decennio. Papà anni dopo avrebbe portato a casa un 286 in un gigantesco case tower, forse il PC con cui ho imparato più informatica tra tutti.  
 
 # 1985
