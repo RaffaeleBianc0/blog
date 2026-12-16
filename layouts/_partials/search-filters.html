@@ -1,0 +1,26 @@
+<div class="search-filters">
+    <fieldset data-taxonomy="categories">
+        <legend>Categorie</legend>
+        <div class="search-filters__modes" role="group" aria-label="Logica categorie">
+            <button type="button" data-mode="AND" aria-pressed="false">TUTTE (AND)</button>
+            <button type="button" data-mode="OR" aria-pressed="true">ALMENO UNA (OR)</button>
+        </div>
+        <div class="search-filters__chips" aria-label="Categorie disponibili"></div>
+    </fieldset>
+    <fieldset data-taxonomy="tags" hidden>
+        <legend>Tag</legend>
+        <div class="search-filters__modes" role="group" aria-label="Logica tag">
+            <button type="button" data-mode="AND" aria-pressed="true">TUTTI (AND)</button>
+            <button type="button" data-mode="OR" aria-pressed="false">ALMENO UNO (OR)</button>
+        </div>
+        <div class="search-filters__chips" aria-label="Tag disponibili"></div>
+    </fieldset>
+    <button type="button" class="search-filters__reset" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M9 9l6 6M15 9l-6 6"></path>
+        </svg>
+        Azzera filtri
+    </button>
+    <p class="search-filters__error" role="alert" hidden></p>
+</div>

@@ -3,3 +3,9 @@ Comunque scrivo.
 
 _Questo è il repo del mio blog, realizzato con [Hugo](https://gohugo.io)._  
 _Lo trovi online su [RaffaeleBianco.it/blog](https://www.RaffaeleBianco.it/blog)._
+
+## Ricerca
+
+La pagina di ricerca combina il testo con i filtri per categorie e tag. I chip sono ricavati dagli articoli nell'indice; il selettore dei tag appare solo quando esistono tag. Le categorie sono in OR e i tag in AND per impostazione iniziale, con modalità modificabili separatamente. «Azzera filtri» ripristina anche le modalità iniziali.
+
+Lo stato è condivisibile tramite `q`, `cat`, `catMode`, `tag` e `tagMode` nella query string; il precedente parametro `keyword` resta compatibile. Le modalità predefinite sono omesse dall'URL. Nomi contenenti virgole o percentuali sono codificati per evitare ambiguità.
