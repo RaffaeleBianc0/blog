@@ -1,6 +1,15 @@
 
 @import "partials/variables";
 
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--heading-font-family);
+}
+
 /* Riduce a meta l'indentazione degli elenchi nell'articolo, anche annidati */
 .article-content {
     ul,

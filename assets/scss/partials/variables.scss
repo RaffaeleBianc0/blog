@@ -23,6 +23,8 @@ Gli originali sono qui: themes\hugo-theme-stack\assets\scss\variables.scss
 */
 :root {
     --main-top-padding: 35px;
+    --base-font-family: "Bitter", Georgia, "Times New Roman", serif;
+    --heading-font-family: "Dosis", var(--sys-font-family), sans-serif;
 
     @include respond(xl) {
         --main-top-padding: 50px;
