@@ -1,8 +1,8 @@
 ---
 title: "Cinquanta"
-description: "Riassunto eventi principali nel mondo durante i miei primi 50 anni"
+description: "Gli eventi principali nel mondo durante i miei primi 50 anni"
 date: "2026-12-11"
-lastmod: "2026-12-14"
+lastmod: "2026-12-16"
 categories: 
   - "amarcord"
 image: "images/cover.jpeg"
@@ -10,17 +10,10 @@ draft: true
 ---
 
 
-{{< tasto "Ctrl" >}}+{{< tasto "⬆️Shift" >}}+{{< tasto "Esc" >}} 
-
-"<a href='{{< ref "/categories/amarcord" >}}'>amarcord</a>"
-
-![](images/rainmeter.jpg)  
-
-{{< bottone link="https://github.com/zhongyang219/TrafficMonitor/blob/master/README_en-us.md" >}} TrafficMonitor (inglese) su GitHub {{< /bottone >}}  
 
 # TL;DR
 Compio 50 anni.  
-Quale miglior occasione per un bel post #amarcord, dentro al quale cacciare le cose accadute ogni anno che sono per me significative, per qualunque motivo anche se non per forza _life-changing_.
+Non c'è miglior occasione per un bel post [amarcord]({{< ref "/categories/amarcord" >}}), dentro al quale cacciare le cose accadute ogni anno che mi ricordo, e per ciascuna un piccolo collegamento con la mia vita.
 
 
 
@@ -30,65 +23,66 @@ E' l'anno del **terremoto in Friuli**, mia mamma lo ha vissuto in ospedale quand
 In Cina muore **Mao Tse-Tung**, che conosco solo come simbolo di roba vecchia, "dell'epoca di Mao Tse-Tung".  
 Vola per la prima volta il **Concorde**, ricordo che era fighissimo, molto più veloce degli altri aerei di linea, consumava un fottìo, e soprattutto aveva il muso che si abbassava per agevolare la visuale dei piloti durante decollo e/o atterraggio, e da bimbo mi chiedevo "ma perché non fanno tutti gli aerei con questo sistema? va' che figata!".  
 E' anche l'anno di fondazione di **Apple**, azienda protagonista delle più accese diatribe nerd (Apple VS Windows, Apple VS Android, Apple VS qualunquecosa), nelle quali per me è sempre stata _dall'altra parte_ come si meritano tutte le aziende che funzionano soprattutto grazie al proprio reparto marketing.  
-Nasce **Microsoft** come marchio registrato, e ancora oggi sono "cliente" di questa azienda nella gran parte delle mie attività.  
-JVC lancia il formato **VHS** in Giappone. Quante videocassette ho registrato da bimbo, il 75% delle quali era l'intera filmografia di Bud Spencer e Terence Hill man mano che uscivano in TV.  
+Nasce **Microsoft** come marchio registrato, e ancora oggi sono "cliente" di questa azienda nella gran parte delle mie attività, senza esserne quasi mai contento (ma questo non sorprende nessuno).  
+JVC lancia il formato **VHS** in Giappone. Quante videocassette ho registrato da bimbo, il 75% delle quali erano tutti i film di Bud Spencer e Terence Hill man mano che uscivano in TV.  
 Nasce la CPU **Zilog Z80**, uno dei progetti del nostro Federico Faggin, e cuore di tanti home computer (ZX Spectrum, MSX, Amstrad CPC) che sono esistiti nello stesso periodo del mio adorato Commodore 64.  
-Nasce anche la **crittografia a chiave pubblica**, la base matematica su cui si regge ancora oggi la sicurezza di internet.
+Nasce anche la **crittografia a chiave pubblica**, la base matematica su cui si regge ancora oggi la sicurezza di internet; un tema che mi affascina da sempre.
 
 # 1977
 Muore **Elvis Presley**. Non che mi sia mai piaciuta la sua musica, però il rock sì, parecchio, e lui c'entra ben qualcosa.  
 Viene mozzata l'ultima testa con la **ghigliottina** in Francia, che è anche l'ultima esecuzione capitale in tutta Europa.  
-Ultimo caso al mondo di **vaiolo**, la prima malattia umana nella storia a essere debellata grazie a una campagna vaccinale globale; ma non l'ultima, e nonostante questo esistono i no-vax.  
+Ultimo caso al mondo di **vaiolo**, la prima malattia umana nella storia a essere debellata grazie a una campagna vaccinale globale; e nonostante questo esistono i no-vax.  
 La NASA lancia due sonde interstellari con a bordo il **Voyager Golden Record**, un disco d'oro con suoni, immagini e musica della Terra, incluso Chuck Berry; oggi sono gli oggetti costruiti dall'uomo più lontani nello spazio. Quand'ero piccolo provavo ad immaginarmi il giradischi alieno su cui sarebbe stato appoggiato questo disco.  
 Ma soprattutto esce il primo **Star Wars**, senza il quale non avremmo mai avuto dieci anni più tardi uno dei film che ricordo con più affetto: **Spaceballs**.  
-Esce l'**Atari 2600**, console domestica con cartucce intercambiabili, la prima di una lunga serie.
+Esce l'**Atari 2600**, la prima console domestica con cartucce intercambiabili; in casa però non ne abbiamo mai avuta una, escludendo il GameBoy di mio fratello.  
 Nasce **Oracle**, che porta sul mercato il primo database relazionale SQL commerciale; tutta la mia vita professionale ha avuto a che fare anche con questo tipo di software, anche se quasi mai quello di Oracle.
 
 # 1978
 Il caso Aldo Moro, l'elezione di Giovanni Paolo II, la chiusura dei manicomi, la prima bimba nata con fecondazione in vitro.  
-Ma soprattutto nasce l'Intel 8086, capostipite dell'**architettura x86** che sta alla base del funzionamento dei PC di cui faccio (ab)uso ancora oggi e chissà per quanti anni ancora, spero.  
-Compare il primo **spam via email** su ARPANET: in pratica internet comincia a dare fastidio molto prima di esistere.  
-Esce in Giappone **Space Invaders**, l'arcade di Taito che fa esplodere l'industria dei videogiochi da sala, causando perfino una temporanea carenza delle monetine necessarie per giocarci.
-Viene messa online la prima **BBS** a Chicago, inaugurando l'era delle bacheche elettroniche via modem: molti anni dopo ho usato le BBS non tramite telefono, ma tramite radio, grazie a mio papà che quando era radioamatore aveva interfacciato il 286 con un modem credo autocostruito, con il quale collegarsi ad alcune BBS dalle quali scaricavo le versioni aggiornate di PKZIP, ARJ, VSCAN, VSHIELD e tanti altri famosi programmi per MS-DOS.
+Ma soprattutto nasce l'Intel 8086, capostipite dell'**architettura x86** che sta alla base del funzionamento dei PC di cui faccio (ab)uso ancora oggi e chissà per quanti anni ancora.  
+Compare il primo **spam via email** su ARPANET: in pratica internet comincia a dare fastidio prima ancora di esistere.  
+Esce in Giappone **Space Invaders**, l'arcade di Taito che fa esplodere l'industria dei videogiochi da sala, causando perfino una temporanea carenza delle monetine necessarie per giocarci; è un gioco che mi ha sempre messo un po' a disagio, credo per l'avvicinarsi ansiogeno delle file di alieni.  
+Viene messa online la prima **BBS** a Chicago, inaugurando l'era delle bacheche elettroniche via modem; molti anni dopo ho usato anche io le BBS non tramite telefono, ma tramite radio, grazie a mio papà che quando era radioamatore aveva interfacciato il 286 con un modem credo autocostruito, con il quale collegarsi ad alcune BBS. Evitavo di scrivere nelle bacheche, perché in quel momento impersonavo papà, mentre invece scaricavo le versioni aggiornate di PKZIP, ARJ, VSCAN, VSHIELD e tanti altri famosi programmi per MS-DOS su cui smanettavo.  
 Texas Instruments mette sul mercato il **Grillo Parlante**, un giocattolo educativo che introduce per la prima volta la sintesi vocale su singolo chip (LPC) a basso costo. Ce l'aveva mio fratello almeno 7 anni più tardi. _"Riprova e controlla!"_.  
 
 # 1979
 Margaret Thatcher è la prima donna Primo Ministro del Regno Unito.  
 Nasce VisiCalc, il **primo antenato di Excel**.  
-Nasce **Usenet**, la rete di messaggi antenata di forum, Reddit, e Gruppi Facebook, senza il moderno cancro algoritmico naturalmente.  
-Nasce il **Sony Walkman**, il primo lettore di musicassette portatile, e con lui il concetto di musica personale in mobilità.  
+Nasce **Usenet**, la rete di messaggi antenata di forum, Reddit, e Gruppi Facebook, senza il moderno cancro algoritmico; Usenet è stato uno dei primissimi servizi che ho usato su internet in vita mia, al laboratorio di informatica dell'università.  
+Nasce il **Sony Walkman**, il primo lettore di musicassette portatile, e con lui il concetto di musica personale in mobilità; l'uso più intensivo lo ho fatto 15 anni più tardi, durante le camminate in giro per Padova durante l'università, ascoltando metal, per raggiungere la zona dove vivevano gli amici.  
 Esce anche la CPU **Motorola 68000** che negli anni '80 diventerà il cuore di workstation Unix, Apple Macintosh, Atari ST e soprattutto Commodore Amiga, l'erede spirituale del Commodore 64, il computer con cui i miei amici più fortunati giocavano sulla TV di casa videogame che avevano la stessa qualità di quelli che potevo giocare solo nei cabinati in giro per i bar di Oderzo o nelle sale giochi.  
 
 # 1980
-Strage di Bologna, strage di Ustica, terremoto dell'Irpinia, assassinio di John Lennon, nasce la CNN.  
-**Pac-Man** è il primo personaggio di un videogame ad "uscire" dalle sale giochi per diventare un'icona pop conosciuta da chiunque. A me non ha mai divertito granché, né il personaggio né il videogame, ma son gusti.  
+Strage di Bologna, strage di Ustica, terremoto dell'Irpinia, assassinio di John Lennon. Che pesantezza! Nasce anche la CNN.  
+**Pac-Man** è il primo personaggio di un videogame ad "uscire" dalle sale giochi per diventare un'icona pop conosciuta da chiunque; a me non ha mai divertito granché, né il personaggio né il videogame, ma son gusti.  
 Nascono i videogame portatili **Nintendo Game & Watch**, quelli a cristalli liquidi col ritmo scandito da beep, ne ho avuti un paio da bambino - ma più probabilmente dei cloni, ce n'erano tantissimi.  
-Nasce **QDOS**, di cui l'anno dopo Microsoft acquisirà i diritti per ribattezzarlo PC-DOS e più avanti MS-DOS, il sistema operativo di buona parte della mia vita, dove ho imparato tante cose; sembrerà strano ma molte di quelle cose le uso ancora quasi quotidianamente, soprattutto a lavoro.  
-Nasce il **Commodore VIC-20**, il primo computer nella storia a superare il milione di unità vendute.  
+Nasce **QDOS**, di cui l'anno dopo Microsoft acquisirà i diritti per ribattezzarlo PC-DOS e più avanti MS-DOS, il sistema operativo di buona parte della mia vita, dove ho imparato tante cose; sembra incredibile ma molte di quelle nozioni le uso ancora quasi quotidianamente, soprattutto a lavoro.  
+Nasce il **Commodore VIC-20**, il primo computer nella storia a superare il milione di unità vendute. Avevo solo un compagno di classe alle elementari che ce l'aveva, con una manciata di giochi su cartuccia.  
 
 # 1981
 Attentato a Giovanni Paolo II, primi casi riconosciuti di AIDS, matrimonio di Carlo e Diana, inaugurazione del TGV in Francia, primo lancio dello Space Shuttle.  
-Nascita di **MTV**, il primo video trasmesso è "Video Killed the Radio Star" che conosciamo tutti. Di MTV il ricordo più vivido che ho è la sorpresa di vedere il metal in TV nella trasmissione "Headbanger's balls", dove ho visto per la prima volta il video di "One" dei Metallica, caposaldo della loro discografia prima di diventare una band mainstream, e anche il video di "Wasted years" dei miei amati Iron Maiden, che prima di quel momento nemmeno sapevo avessero mai fatto un videoclip, pensavo che i videoclip fossero roba per gli sfigati del pop commerciale.  
+Nascita di **MTV**, il primo video trasmesso è "Video Killed the Radio Star" che conosciamo tutti. Di MTV il ricordo più vivido che ho è la sorpresa di vedere il metal in TV nella trasmissione "Headbanger's balls", dove ho visto per la prima volta il video di "One" dei Metallica, caposaldo della loro discografia prima di diventare una band mainstream, e anche il video di "Wasted years" dei miei amati Iron Maiden, che prima di quel momento nemmeno sapevo avessero mai fatto un videoclip. Pensavo che i videoclip fossero solo roba per gli sfigati del pop commerciale.  
 Nasce l'**IBM PC 5150**, basato su CPU Intel 8088 e sistema operativo PC-DOS / MS-DOS 1.0, inaugurando una architettura aperta che sarà la base per tutti i PC "assemblati" sui quali metterò le mani una quindicina di anni più tardi.  
-Esce nelle sale giochi **Donkey Kong**, il videogame Nintendo nel quale fa il suo esordio anche Mario, l'idraulico che diventerà ben più famoso del gorilla protagonista. A me il mondo Nintendo, tutto così coccoloso e semplificato, non è mai piaciuto granché, fin dai tempi del NES che un amico aveva e che mi sembrava già troppo "semplice" rispetto a quello che vedevo sul mio Commodore 64.  
+Esce nelle sale giochi **Donkey Kong**, il videogame Nintendo nel quale fa il suo esordio anche Mario, l'idraulico che diventerà ben più famoso del gorilla protagonista. A me il mondo Nintendo, tutto così coccoloso e semplificato, non è mai piaciuto, fin dai tempi del NES che un amico aveva e che mi sembrava già troppo "semplice" rispetto a quello che vedevo sul mio Commodore 64. Oh, quando uno è nerd, è nerd.  
 
 # 1982
-Esce Thriller di Michael Jackson, l'Italia vince ai mondiali di calcio, viene lanciato commercialmente il compact disc.  
-Nasce lo standard **MIDI**, che consentirà di far dialogare tra loro strumenti musicali elettronici come tastiere, PC, controller vari; mi è servito per ricevere il tempo nel mio metronomo elettronico Yamaha quando suonavo la batteria con il click in cuffia sincronizzato con le basi eseguite dal tastierista.  
+Esce Thriller di Michael Jackson, l'Italia vince ai mondiali di calcio.  
+Viene lanciato commercialmente il compact disc; ricordo ancora il primo CD entrato in casa, una compilation di musica pop che ascoltavo più per il gusto di poter saltare traccia istantaneamente, rivoluzionario rispetto a cassette e vinili che avevo maneggiato fino a quel momento.  
+Nasce lo standard **MIDI**, che consentirà di far dialogare tra loro strumenti musicali elettronici come tastiere, PC, controller vari; mi è servito almeno 20 anni più tardi, e solo per ricevere il tempo nel mio metronomo elettronico Yamaha quando suonavo la batteria a click, sincronizzato con le basi eseguite dal tastierista.  
 Autodesk lancia **AutoCAD 1.0**, il software che porterà la progettazione CAD nei personal computer, antesignano dei software CAD 3D con cui ho a che fare (tangenzialmente) nel mio lavoro dal 2003.  
 Esce Tron, il primo film a fare uso estensivo di **computer grafica 3D**. Il primo esempio di grafica 3D della mia vita è stato probabilmente il videogame International 3D Tennis su C64, uscito molti anni dopo, oltremodo lento quindi non "divertente" nel senso che uno si aspetta normalmente da un videogame di tennis, ma il fatto di essere 3D autentico era per me rivoluzionario.  
-Definizione di **TCP/IP** come protocollo principale di ARPANET, ed ancora oggi protocollo alla base di tutte le reti di computer, compreso internet.  
-Ma soprattutto il **Commodore 64** invade il mercato e la mia infanzia, diventerà il computer più venduto nella storia dell'informatica.  
-Esce nello stesso anno anche lo **Sinclair ZX Spectrum**, il rivale diretto del C64.  
+Definizione di **TCP/IP** come protocollo principale di ARPANET, ed ancora oggi alla base di tutte le reti di computer, compreso Internet.  
+Ma soprattutto il **Commodore 64** invade il mercato e la mia infanzia, e diventerà il computer più venduto nella storia dell'informatica.  
+Esce nello stesso anno anche lo **Sinclair ZX Spectrum**, il rivale diretto del C64, di cui ho visto solamente un esemplare in vita mia (era molto diffuso in UK, ma qua da noi pochetto).  
 
 # 1983
-Arresto di Enzo **Tortora**.  
+Arresto di Enzo **Tortora**, di cui non ricordo assolutamente nulla ma per qualche motivo strano mi stava simpatico; forse guardavo Portobello e non me lo ricordo.  
 Esce l'**Apple Lisa**, il primo personal computer commerciale con interfaccia grafica e mouse, che come spesso accade in casa Apple è tecnicamente ok ma esageratamente costoso: 10000$ (del 1983, che equivalgono a circa 32500$ del 2026).  
-Prime specifiche ufficiali del Domain Name System (**DNS**, RFC 882 e RFC 883) per sostituire il file statico HOSTS.TXT ormai ingestibile; interessante che il file "hosts" si usi ancora oggi per forzare la risoluzione degli hostname su IP a piacere.  
+Prime specifiche ufficiali del Domain Name System (**DNS**, RFC 882 e RFC 883) per sostituire il file statico HOSTS.TXT ormai ingestibile; interessante che il file "hosts" si usi ancora oggi per forzare la risoluzione degli hostname su IP a piacere, a lavoro mi capita regolarmente.  
 Bjarne Stroustrup progetta le funzionalità chiave del linguaggio **C++**, protagonista dello sviluppo software ancora oggi e pure di almeno un paio di miei esami universitari.  
-Richard Stallman annuncia su Usenet il progetto **GNU** per creare un sistema operativo libero compatibile con Unix, gettando le basi filosofiche e tecniche del software libero, e in seguito dell'ecosistema GNU/Linux; Linux uso ancora oggi con soddisfazione sui computer meno potenti, e sto meditando di adottarlo anche per l'uso quotidiano sul PC personale.  
+Richard Stallman annuncia su Usenet il progetto **GNU** per creare un sistema operativo libero compatibile con Unix, gettando le basi filosofiche e tecniche del software libero, e in seguito dell'ecosistema GNU/Linux; oggi uso Linux con soddisfazione sui computer meno potenti, e sto meditando (da anni) di adottarlo per l'uso quotidiano sul PC personale.  
 Microsoft rilascia **Word 1.0** per MS-DOS, e annuncia i lavori in corso su **Windows 1.0**; credo di averlo anche provato sul PC 8086 di un amico, quando si smanettava con DOS, GWBasic e Turbo Pascal.  
-Viene approvato per l'uso commerciale il **primo telefono cellulare portatile**, il "mattone" Motorola DynaTAC 8000X. Il primo cellulare TACS che avrei usato invece sarebbe arrivato 13 anni più tardi, sempre di Motorola.  
+Viene approvato per l'uso commerciale il **primo telefono cellulare portatile**, il "mattone" Motorola DynaTAC 8000X. Il primo cellulare che avrei usato invece arrivò durante l'università, era sempre un Motorola.  
 Philips/Sony definiscono lo standard Yellow Book per usare il Compact Disc come supporto dati (**CD-ROM**); quanti ne avrei masterizzati una quindicina d'anni più tardi!
 
 # 1984
@@ -98,34 +92,36 @@ Michael Dell fonda nella sua stanza del dormitorio universitario la **Dell Compu
 Esce lo **Psion Organiser**, il primo palmare tascabile; ne ho visti un paio, sognavo di averne uno, ma forse ancora di più sognavo di poter avere un _motivo_ per cui mi fosse utile davvero.  
 Aleksej Pažitnov crea **Tetris**, una di quelle idee semplici ma geniali, che ho giocato un po' ovunque: il mitico cabinato dove fare i doppi, l'ottima versione per GameBoy (anche questa molto divertente in doppio, per chi ha potuto provare la connessione di 2 GameBoy via cavo), le orrende versioni per PC e C64, e tante re-interpretazioni sul tema un po' dappertutto.  
 Esce anche **Elite**, un videogame di cui ho sempre letto grandi lodi, ma che non ho nemmeno mai visto. Rimedierò. Forse.
-Vengono messi in funzione i primi **DNS** e definiti i primi domini di primo livello (come .com, .org, .edu).  
 Nasce lo standard IBM **PC/AT con Intel 80286**, fissando lo standard hardware del decennio. Papà aveva portato a casa un 286 su un gigantesco case tower, che è stato il PC su cui ho imparato più informatica tra tutti.  
 
 # 1985
-**Michail Gorbačëv** diventa segretario generale del PCUS, avviando glasnost' e perestrojka, qualunque cosa siano. Io mi ricordo solo la macchia sulla pelata. Ero piccolo.  
+**Michail Gorbačëv** diventa segretario generale del PCUS, avviando glasnost' e perestrojka, qualunque cosa siano. Io mi ricordo solo la macchia sulla pelata, ero piccolo.  
 Si scopre il relitto del **Titanic**, protagonista di uno dei film più famosi e devo dire pure bello, non per la parte romantica che mi interessa poco, ma per tutto il resto.  
-Si tiene il **Live Aid**, gigantesco concerto per beneficienza.  
-Si scopre il **buco nell'ozono** sopra l'Antartide, protagonista delle discussioni sull'ambiente per decenni, prima che "global warming" diventasse più trendy.  
+Si tiene il **Live Aid**, gigantesco concerto per beneficienza, che ho rivisto da adulto volentieri.  
+Si scopre il **buco nell'ozono** sopra l'Antartide, protagonista delle discussioni sull'ambiente per decenni, prima che "global warming" diventasse più trendy come locuzione.  
 **Francesco Cossiga** viene eletto Presidente della Repubblica; mi ricordo che era soprannominato "il picconatore", anche Forattini lo disegnava sempre col piccone.  
 Commodore lancia l'**Amiga 1000**, un personal computer rivoluzionario e molto avanti rispetto ai PC e ai Mac dell'epoca.
 Intel presenta l'**80386**, CPU che porta l'architettura x86 a 32 bit; dopo il 286, in casa abbiamo avuto almeno fino al 1995 un 386DX-40, che era una variante AMD a 40MHz appunto, quindi un po' più veloce dei 33MHz massimi dell'originale Intel; ricordo che ci usavo Deluxe Paint II, Windows 3.1, e tanti videogame.  
-Esce **Super Mario Bros.** per NES, definendo lo standard moderno dei videogiochi platform a scorrimento orizzontale.  
+Esce **Super Mario Bros.** per NES, definendo lo standard moderno dei videogiochi platform a scorrimento orizzontale; per quanto non apprezzassi il mondo Nintendo, questo gioco è un classico che merita tutto il rispetto.
 
 # 1986
 A **Černobyl'** esplode un reattore provocando la più grave catastrofe nucleare civile della storia, spargendo una nube radioattiva su gran parte d'Europa e segnando in modo irreversibile il dibattito sull'energia atomica. Ricordo i nonni che improvvisamente smisero di raccogliere la verdura dall'orto, e il referendum sul nucleare di qualche tempo dopo pesantemente pilotato a fini politici, dove la democrazia ha mostrato ancora una volta i suoi limiti.  
-**Esplode lo Space Shuttle Challenger** 73 secondi dopo il decollo da Cape Canaveral, in diretta televisiva mondiale. Mi sono sempre chiesto che livello pazzesco di complessità c'è in questi progetti, per farli esplodere al lancio nonostante la quantità di risorse messe in campo.  
-Si apre il **maxiprocesso di Palermo**, il più imponente procedimento penale mai celebrato contro Cosa Nostra, istruito dal pool antimafia guidato da Giovanni Falcone e Paolo Borsellino sulla base delle rivelazioni di Tommaso Buscetta.  
-L'Argentina vince i Mondiali di calcio in Messico trascinata da Diego Armando **Maradona**, autore nella stessa partita contro l'Inghilterra sia del "gol del secolo", sia della celebre "Mano de Dios". Non mi interessa il giuoco del pallone da quando ho finito le elementari, però questo gol rubato mi ha sempre fatto uno schifo marcio fin da bambino.  
+**Esplode lo Space Shuttle Challenger** poco dopo il decollo da Cape Canaveral, in diretta televisiva mondiale. Mi sono sempre chiesto che livello pazzesco di complessità c'è in questi progetti, e quanto tutto sia portato al limite, tanto da farli esplodere al lancio nonostante la quantità di risorse messe in campo.  
+Si apre il **maxiprocesso di Palermo**, il più imponente procedimento penale mai celebrato contro Cosa Nostra, quello con Falcone e Borsellino.  
+L'Argentina vince i Mondiali di calcio in Messico trascinata da Diego Armando **Maradona**, autore nella stessa partita contro l'Inghilterra sia del "gol del secolo", sia della celebre "Mano de Dios". Non mi interessa il _giuoco del pallone_ da quando ho finito le elementari, però questo gol rubato mi ha sempre fatto uno schifo marcio fin da bambino.  
 In Italia scoppia lo scandalo del **vino al metanolo**, che scopro solo ora potesse causare cecità permanente e morte.  
 Si diffonde **Brain**, il primo virus informatico della storia per sistemi MS-DOS, che si diffonde replicandosi nel boot sector dei floppy disk.  
 Steve Jobs acquista la divisione grafica della Lucasfilm da George Lucas e fonda la **Pixar**, destinata a rivoluzionare il cinema d'animazione digitale, e nel 2026 ancora protagonista di questo genere.  
-IBM lancia il PC Convertible, il suo primo computer portatile dotato dei nuovi **floppy disk rigidi da 3,5 pollici** da 720 KB al posto dei vecchi dischi flessibili (i veri "floppy" appunto) da 5,25 pollici. E anche i 3,5" si potevano forare con un accessorio meccanico per ottenere degli inaffidabili floppy con il doppio di capacità, 1,44MB, ma stavolta anche senza girarli sottosopra come i 5,25", cioè lo spazio raddoppiava tutto sulla stessa facciata. Più tardi nella storia sarebbe uscito anche lo standard a 2,88MB, di nuovo il doppio di prima, ma ormai era tardi, giravano già i CDROM.  
+IBM lancia il PC Convertible, il suo primo computer portatile dotato dei nuovi **floppy disk rigidi da 3,5 pollici** da 720 KB al posto dei vecchi dischi flessibili (i veri "floppy" appunto) da 5,25 pollici. Anche i 3,5" si potevano forare con un accessorio meccanico per ottenere degli inaffidabili floppy con il doppio di capacità, 1,44MB, ma lo spazio raddoppiava tutto sulla stessa facciata, non serviva girarli sottosopra come i 5,25". Più tardi nella storia sarebbe uscito anche lo standard a 2,88MB, di nuovo il doppio di prima, ma ormai era tardi, giravano già i CDROM.  
 Nasce lo standard industriale **SCSI**, che si pronuncia _skàsi_ per oscuri motivi; ho avuto uno scanner e la coppia lettore CD + masterizzatore della Plextor che si collegavano al PC tramite questo protocollo, serviva una scheda SCSI dedicata da installare dentro al PC, con mille fastidi legati ai driver, altro che "plug'n'play".  
-Esce **The Legend of Zelda** su Nintendo, il primo di una delle saghe più famose della storia dei videogiochi. Non ci ho mai giocato.  
+Esce **The Legend of Zelda** su Nintendo, il primo di una delle saghe più famose della storia dei videogiochi. Non ci ho mai giocato, ma dev'essere una gran bella storia.  
 
 # 1987
-- Crack di Wall Street (Lunedì nero)
-- GIF 87a
+**Crack di Wall Street** ("Lunedì nero"): il più grande calo percentuale in una singola seduta nella storia del Dow Jones, -22,61%. Oggi che investo i miei risparmi nei mercati mi rendo conto un po' meglio di cosa possa significare vedere un valore del genere.  
+La popolazione mondiale raggiunge convenzionalmente i **cinque miliardi di persone**.  
+CompuServe rilascia la prima versione del formato grafico **GIF**; i primi GIF li ho visti sul 286, 320x200 pixel a 256 colori, era incredibile vedere delle vere foto sul PC. Il formato sopravvive ancora oggi in una sua versione evoluta, con supporto a trasparenza e animazione - per esempio dentro a Whatsapp li avrai visti di sicuro, ma li uso anche in queste pagine, dove vedi le immagini di copertina animate.  
+IBM presenta la linea **PS/2**, che porta alcune novità tra cui i connettori per mouse e tastiera PS/2; chi ha assemblato PC negli anni '90 se li ricorda, di due colori diversi.  
+Escono **Final Fantasy** e **Street Fighter**, consolidando due generi cardine del videogioco. Ho sempre guardato con ammirazione chi sapeva dominare Street Fighter (il 2 in verità, che c'era dappertutto; il primo capitolo lo ho visto una sola volta in una sala giochi, ce l'avevo su C64 ma era mediocre).  
 
 # 1988
 - Elezione di George H. W. Bush
