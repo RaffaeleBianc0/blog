@@ -20,7 +20,6 @@ menu:
 # draft: true
 ---
 
-> Qui dichiaro come ho usato le AI in questo sito.  
 > **Manifesto:** https://www.bydamo.la/p/ai-manifesto  
 > **Directory:** https://slashai.page
 
@@ -34,32 +33,46 @@ Esiste addirittura un protocollo ([human.json](https://codeberg.org/robida/human
 
 
 # La mia posizione
-Sono piuttosto pragmatico, uso gli strumenti AI quando ritengo sensato farlo, e questa valutazione include il tipo di contenuto da generare, il suo significato per me, il costo, e il tempo risparmiato.
+Sono pragmatico, il luddismo è poetico ma poco praticabile, quindi uso gli strumenti AI quando ritengo sensato farlo, e questa valutazione include il tipo di contenuto da generare, il suo significato per me, il costo, e il tempo risparmiato.
 
 
 
 # Cosa ci faccio
 
+
+
 ## Testi: 100% hand-made  
-Questo è un blog, quindi è principalmente testo.  
-E uno dei motivi per cui esiste lo stesso blog è proprio quello di scriverci, di esprimere le mie idee con le mie parole.  
+
+Uno dei motivi per cui ho fatto questo blog è quello di esprimere le mie idee scrivendo.  
 Quindi **tutto il testo che leggi qui è stato scritto rigorosamente da me**.
 
+
+
 ## Copertine: AI quando possibile  
-Non ritengo le copertine degli articoli un contenuto importante in questo blog, e non sono mai state farina del mio sacco nemmeno prima delle AI.  
-Per non rubacchiare immagini a caso online, preferisco generarle da zero incollando nel prompt l'intero post, dopo averlo scritto tutto o almeno abbozzato.  
-Così ottengo una immagine nuova, e con un po' di elementi contestuali al testo, che deve restare il protagonista nel mio blog.
+
+Non ritengo le copertine degli articoli un contenuto importante in questo blog, sono solo una decorazione.  
+E non sono mai state farina del mio sacco nemmeno prima delle AI, quando andavo a rubacchiare immagini online.  
+
+Oggi preferisco generarle da zero incollando nel prompt l'intero post, dopo averlo scritto tutto o almeno abbozzato.  
+Così ottengo una immagine inedita, e con un po' di elementi contestuali al testo, che resta il protagonista nel mio blog.
+
+
 
 ## Struttura/presentazione: AI usata intensivamente  
+
 Per apportare modifiche ai file "sorgente" di questo blog (cioè override del tema, partials, CSS/SCSS, JS, font, icone, file di configurazione, e tutto il resto), che vengono compilati da Hugo per ottenere queste pagine, ho usato _pesantemente_ le AI.  
-La cosa è iniziata come esperimento nel 2025 con risultati interessanti, ed è esplosa nel 2026 con risultati strabilianti, direi il 90% delle mie richieste soddisfatte alla prima iterazione, e probabilmente centinaia di ore di lavoro risparmiate per me.  
-La mia conoscenza rudimentale di HTML e CSS, su cui in passato ho fatto molto editing manuale, ha reso i miei prompt abbastanza precisi e le mie aspettative molto aderenti al possibile risultato finale: questo sembra confermare che pilotare un LLM con un minimo di competenza di base sul tema possa offrire un grande beneficio senza perdersi in tentativi inutili e vicoli ciechi che necessitano di continui rollback.
+
+La cosa è iniziata come esperimento nel 2025 con risultati interessanti, ed è esplosa nel 2026 con risultati strabilianti, direi il 90% delle mie richieste soddisfatte alla prima iterazione, e letteralmente molte decine di ore di lavoro risparmiate per me.  
+
+La mia conoscenza rudimentale di HTML/CSS/JS, su cui in passato ho fatto molto editing manuale, ha reso i miei prompt abbastanza precisi e le mie aspettative molto aderenti al possibile risultato finale: questo sembra confermare che pilotare un LLM con un minimo di competenza di base sul tema possa offrire un grande beneficio senza perdersi in tentativi inutili e vicoli ciechi che necessitano di continui rollback.
 
 
 
 # AI utilizzate
+
 Mentre scrivo (fine 2026) non ho ancora acquistato un piano a pagamento: tutti i nomi che faccio di seguito quindi si riferiscono al rispettivo piano free.  
-Spesso raggiungo il limite di utilizzo e sono costretto a fermarmi fino al successivo ripristino dei token free, ma non essendo questo un lavoro non ho alcun problema ad aspettare qualche giorno/settimana prima di proseguire; e durante questa attesa preparo i prompt che vorrò utilizzare in una nota di Google Keep.
+
+Spesso raggiungo il limite di utilizzo e sono costretto a fermarmi fino al successivo ripristino dei token free, ma non essendo questo un lavoro non ho alcun problema ad aspettare qualche giorno/settimana prima di proseguire; e durante questa attesa preparo i prossimi prompt in una nota di Google Keep.
 
 **GitHub Copilot** integrato in VS Code: di gran lunga quello che ho usato di più per tutta la parte di **struttura**. E' uno strumento portentoso, e con un limite di utilizzo piuttosto generoso anche se si resetta solo a inizio mese, a differenza di altri LLM che hanno slot di utilizzo free molto più ridotti ma con reset dopo qualche ora.
 
@@ -74,13 +87,13 @@ Spesso raggiungo il limite di utilizzo e sono costretto a fermarmi fino al succe
 # Prompt che ho utilizzato
 Quelli che seguono sono un piccolo sottoinsieme dei prompt che ho utilizzato, che rispondono a queste caratteristiche:
 - sono successivi alla data di creazione di questa pagina, momento in cui ho scoperto che esiste [la slash page "/ai"](https://slashpages.net/#ai)
-- mi sono ricordato di appuntarli qui dentro
-- sono significativi, quindi un minimo articolati e diversi dagli altri già presenti qui
+- mi sono ricordato di appuntarli qui dentro, magari durante l'attesa del risultato
+- sono significativi, cioè un minimo articolati e diversi da quelli già presenti
 
 
 
-## 2026-12-04 Implementazione standard IndieWeb
-_(prompt costruito da Gemini ed eseguito da Copilot in VSCode)_  
+## Implementazione standard IndieWeb
+_(prompt costruito con suggerimenti di Gemini, ed eseguito da Copilot in VSCode)_  
 
 Sei un ingegnere web specializzato in Hugo e standard IndieWeb (Microformats2, Webmention, RelMeAuth, POSSE).
 Analizza questo repository Hugo (inclusa la cartella `themes/` per rispettare la struttura e i blocchi/partial del tema attivo) e crea in locale i moduli necessari in `layouts/` senza rompere il layout o gli stili del tema.
@@ -105,7 +118,7 @@ Requisiti da implementare:
 
 
 
-## 2026-12-07 Modifiche alla homepage raffaelebianco.it
+## Modifiche alla homepage raffaelebianco.it
 Riguardo ai link mostrati in questa pagina: 
 - aggiungi le mie slashpages con l'icona più significativa (presa dalla stessa fonte delle altre icone presenti): /slashpages, /about, /now, /support, /uses.
 - mostrali in almeno 2 colonne che abbiano lo stesso numero di elementi.
@@ -117,7 +130,7 @@ Riguardo ai link mostrati in questa pagina:
 
 
 
-## 2026-12-08 Risorse in locale, layout responsive
+## Risorse in locale, layout responsive
 - Per tutte le resources caricate da altri siti (es. fontawesome), scarica il file in locale e referenzia quello. Verifica che l'aspetto estetico del sito non sia cambiato alla fine di questo task, su tutti i layout responsive presenti.
 - Quando Y viewport < 330 circa (trova tu il range corretto), parte del contenuto viene tagliato fuori dalla viewport.
 - Quando viewport = 772x716 circa (trova tu i range corretti), vengono mostrate solo le icone dei link anche se c'è spazio per i testi.
@@ -126,7 +139,7 @@ Non va bene: fixa questi casi in modo che sia tutto ben leggibile e utilizzabile
 
 
 
-## 2026-12-08 Indentazioni, menu mobile, sottomenu
+## Indentazioni, menu mobile, sottomenu
 - Dimezza la indentazione degli elenchi puntati e numerati, a tutti i livelli di indentazione.
 - Nella versione mobile:
    - il pulsante del main menu collassabile deve essere immobile in alto a destra nella viewport, nella stessa posizione di quando la pagina viene inizialmente caricata, e deve restare lì anche durante lo scrolling, in primo piano sopra al contenuto. Controlla questo posizionamento in modo che resti lo stesso se giro il dispositivo in orizzontale.
@@ -144,5 +157,5 @@ Esegui questi passaggi:
 
 
 
-## 2026-12-09 Manifest PWA
+## Manifest PWA
 Da mobile, lo smartphone mi propone "installa mywebsite": dove posso controllare le opzioni di questa funzionalità? ad esempio vorrei sostituire "mywebsite" con "Raffaele Bianco (homepage)".

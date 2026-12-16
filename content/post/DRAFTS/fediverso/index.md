@@ -42,3 +42,7 @@ https://fediverso.info/#piattaforme
 
 
 https://about.flipboard.com/fediverse/flipboard-porta-il-giornalismo-di-qualita-nel-fediverso  
+
+
+info mastodon https://joinmastodon.org/it
+

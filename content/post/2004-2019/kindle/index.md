@@ -8,7 +8,7 @@ categories:
 image: "images/kindle.png"
 ---
 
-Anno 2016, mi regalano il Kindle Paperwhite 3 di [Amazon](https://www.amazon.it).
+Anno 2016, mi regalano il [Kindle Paperwhite 3](https://www.hdblog.it/2015/06/29/kindle-paperwhite-3-recensione/) di [Amazon](https://www.amazon.it).
 
 Ce l'avevo in [wishlist](http://www.amazon.it/registry/wishlist/34Q9O6MIO49CU?sort=priority) da un bel po': non mi ero azzardato a comprarlo dato che, negli ultimi tempi, non leggevo granché.
 
