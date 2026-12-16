@@ -1,5 +1,5 @@
 ---
-title: "Any resistance is futile"
+title: "Resistance is futile"
 description: "Ma quanti dati ha raccolto su di me Google?"
 date: "2026-12-12"
 lastmod: "2026-12-16"
