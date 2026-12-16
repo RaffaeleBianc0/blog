@@ -42,6 +42,9 @@
 
         searchLink?.addEventListener("click", event => {
             event.preventDefault();
+            if (!desktopSearch.matches && document.body.classList.contains("show-menu")) {
+                document.getElementById("toggle-menu")?.click();
+            }
             searchDialog.showModal();
             positionSearchDialog();
             searchDialog.querySelector("input")?.focus({ preventScroll: true });
