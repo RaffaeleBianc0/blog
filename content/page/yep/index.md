@@ -14,7 +14,7 @@ menu:
   main:
     identifier: "yep"
     parent: "slashes"
-    weight: 90
+    weight: 100
     params:
       icon: "thumb-up"
 draft: true

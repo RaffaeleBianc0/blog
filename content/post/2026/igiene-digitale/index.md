@@ -2,7 +2,7 @@
 title: "Igiene digitale"
 description: "Come mi prendo cura dei miei dati, e perché dovremmo farlo tutti"
 date: "2026-09-12"
-lastmod: '2026-12-04'
+lastmod: '2026-12-17'
 categories: 
   - "tecnologia"
 image: "images/cover.jpg"
@@ -244,6 +244,17 @@ Tutto qua, facile facile.
 Incidentalmente, Brave è apprezzato per la tutela di altri aspetti della privacy online, potresti usarlo come unico browser e non sbaglieresti.
 
 Su **Android TV / Google TV**, devi installare l'eccellente app [SmartTube](https://smarttubeapp.github.io/), che trovo addirittura più pratica della app originale YouTube, e che oltre a rimuovere le pubblicità innestate dalla piattaforma salta anche buona parte delle promozioni che fanno tanti content creator... il player che ho sempre sognato, probabilmente lo userei anche se pagassi l'abbonamento a YT Premium, perché il salto automatico delle sponsorizzazioni "raccontate" è proprio una gran bella cosa.
+
+
+
+## YouTube Music senza pubblicità
+[ytm-rs](https://grapedjuice.github.io/ytm-rs) è un player YouTube Music opensource per desktop (Windows Mac Linux), che rispetto alla webapp o alla pagina aperta nel browser su YTMusic ha questi vantaggi:
+* **Niente pubblicità**.
+* **Integrazioni**: importazione da Spotify, scrobbling su Last.fm e ListenBrainz, Discord Rich Presence.
+* **Audio più curato**: equalizzatore, normalizzazione, playback gapless e crossfade.
+* **Download**: puoi salvare i brani in `.m4a` o `.opus` completi di tag, copertina e testi integrati.
+* **Testi karaoke avanzati:** Sincronizzazione parola per parola da più sorgenti, traduzioni e salto rapido cliccando sulle righe.
+* **Leggerezza/reattività** maggiori rispetto anche alla semplice pagina web di YTMusic aperta nel browser.
 
 
 

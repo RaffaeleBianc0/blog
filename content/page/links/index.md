@@ -2,9 +2,9 @@
 title: "/links"
 description: "Pagine che penso valgano una visita"
 date: 2026-12-08
-lastmod: 2026-12-08
+lastmod: 2026-12-17
 slug: "links"
-# image: "cover.jpeg"
+image: "images/cover.webp"
 comments: true
 readingTime: true
 toc: true

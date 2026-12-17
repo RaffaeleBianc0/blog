@@ -2,7 +2,7 @@
 title: "/ai"
 description: "Utilizzo delle AI in questo sito"
 date: 2026-12-04
-lastmod: 2026-12-09
+lastmod: 2026-12-17
 slug: "ai"
 image: "images/cover-ai.jpg"
 comments: true
@@ -39,16 +39,29 @@ Sono pragmatico, il luddismo è poetico ma poco praticabile, quindi uso gli stru
 
 # Cosa ci faccio
 
+## Preparazione: 50% AI
+
+Per documentarmi su quello di cui voglio scrivere, spesso faccio la prima sgrezzatura con l'AI, e poi un secondo round di approfondimento con una normale ricerca su quanto ho ottenuto dalla AI, sia per scongiurare allucinazioni, sia per trovare informazioni alla fonte, invece che rimasticate da un software.  
+
+La struttura dei post, è quasi sempre costruita a mano; solo in pochi casi ho chiesto una idea ad una AI sulle sezioni da sviluppare, per avere una base di partenza immediata e iniziare a scrivere.
+
 
 
 ## Testi: 100% hand-made  
 
-Uno dei motivi per cui ho fatto questo blog è quello di esprimere le mie idee scrivendo.  
-Quindi **tutto il testo che leggi qui è stato scritto rigorosamente da me**.
+Uno dei motivi per cui ho fatto questo blog è la scrittura stessa, intesa come canale per esprimermi, e per lasciare una traccia di me.  
+Quindi **tutto il testo che leggi qui è stato scritto rigorosamente da me**, non ci sono copia-e-incolla di frasi generate da AI.
 
 
 
-## Copertine: AI quando possibile  
+## Verifica finale: 100% AI
+
+Quando ho concluso un testo, copio-e-incollo tutto dentro una AI, e termino il prompt chiedendo: "è tutto corretto?".  
+Se dalla risposta emerge qualcosa su cui lavorare, procedo, seguendo sempre lo stesso iter della fase "Ricerca" di cui scrivevo sopra: voglio sempre convergere verso un contenuto che sia mio.
+
+
+
+## Copertine: 100% AI
 
 Non ritengo le copertine degli articoli un contenuto importante in questo blog, sono solo una decorazione.  
 E non sono mai state farina del mio sacco nemmeno prima delle AI, quando andavo a rubacchiare immagini online.  
@@ -58,7 +71,7 @@ Così ottengo una immagine inedita, e con un po' di elementi contestuali al test
 
 
 
-## Struttura/presentazione: AI usata intensivamente  
+## Struttura/presentazione: 90% AI
 
 Per apportare modifiche ai file "sorgente" di questo blog (cioè override del tema, partials, CSS/SCSS, JS, font, icone, file di configurazione, e tutto il resto), che vengono compilati da Hugo per ottenere queste pagine, ho usato _pesantemente_ le AI.  
 
@@ -72,7 +85,7 @@ La mia conoscenza rudimentale di HTML/CSS/JS, su cui in passato ho fatto molto e
 
 Mentre scrivo (fine 2026) non ho ancora acquistato un piano a pagamento: tutti i nomi che faccio di seguito quindi si riferiscono al rispettivo piano free.  
 
-Spesso raggiungo il limite di utilizzo e sono costretto a fermarmi fino al successivo ripristino dei token free, ma non essendo questo un lavoro non ho alcun problema ad aspettare qualche giorno/settimana prima di proseguire; e durante questa attesa preparo i prossimi prompt in una nota di Google Keep.
+Spesso raggiungo il limite di utilizzo e sono costretto a fermarmi fino al successivo ripristino dei token free, ma non essendo questo un lavoro non ho alcun problema ad aspettare qualche giorno/settimana prima di proseguire; e durante questa attesa preparo i prossimi prompt in una nota di Google Keep, sulla quale lavoro meticolosamente ogni volta che mi metto al PC a casa e ho token disponibili.
 
 **GitHub Copilot** integrato in VS Code: di gran lunga quello che ho usato di più per tutta la parte di **struttura**. E' uno strumento portentoso, e con un limite di utilizzo piuttosto generoso anche se si resetta solo a inizio mese, a differenza di altri LLM che hanno slot di utilizzo free molto più ridotti ma con reset dopo qualche ora.
 
@@ -80,7 +93,9 @@ Spesso raggiungo il limite di utilizzo e sono costretto a fermarmi fino al succe
 
 **Claude**: usato brevemente prima di scoprire Copilot dentro a VS Code, per chiedergli come fare le modifiche e poi farmele a mano... è chiaro che avere l'agente Copilot che modifica direttamente i file del progetto aumenta l'efficacia di ordini di grandezza.
 
-**Qwen2.5-Coder-7B**, modello **eseguito localmente** integrato in VS Code tramite estensioni "Continue" e "Cline" (in momenti diversi): ci ho fatto qualche prova ma non sono riuscito ad ottenere risposte utili. Credo si sia trattato di un problema di configurazione su cui non ho messo sufficiente attenzione, e ho lasciato perdere presto. Da rivedere senz'altro, l'uso di modelli locali va approfondito.
+**Qwen2.5-Coder-7B**, modello **eseguito localmente** integrato in VS Code tramite estensioni "Continue" e "Cline" (in momenti diversi): ci ho fatto qualche esperimento ma non sono riuscito ad ottenere risposte utili.  
+Credo si sia trattato di un problema di configurazione su cui non ho messo sufficiente attenzione, e ho lasciato perdere presto; oppure può essere che modelli così piccoli non riescano a gestire la complessità dei prompt che sottoponevo.  
+Comunque è un tema su cui voglio tornare senz'altro, l'uso di modelli locali va approfondito.
 
 
 
@@ -93,7 +108,7 @@ Quelli che seguono sono un piccolo sottoinsieme dei prompt che ho utilizzato, ch
 
 
 ## Implementazione standard IndieWeb
-_(prompt costruito con suggerimenti di Gemini, ed eseguito da Copilot in VSCode)_  
+_(prompt costruito con Gemini ed eseguito da GitHub Copilot in VSCode)_  
 
 Sei un ingegnere web specializzato in Hugo e standard IndieWeb (Microformats2, Webmention, RelMeAuth, POSSE).
 Analizza questo repository Hugo (inclusa la cartella `themes/` per rispettare la struttura e i blocchi/partial del tema attivo) e crea in locale i moduli necessari in `layouts/` senza rompere il layout o gli stili del tema.
@@ -157,5 +172,69 @@ Esegui questi passaggi:
 
 
 
-## Manifest PWA
-Da mobile, lo smartphone mi propone "installa mywebsite": dove posso controllare le opzioni di questa funzionalità? ad esempio vorrei sostituire "mywebsite" con "Raffaele Bianco (homepage)".
+## Apertura main menu automatica
+Fai in modo che quando una url viene richiamata con suffisso "?menu=open" porti alla relativa pagina e apra il mainmenu come se ci avessi fatto click. 
+Dammi anche una seconda opzione con la quale espandere una specifica voce del mainmenu che abbia sottovoci di livello più basso (come oggi è "/slashes"), così che l'utente con un tap arrivi direttamente alla pagina, con mainmenu aperto, e voce espansa.
+
+
+
+## Nuovo stile per immagini di copertina
+Post e pagine: Immagini di copertina: invece di mostrarle intere prima del titolo, mostrale come sfondo al testo. Il testo può iniziare in alto, nella stessa posizione che avrebbe se la pagina non avesse immagine di copertina. Mostra l'immagine di copertina traslata a destra nel suo div contenitore di circa il 25% della larghezza del div, con un gradiente diagonale di opacità da 0% in basso a sinistra a 100% in alto a destra, così da agevolare la lettura del testo. 
+
+
+
+## Ricerca arricchita con tassonomie
+_(prompt costruito con Gemini ed eseguito da GitHub Copilot in VSCode)_  
+
+Contesto:  
+Sto lavorando su un blog Hugo basato sul tema `hugo-theme-stack`. Attualmente la pagina di ricerca genera un file `index.json` (via output format di Hugo) e utilizza il TypeScript/JavaScript nativo del tema (`assets/ts/search.ts` o equivalente compilato) per eseguire la ricerca full-text lato client.
+
+Obiettivo:  
+Estendere la ricerca attuale per supportare la **multiselezione interattiva di Categorie e Tag** tramite controlli cliccabili nel form di ricerca, permettendo all'utente di scegliere la logica **AND / OR** indipendentemente per ciascuna tassonomia, combinando tutto in **AND globale** con la ricerca full-text già esistente.
+
+Requisiti tecnici e funzionali:
+
+1. **Verifica ed estensione di `index.json` (Template Hugo)**:
+   - Individua il template che genera `index.json` (es. `layouts/_default/index.json` o `layouts/page/search.json`).
+   - Assicurati che ogni oggetto articolo nel JSON includa gli array `categories` e `tags` (es. `["Tech", "Linux"]`), restituendo sempre un array vuoto `[]` (mai `null`) se l'articolo non ha categorie o tag.
+
+2. **UI dei filtri e selettori AND/OR (`layouts/page/search.html` o partial equivalente)**:
+   - Sotto l'input di ricerca testuale, aggiungi due sezioni distinte: **Categorie** e **Tag**.
+   - In cima a ciascuna sezione, accanto all'etichetta ("Categorie" e "Tag"), inserisci un controllo compatto per scegliere la modalità logica della singola tassonomia:
+     - **Categorie**: switch/segmented control `TUTTE (AND)` | `ALMENO UNA (OR)` (default: `OR` oppure `AND` facilmente leggibile).
+     - **Tag**: switch/segmented control `TUTTI (AND)` | `ALMENO UNO (OR)` (default: `AND`).
+   - Popola i chip cliccabili (`<button type="button" aria-pressed="false">`) estraendo dinamicamente via JS i valori univoci presenti in `index.json` (ordinati alfabeticamente, opzionalmente con contatore articoli), così da evitare tassonomie vuote o disallineate.
+   - Usa lo stile CSS nativo del tema Stack (variabili `--card-background`, `--accent-color`, `--card-text-color-main`, `--border-color`), garantendo area cliccabile comoda sia per mouse che per tap su smartphone.
+   - Aggiungi un pulsante "Azzera filtri" visibile solo quando almeno una categoria, un tag o una query testuale sono attivi.
+
+3. **Logica di filtro in TypeScript/JavaScript (`assets/ts/search.ts`)**:
+   - Mantieni intatta la logica di ricerca full-text esistente.
+   - Gestisci lo stato dei filtri:
+     - `selectedCategories: Set<string>` e `categoryMode: 'AND' | 'OR'`
+     - `selectedTags: Set<string>` e `tagMode: 'AND' | 'OR'`
+   - **Regola di combinazione**:
+     - Un articolo viene mostrato se soddisfa **contemporaneamente (AND globale)** tutte e tre queste condizioni:
+       1. **Full-text**: corrisponde alla query testuale (se la query testuale è vuota ma c'è almeno una categoria o un tag selezionato, restituisci comunque tutti gli articoli che passano i filtri tassonomici, senza richiedere testo).
+       2. **Categorie** (se `selectedCategories.size > 0`):
+          - Se `categoryMode === 'AND'`: l'articolo deve contenere **tutte** le categorie selezionate.
+          - Se `categoryMode === 'OR'`: l'articolo deve contenere **almeno una** delle categorie selezionate.
+       3. **Tag** (se `selectedTags.size > 0`):
+          - Se `tagMode === 'AND'`: l'articolo deve contenere **tutti** i tag selezionati.
+          - Se `tagMode === 'OR'`: l'articolo deve contenere **almeno uno** dei tag selezionati.
+   - Ricalcola e renderizza i risultati immediatamente ad ogni click su un chip, cambio di modalità `AND`/`OR` o digitazione nel campo testo.
+
+4. **Sincronizzazione URL (Query String)**:
+   - Sincronizza lo stato attivo nell'URL con `history.replaceState` usando parametri puliti:
+     `?q=...&cat=cat1,cat2&catMode=and|or&tag=tag1,tag2&tagMode=and|or`
+   - All'apertura della pagina, leggi i parametri dall'URL e ripristina automaticamente testo, chip selezionati, selettori `AND`/`OR` e risultati filtrati.
+
+5. **Vincoli di implementazione**:
+   - Usa esclusivamente TypeScript/JavaScript vanilla (nessuna libreria esterna).
+   - Non modificare i file dentro `themes/hugo-theme-stack/`: crea invece gli override nelle cartelle `layouts/` e `assets/` della root del progetto.
+   - Prima di scrivere codice, ispeziona la struttura del workspace per individuare i percorsi esatti dei file di ricerca del tema.
+
+_Iterazioni successive di rifinitura:_
+- se non esistono tag, allora non mostrare il selettore dei tag.
+- sul selettore delle categorie, riporta per ciascuna il colore che vedo anche nel widget nella home.
+- anche su layout piccoli, mostra sempre nella pagina della ricerca tutti i pulsanti di categorie e tag, senza costringerli in un contenitore che possa diventare troppo piccolo e obbligare allo scrolling
+- aggiungi una icona a forma di X rossa sul bottone "AZZERA FILTRI"
