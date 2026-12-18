@@ -16,9 +16,12 @@ draft: false
 
 
 Compio 50 anni.  
-Non c'è miglior occasione per una piccola serie di post [amarcord]({{< ref "/categories/amarcord" >}}), dentro alla quale tracciare le cose accadute ogni anno, almeno quelle di cui ho qualche ricordo, e ovviamente anche quelle a [tema tecnologico]({{< ref "/categories/tecnologia" >}}); e per ciascuno di questi eventi, due parole che lo collegano alla mia vita.
+Non c'è miglior occasione per una piccola serie di post [amarcord]({{< ref "/categories/amarcord" >}}), dentro alla quale ricordarmi qualcuno degli eventi accaduti ogni anno, e ovviamente anche gli eventi a [tema tecnologico]({{< ref "/categories/tecnologia" >}}) che sono quelli per me più interessanti.  
+E quasi sempre, scrivere per ciascuno di questi eventi due parole che lo collegano alla mia vita.
 
-Divido i 50 anni in 5 blocchi, così riesco a pubblicarli un po' alla volta e non è un malloppone unico.  
+Tutti i 50 anni in un unico post sono un malloppone difficile da maneggiare, quindi ho deciso di dividere i 50 anni in 5 post distinti, e questo è il primo.  
+
+Pronti? Via!
 
 
 
