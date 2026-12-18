@@ -1,0 +1,8 @@
+{{- with .Page.Site.Home -}}
+    {{- $title := default .Site.Title .Title -}}
+    {{- with .OutputFormats.Get "RSS" }}
+<section class="rss-feeds" aria-label="Feed RSS generale">
+    <a href="{{ .RelPermalink }}"><span aria-hidden="true">{{ partial "helper/icon" "rss" }}</span> {{ $title }}</a><br/>
+</section>
+    {{- end -}}
+{{- end -}}

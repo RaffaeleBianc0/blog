@@ -1,0 +1,17 @@
+{{- $entries := slice -}}
+{{- range where .Page.Site.Pages "Kind" "section" -}}
+    {{- $title := default .Site.Title .Title -}}
+    {{- with .OutputFormats.Get "RSS" -}}
+        {{- $entries = $entries | append (dict "title" $title "sort" (lower $title) "url" .RelPermalink) -}}
+    {{- end -}}
+{{- end -}}
+{{- with $entries }}
+<section class="rss-feeds" aria-label="Feed RSS delle sezioni">
+    <h3>Sezioni</h3>
+    <ul>
+        {{- range sort . "sort" }}
+        <li><a href="{{ .url }}">{{ .title }}</a></li>
+        {{- end }}
+    </ul>
+</section>
+{{- end -}}
