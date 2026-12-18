@@ -116,27 +116,42 @@ Viene rilasciata la prima versione del linguaggio **Python**, che oggi è tra i 
 
 # 1992
 
-I paesi della Comunità Europea firmano il **Trattato di Maastricht**, gettando le fondamenta dell'Unione Europea e dell'unione economica e monetaria.
+Firma del Trattato di Maastricht, stragi di Capaci e via D'Amelio, esplode l'inchiesta Mani Pulite contro Tangentopoli.
 
-L'Italia è sconvolta dalle **stragi mafiose di Capaci e via D'Amelio**, in cui vengono assassinati i giudici Giovanni Falcone e Paolo Borsellino con le rispettive scorte, mentre a Milano esplode l'inchiesta **Mani pulite** che scoperchia il sistema di corruzione noto come Tangentopoli e segna la fine della cosiddetta Prima Repubblica.
+Microsoft pubblica **Windows 3.1**, consolidando l'interfaccia grafica sui PC IBM compatibili e introducendo i font TrueType, che usiamo tutti quotidianamente ancora oggi in Windows.
 
-Viene inviato il **primo SMS commerciale** su rete GSM, un semplice messaggio di auguri natalizi trasmesso da un computer a un telefono cellulare che anticipa la comunicazione testuale di massa.
+id Software pubblica **Wolfenstein 3D** aprendo la strada agli sparatutto in prima persona.  
+Quante ore ci ho speso sopra! Era incredibile vedere per la prima volta una grafica 3D così fluida, sui PC più deboli si poteva ridurre il riquadro di gioco per ottenere più FPS.
 
-Microsoft pubblica **Windows 3.1**, consolidando l'interfaccia grafica sui PC IBM compatibili e introducendo i font TrueType.
+IBM lancia il primo laptop **ThinkPad**.  
+Dal 2023 è la mia linea di laptop preferita (dal 2005 prodotta da Lenovo).
 
-In ambito informatico e culturale si diffonde il celebre virus **Michelangelo**, id Software pubblica *Wolfenstein 3D* aprendo la strada agli sparatutto in prima persona e IBM lancia il primo laptop **ThinkPad**.
+
 
 # 1993, la mia prima band
 
-La **dissoluzione della Cecoslovacchia** avviene pacificamente attraverso il cosiddetto "divorzio di velluto", dando origine alla Repubblica Ceca e alla Slovacchia.
+Questo è un anno importante, perché faccio il mio primo provino come batterista per entrare in una band che già seguivo tra le band locali.  
+Mi prendono, e così inizia la mia piccola "carriera", una delle passioni più importanti della mia vita, che mi porterà tante soddisfazioni e mi farà crescere parecchio, sia come musicista sia nel mio difficile rapporto con l'esibizione in pubblico.  
+Qualche registrazione audio la trovi anche in queste pagine. Peccato non aver registrato più materiale, soprattutto video e soprattutto dei primi tempi!
 
-Con l'entrata in vigore del Trattato di Maastricht nasce ufficialmente l'**Unione Europea**, mentre in Italia la mafia prosegue la sua stagione stragista con attentati dinamitardi a Firenze, Milano e Roma.
+La Cecoslovacchia si splitta in Repubblica Ceca e Slovacchia, e nasce l'Unione Europea.
 
-Il rilascio del browser grafico **Mosaic**, sviluppato presso il NCSA, rende finalmente il World Wide Web accessibile e visivamente intuitivo anche al di fuori degli ambienti accademici, mentre il CERN decide di rendere pubblica e gratuita la tecnologia del Web.
+Il rilascio del browser grafico **Mosaic** rende il World Wide Web accessibile e intuitivo anche al di fuori degli ambienti accademici.  
+Lo ho usato sicuramente nel laboratorio di informatica all'Università dove avevano le SPARCstation con UNIX, prima che ci fosse Netscape.
 
-Intel presenta il processore **Pentium**, abbandonando la numerazione x86 per proteggere il marchio e introducendo un'architettura superscalare che diventa lo standard di riferimento per i PC domestici.
+Intel presenta il processore **Pentium**, abbandonando la numerazione x86 per proteggere il marchio.  
+Sulle riviste di settore si leggeva di una rivoluzione architetturale, e non vedevo l'ora di poterlo provare.
 
-id Software lancia **Doom**, un fenomeno culturale e tecnico che trasforma gli sparatutto in prima persona e popolarizza la grafica 3D in tempo reale, mentre Adobe introduce il formato **PDF** e nasce la distribuzione Linux **Debian**.
+id Software lancia **Doom**, un videogame ma anche un fenomeno culturale, che popolarizza la grafica 3D in tempo reale e che dura ancora oggi.  
+Anche su questo capolavoro ho speso tante ore, ma soprattutto ci ho sperimentato per la prima volta in vita mia il gioco multiplayer su LAN, nell'ufficio del papà di un compagno di classe che aveva 2 o 3 PC collegati in rete credo Novell, ricordo il cavo coassiale che li univa.  
+
+Adobe introduce il formato **PDF**.  
+Lo usiamo tutti, è lo standard per rappresentare fedelmente la carta stampata; l'applicazione Adobe ufficiale e più conosciuta da sempre per leggerli, Adobe Reader, è invece da anni totalmente _enshittificata_, lenta e farcita di funzioni inutili, per cui cerco di non installarla nemmeno e uso invece direttamente il browser per leggere i PDF.
+
+Nasce la distribuzione Linux **Debian**.  
+Attualmente è installata e in funzione H24 in un vecchio mini-PC che fa girare pihole per la rete di casa.
+
+
 
 # 1994
 
