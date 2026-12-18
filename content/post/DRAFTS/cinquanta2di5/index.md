@@ -80,27 +80,29 @@ Nasce il primo provider commerciale di accesso a Internet per il pubblico (*The 
 
 # 1990, inizio il Liceo
 
-Con la **riunificazione della Germania** le due repubbliche tedesche tornano a essere un unico Stato sovrano, chiudendo formalmente la divisione europea del secondo dopoguerra.
+Stesso istituto, ma al piano superiore.  
+Il Liceo, a differenza delle medie, è stato un bel periodo.  
+Se dovessi tornare indietro nel tempo e rifare il Liceo vorrei studiare di più, usare un po' meno i computer e stare un po' più spesso con gli amici, e provarci un po' di più con le ragazze. Però anche così come è andata non è malaccio.  
+Ho un bel po' di ricordi in una scatola che non apro da tanti anni, per esempio cartoline delle vacanze estive: al tempo, ovunque si andasse in vacanza con la famiglia, c'era sempre il momento in cui si andava a comprare 10-15 cartoline tutte diverse, per spedire frasi sceme e saluti ai compagni di classe più affezionati.  
+Mi piacerebbe aver conservato tutti i diari del Liceo, sono forse l'oggetto che più rappresenta una forma di memoria del vissuto quotidiano, ad averlo saputo ci avrei scritto dentro anche qualcosa di personale, un micro-journaling sotto ai compiti per casa, e li avrei conservati tutti. Durante l'ultimo anno ce li scambiavamo in classe e ci scrivevamo dentro una tonnellata di cose, anche piuttosto serie, erano il nostro Whatsapp locale; ho ritrovato solo quello del 1993, anno in cui ho iniziato a suonare nella mia prima band.
 
-In Sudafrica viene **liberato Nelson Mandela** dopo ventisette anni di prigionia, avviando il difficile ma irreversibile processo di smantellamento dell'apartheid.
+Riunificazione della Germania, liberazione di Nelson Mandela, l'Iraq di Saddam Hussein invade il Kuwait, viene lanciato in orbita il telescopio spaziale Hubble, ed esce il Super Nintendo in Giappone.
 
-Viene lanciato in orbita il **telescopio spaziale Hubble**, destinato a rivoluzionare l'astrofisica con immagini prive della distorsione atmosferica (una volta corretto un difetto ottico allo specchio principale negli anni successivi).
+Tim Berners-Lee sviluppa la prima versione di **HTML**, il protocollo **HTTP**, il primo server web e il primo browser (*WorldWideWeb*): la rivoluzione Internet ha inizio così, un po' in sordina.
 
-L'Iraq di Saddam Hussein **invade il Kuwait**, innescando una crisi internazionale che porterà l'ONU a preparare una vasta coalizione militare.
+Adobe rilascia **Photoshop 1.0**; anni dopo avrei imparato le basi su come usare questo pilastro della grafica sulla versione 5.
 
-Tim Berners-Lee sviluppa la prima versione di **HTML**, il protocollo **HTTP**, il primo server web e il primo browser (*WorldWideWeb*), mentre Adobe rilascia **Photoshop 1.0** per Macintosh, Microsoft pubblica **Windows 3.0** (il primo Windows di reale successo commerciale) e in Giappone debutta il **Super Famicom** (Super Nintendo).
+Microsoft pubblica **Windows 3.0**, il primo Windows ad avere un vero successo commerciale, e forse il primo che ho usato sul 386 di casa. 
+
+
 
 # 1991
 
-La **dissoluzione dell'Unione Sovietica** sancisce la fine definitiva della superpotenza comunista e la nascita di quindici repubbliche indipendenti, mentre nei Balcani la **dichiarazione d'indipendenza di Croazia e Slovenia** dà avvio alla sanguinosa dissoluzione della Jugoslavia.
+Dissoluzione dell'Unione Sovietica in 15 repubbliche indipendenti, dichiarazione d'indipendenza di Croazia e Slovenia, Guerra del Golfo.
 
-La coalizione guidata dagli Stati Uniti conduce la **Guerra del Golfo** (*Operazione Desert Storm*) liberando il Kuwait dall'occupazione irachena e mostrando al mondo il primo conflitto ampiamente trasmesso in diretta televisiva.
+Prima telefonata su rete GSM.
 
-Linus Torvalds pubblica la prima versione del **kernel Linux**, un progetto nato quasi per gioco che, unito agli strumenti del progetto GNU, diventerà il pilastro dell'open source, dei server, del cloud e di Android.
-
-Il CERN apre ufficialmente il **World Wide Web al pubblico**, segnando l'inizio dell'era moderna della rete.
-
-In Finlandia viene effettuata la prima chiamata commerciale su rete **GSM**, inaugurando la standardizzazione europea della telefonia mobile digitale.
+Linus Torvalds pubblica la prima versione del **kernel Linux**, un progetto nato quasi per gioco che, unito agli strumenti del progetto GNU, diventerà il pilastro dell'open source, dei server, del cloud e di Android. L'ennesimo colpo di genio che passa in sordina, ma di cui tutti dobbiamo essere grati per qualunque cosa facciamo legata al digitale: smartphone e internet stanno in piedi su questi fondamenti.
 
 Riguardo allo standard **MP3**, nel 1991 il gruppo MPEG approva la bozza tecnica finale dell'algoritmo di compressione audio *Layer III* (la ratifica ufficiale ISO/IEC arriverà poi tra il 1992 e il 1993), ponendo le basi per la rivoluzione della musica digitale; nello stesso anno Guido van Rossum rilascia la prima versione pubblica del linguaggio **Python**.
 
@@ -116,7 +118,7 @@ Microsoft pubblica **Windows 3.1**, consolidando l'interfaccia grafica sui PC IB
 
 In ambito informatico e culturale si diffonde il celebre virus **Michelangelo**, id Software pubblica *Wolfenstein 3D* aprendo la strada agli sparatutto in prima persona e IBM lancia il primo laptop **ThinkPad**.
 
-# 1993
+# 1993, la mia prima band
 
 La **dissoluzione della Cecoslovacchia** avviene pacificamente attraverso il cosiddetto "divorzio di velluto", dando origine alla Repubblica Ceca e alla Slovacchia.
 
