@@ -100,11 +100,19 @@ Microsoft pubblica **Windows 3.0**, il primo Windows ad avere un vero successo c
 
 Dissoluzione dell'Unione Sovietica in 15 repubbliche indipendenti, dichiarazione d'indipendenza di Croazia e Slovenia, Guerra del Golfo.
 
-Prima telefonata su rete GSM.
+Prima telefonata su rete **GSM** in Finlandia.  
+Il primo smartphone che acquistai con i miei soldi, anni dopo, fu proprio un GSM, dopo un paio di ETACS Motorola che mi passò papà. Era un Nokia 6150 rosso bordeaux, mi costò qualcosa come 600.000 lire, una spesa folle per uno studente disoccupato, e tra l'altro fatta con il solo scopo di poter scambiare SMS con gli amici, dato che gli ETACS non li gestivano. Un pazzo!  
+Però che soddisfazione tutte le cosine nerd che ci facevo, collegandolo al PC tramite cavetto seriale oppure porta infrarossi: utilizzo come (lentissimo) modem per il PC, modifica dell'operator logo visualizzato in standby, lettura/scrittura di SMS da PC, upload di suonerie custom dal PC, ma soprattutto la sincronizzazione di contatti e calendario con Outlook. Alcuni numeri di telefono che ho ancora oggi in rubrica arrivano da qualche backup di quella volta, fatto in questo modo.
 
-Linus Torvalds pubblica la prima versione del **kernel Linux**, un progetto nato quasi per gioco che, unito agli strumenti del progetto GNU, diventerà il pilastro dell'open source, dei server, del cloud e di Android. L'ennesimo colpo di genio che passa in sordina, ma di cui tutti dobbiamo essere grati per qualunque cosa facciamo legata al digitale: smartphone e internet stanno in piedi su questi fondamenti.
+Linus Torvalds pubblica la prima versione del **kernel Linux**, un progetto nato quasi per gioco che, unito agli strumenti del progetto GNU, diventerà il pilastro dell'open source, dei server, del cloud e di Android.  
+L'ennesimo colpo di genio che passa in sordina, ma di cui tutti dobbiamo essere grati per qualunque cosa facciamo legata al digitale: smartphone e internet stanno in piedi su questi fondamenti.
 
-Riguardo allo standard **MP3**, nel 1991 il gruppo MPEG approva la bozza tecnica finale dell'algoritmo di compressione audio *Layer III* (la ratifica ufficiale ISO/IEC arriverà poi tra il 1992 e il 1993), ponendo le basi per la rivoluzione della musica digitale; nello stesso anno Guido van Rossum rilascia la prima versione pubblica del linguaggio **Python**.
+Approvata la bozza tecnica finale dell'algoritmo di compressione audio **MP3**.  
+Il tema della compressione di dati e suoni sarà per sempre uno dei miei preferiti nell'informatica, e di mp3 ne ho trattati a migliaia, tra software di tagging, di conversione da CD, di transcodifica da FLAC, prove di ascolto, esperimenti con i vari livelli di compressione, confronto con OGG e altri formati minori, e così via.
+
+Viene rilasciata la prima versione del linguaggio **Python**, che oggi è tra i più usati in assoluto, anche nelle AI dedicate al coding.
+
+
 
 # 1992
 
