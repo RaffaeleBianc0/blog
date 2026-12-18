@@ -74,11 +74,13 @@ Esce in Giappone **Space Invaders**, l'arcade di Taito che fa esplodere l'indust
 
 Viene messa online la prima **BBS** a Chicago, inaugurando l'era delle bacheche elettroniche via modem; molti anni dopo ho usato anche io le BBS non tramite telefono, ma tramite radio, grazie a mio papà che quando era radioamatore aveva interfacciato il 286 con un modem credo autocostruito, con il quale collegarsi ad alcune BBS. Evitavo di scrivere nelle bacheche, perché in quel momento impersonavo papà, mentre invece scaricavo le versioni aggiornate di PKZIP, ARJ, VSCAN, VSHIELD e tanti altri famosi programmi per MS-DOS su cui smanettavo.  
 
-Texas Instruments mette sul mercato il **Grillo Parlante**, un giocattolo educativo che introduce per la prima volta la sintesi vocale su singolo chip (LPC) a basso costo. Ce l'aveva mio fratello almeno 7 anni più tardi. _"Riprova e controlla!"_.  
+Texas Instruments mette sul mercato il **Grillo Parlante**, un giocattolo educativo che introduce per la prima volta la sintesi vocale a basso costo. Ce l'aveva mio fratello almeno 7 anni più tardi. _"Riprova e controlla!"_.  
 
 
 
-# 1979
+# 1979, vado all'asilo
+
+Ricordo poche cose dell'asilo. Una è che si giocava a polverizzare dei sassolini usando sassi più grandi, e facendo dei mucchietti, roba che oggi richiederebbe una liberatoria firmata dai genitori e protocollata dall'ufficio igiene del Comune. Ricordo anche i lavoretti che si facevano in classe col punteruolo, bucherellando il foglio per realizzare un disegno tipo colapasta. E ricordo due Alfa Romeo sul prato, donate da qualcuno, dipinte con fiori e altre figure, su cui giocavamo a guidare; ne ricordo ancora il profumo, è incredibile, era quel profumo che avevano un po' tutte le auto un po' vecchie quando ero piccolo, auto come le Fiat 127 128 131 o l'Autobianchi A112.
 
 Nasce il **Sony Walkman**, il primo lettore di musicassette portatile, e con lui il concetto di musica personale in mobilità; l'uso più intensivo lo ho fatto 15 anni più tardi, camminando in giro per Padova durante l'università, per raggiungere la zona dove vivevano gli amici, mentre ascoltavo metal.  
 
@@ -116,7 +118,12 @@ Nasce l'**IBM PC 5150**, basato su CPU Intel 8088 e sistema operativo PC-DOS / M
 
 
 
-# 1982
+# 1982, inizio le elementari
+
+Andavo bene alle elementari, ma senza studiare granché. Questa sproporzione tra sforzi e risultati sul lungo periodo si è rivelata una zavorra, avrei voluto imparare la tenacia, da piccolo.  
+Per esempio andavo bene in matematica, mi ricordo che mi inventavo esercizi extra per fare esperimenti con i numeri, non so la maestra ci dava da calcolare 125+92, e io sotto ci aggiungevo un'altra addizione "bella da vedere" come 123456789+234567890, 99999999+10203040 e cose così, e mi divertiva risolverle per vedere se anche il risultato era "bello". Alle superiori sono stato rimandato in matematica 2 volte, poi ho fatto Ingegneria Informatica superando con fatica gli esami di matematica, tanto per tornare sul tema di cui sopra. Però è una disciplina di cui ho sempre avuto totale rispetto, e ancora oggi ogni tanto mi guardo volentieri qualche contenuto divulgativo sul tema.  
+Non so in quale anno, ma credo negli ultimi, ricordo che disegnavo automobili, cruscotti di automobili, cerchioni di automobili, e quadranti di orologi digitali su un quadernetto A5 a quadretti che tenevo sempre nella cartella. Incredibile come esattamente gli stessi temi continuino ad appassionarmi ancora oggi: la fissa per i cerchi in lega grandi come primo elemento assoluto che migliora l'estetica di qualunque auto, per l'ergonomia dei cruscotti ben progettati e farciti di informazioni, e per le watchfaces che ho meticolosamente selezionato per il mio smartwatch. 
+E alle elementari ho iniziato a suonare la batteria, solo sul banco di scuola però. La maestra mi richiamava spesso per questa cosa. Qualche compagno provava a fare la stessa cosa ma non gli veniva.
 
 Esce Thriller di Michael Jackson, l'Italia vince ai mondiali di calcio.  
 

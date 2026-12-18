@@ -2,7 +2,7 @@
 title: "Cinquanta (1987-1996)"
 description: "Cose successe nel mondo durante i miei primi 50 anni (parte 2/5)"
 date: "2026-12-11"
-lastmod: "2026-12-17"
+lastmod: "2026-12-18"
 categories: 
   - "amarcord"
   - "tecnologia"
@@ -16,72 +16,152 @@ Secondo post della serie "Cinquanta", che ho iniziato a scrivere appena diventat
 
 
 
-# 1987
-**Crack di Wall Street** ("Lunedì nero"): il più grande calo percentuale in una singola seduta nella storia del Dow Jones, -22,61%. Oggi che investo i miei risparmi nei mercati mi rendo conto un po' meglio di cosa possa significare vedere un valore del genere.  
-La popolazione mondiale raggiunge convenzionalmente i **cinque miliardi di persone**.  
-CompuServe rilascia la prima versione del formato grafico **GIF**; i primi GIF li ho visti sul 286, 320x200 pixel a 256 colori, era incredibile vedere delle vere foto sul PC. Il formato sopravvive ancora oggi in una sua versione evoluta, con supporto a trasparenza e animazione - per esempio dentro a Whatsapp li avrai visti di sicuro, ma li uso anche in queste pagine, dove vedi le immagini di copertina animate.  
-IBM presenta la linea **PS/2**, che porta alcune novità tra cui i connettori per mouse e tastiera PS/2; chi ha assemblato PC negli anni '90 se li ricorda, di due colori diversi.  
-Escono **Final Fantasy** e **Street Fighter**, consolidando due generi cardine del videogioco. Ho sempre guardato con ammirazione chi sapeva dominare Street Fighter (il 2 in verità, che c'era dappertutto; il primo capitolo lo ho visto una sola volta in una sala giochi, ce l'avevo su C64 ma era mediocre).  
+# 1987, inizio la 1^ media
 
-# 1988
-- Elezione di George H. W. Bush
-- JPEG (avvio standardizzazione)
-- Primo cavo transoceanico in fibra ottica (TAT-8)
+Medie statali di Oderzo, tempo prolungato: 2 o 3 volte a settimana si mangia in mensa e si fa lezione anche un paio d'ore al pomeriggio. Uno di quei pomeriggi si andava a nuoto con tutta la classe, le piscine sono lì attaccate, ci si andava a piedi passando per il retro dell'istituto.  
+Non è stato un anno facile in generale. La cosa peggiore forse è stata avere quasi tutti i miei vecchi compagni di classe delle elementari in sezione G, un'aula dall'altra parte del corridoio un po' più avanti (io ero in L). Quindi li vedevo solo a ricreazione, e come è normale che sia piano piano i legami si indeboliscono.  
+Avevo una brava prof di Matematica, che ho rivisto e salutato con piacere 30 anni più tardi per puro caso.  
+Si faceva Francese come lingua straniera, e mi veniva bene grazie a mia mamma madrelingua che ce lo ha insegnato un po' a tutti in casa.  
+A ginnastica si faceva minibasket, sono sempre stato una schiappa totale, ancora oggi non credo di arrivare al canestro su tiro libero.  
+Ed è anche il primo anno in cui si faceva musica, mi veniva facile anche questa (almeno la parte pratica, poi la teoria come al solito è roba da studiare quindi... meno bene); usavamo la diatonica, quella tastierina col tubetto dove soffiare, molto ecosostenibile.  
+Della prima media ricordo anche qualche compagno di classe bulletto che rendeva difficile la vita anche ai professori; ci si è rivisti da grandi in momenti diversi, chissà se anche loro hanno trovato me così diverso da allora.
+
+La popolazione mondiale raggiunge convenzionalmente i **5 miliardi di persone**; nel '76 si stimavano 4 miliardi, nel 2026 siamo più di 8 miliardi, sempre in crescita, ma in rallentamento.
+
+**Crack di Wall Street** ("Lunedì nero"): il più grande calo percentuale in una singola seduta nella storia del Dow Jones, -22,61%. Oggi che investo i miei risparmi nei mercati mi rendo conto un po' meglio di cosa possa significare vedere un valore del genere.  
+
+Escono **Final Fantasy** e **Street Fighter**, consolidando due generi cardine del videogioco. Ho sempre guardato con ammirazione chi sapeva dominare Street Fighter (il 2 per l'esattezza, molto più famoso, era dappertutto; il primo capitolo invece lo ho visto una sola volta in una sala giochi, ce l'avevo su C64 ma era mediocre).  
+
+CompuServe rilascia la prima versione del formato grafico **GIF**; i primi GIF li ho visti sul 286, 320x200 pixel a 256 colori, era incredibile vedere delle vere foto sul PC. Il formato sopravvive ancora oggi in una sua versione evoluta, con supporto a trasparenza e animazione, anche se per scopi molto meno nobili (perlopiù piccole animazioni da usare in chat e social), ma li uso anche in queste pagine, per le immagini di copertina animate.  
+
+IBM presenta la linea **PS/2**, che porta alcune novità tra cui i connettori per mouse e tastiera PS/2; chi ha assemblato PC negli anni '90 se li ricorda, di due colori diversi.  
+
+
+
+# 1988, cambio scuola
+
+Per fare la 2^ media, mi trasferisco nell'istituto dove starò fino a tutto il Liceo.  
+Il posto è una figata: campi per calcio, calcetto, basket, pallavolo, tennis, atletica, un teatro, un museo, un bar. Peccato per l'impronta clericale, anche se tutto sommato ha dato un contributo importante allo sviluppo del mio approccio rigorosamente laico alla vita.  
+L'ambiente è molto diverso da quello della scuola dalla quale arrivavo: qui c'è puzza di snob, si parla soprattutto di vestiti firmati, e io non ne capivo il motivo e non mi interessava. E' abbastanza così ancora oggi devo dire: più consapevolezza, mixata con la normale razionalità, non può far altro che rinforzare l'indifferenza su questo tema.  
+Tra i compagni di classe non-snob c'è anche colui che mi prestò Killers degli Iron Maiden: inizia così la mia passione per la band che ho ascoltato di più in assoluto, che mi ha portato a suonare la batteria e ad esibirmi in centinaia di concerti. Tra il pubblico, in qualche occasione, ho ritrovato con piacere il mio iniziatore.
+
+George Bush succede a Ronald Reagan alla presidenza USA.  
+Si chiude la guerra tra Iran e Iraq.
+
+Al cinema escono due cult, Chi ha incastrato Roger Rabbit e Die Hard.
+
+Viene istituito ufficialmente l'**IPCC**, l'organismo delle Nazioni Unite incaricato di valutare i dati scientifici sul cambiamento climatico: già nell'88 il riscaldamento globale era una emergenza.
+
+Entra in servizio il primo **cavo sottomarino transatlantico in fibra ottica** a collegare USA, UK e Francia, aumentando enormemente le possibilità nelle telecomunicazioni intercontinentali rispetto ai precedenti cavi in rame.
+
+Steve Jobs, dopo l'uscita da Apple, presenta il computer **NeXT**, un cubo nero avveniristico e costosissimo pensato per università e ricerca: commercialmente fu un mezzo flop, ma il suo sistema operativo sarà alla base del futuro macOS e dell'iPhone, oltre a essere proprio la macchina su cui Tim Berners-Lee inventerà il World Wide Web l'anno dopo. Io ricordo di averne letto una recensione sulla prima rivista "seria" di informatica che girava a casa, MC Microcomputer.
+
+Esce la prima versione di **Adobe Illustrator** per Windows (su Mac era uscito l'anno prima); saperci smanettare a livello base mi ha agevolato per il primo stage della mia vita in un'azienda grafica, molti anni più tardi.
+
+Nasce **IRC** (Internet Relay Chat), il sistema di chat testuale a canali che per tutti gli anni '90 e primi 2000 sarà il cuore pulsante delle comunità online; non ho mai usato questo sistema, ma so che vive ancora oggi, anche per lo scambio di file in comunità molto selettive che curano qualità e riservatezza.
+
+In Giappone SEGA lancia il **Mega Drive**, la prima vera console a 16 bit destinata a dare del filo da torcere a Nintendo. Un amico ce l'aveva, ci andavo a giocare a Mortal Kombat e vinceva sempre lui.
+
+
 
 # 1989
-- Caduta del muro di Berlino
-- Proteste di piazza Tienanmen
-- Proposta del World Wide Web (CERN)
-- Game Boy
 
-# 1990
-- Riunificazione della Germania
-- Liberazione di Nelson Mandela
-- Lancio del telescopio spaziale Hubble
-- Invasione del Kuwait da parte dell'Iraq
-- HTML iniziale e primo browser/server HTTP
-- Adobe Photoshop 1.0
+**Caduta del muro di Berlino**, un evento la cui portata mi era sfuggita fino a quando ci sono stato per un weekend lungo invernale. Un paio di musei con ottima audioguida seguita con attenzione sono stati preziosi.
+
+Al CERN di Ginevra Tim Berners-Lee redige la prima **proposta del World Wide Web** (*Information Management: A Proposal*), immaginando un sistema di documenti ipertestuali collegati tra loro per facilitare la condivisione scientifica. Se oggi posso scrivere queste righe e tu puoi leggerle, è soprattutto grazie a questa invenzione geniale.
+
+Nintendo lancia il **Game Boy**, una console portatile monocromatica ma dotata di grande autonomia e di un catalogo sterminato di giochi, tra cui Tetris fornito in bundle. Mio fratello ce l'ha avuto, e il valore culturale di questo prodotto arriva fino ai giorni nostri, con Nintendo che sta vendendo la Switch 2 (utilizzabile anche come console portatile) e una enorme varietà di prodotti cinesi portatili in grado di far girare gli emulatori di decine di hardware storici per i videogame - compreso il Game Boy.
+
+Intel introduce il processore **486**, che ha l'unità in virgola mobile (FPU) integrata. Fino al precedente 386 infatti per accelerare i calcoli floating point serviva installarci vicino il 387, un coprocessore matematico; non ho mai conosciuto nessuno che ce l'avesse, forse perché anche agli altri non era chiaro il reale beneficio in quello che facevamo ogni giorno con il PC - soprattutto videogame.
+
+Nasce il primo provider commerciale di accesso a Internet per il pubblico (*The World*). A casa invece Internet sarebbe arrivato nel 1995, con un provider che forse si chiamava Nettuno (non ricordo), un modem 28.8, e una linea telefonica sempre occupata.
+
+
+
+# 1990, inizio il Liceo
+
+Con la **riunificazione della Germania** le due repubbliche tedesche tornano a essere un unico Stato sovrano, chiudendo formalmente la divisione europea del secondo dopoguerra.
+
+In Sudafrica viene **liberato Nelson Mandela** dopo ventisette anni di prigionia, avviando il difficile ma irreversibile processo di smantellamento dell'apartheid.
+
+Viene lanciato in orbita il **telescopio spaziale Hubble**, destinato a rivoluzionare l'astrofisica con immagini prive della distorsione atmosferica (una volta corretto un difetto ottico allo specchio principale negli anni successivi).
+
+L'Iraq di Saddam Hussein **invade il Kuwait**, innescando una crisi internazionale che porterà l'ONU a preparare una vasta coalizione militare.
+
+Tim Berners-Lee sviluppa la prima versione di **HTML**, il protocollo **HTTP**, il primo server web e il primo browser (*WorldWideWeb*), mentre Adobe rilascia **Photoshop 1.0** per Macintosh, Microsoft pubblica **Windows 3.0** (il primo Windows di reale successo commerciale) e in Giappone debutta il **Super Famicom** (Super Nintendo).
 
 # 1991
-- Dissoluzione dell'Unione Sovietica
-- Guerra del Golfo
-- Indipendenza di Croazia e Slovenia
-- Linux (primo rilascio del kernel)
-- Apertura del World Wide Web al pubblico
-- GSM (prima chiamata commerciale)
-- MP3 (approvazione standard)
+
+La **dissoluzione dell'Unione Sovietica** sancisce la fine definitiva della superpotenza comunista e la nascita di quindici repubbliche indipendenti, mentre nei Balcani la **dichiarazione d'indipendenza di Croazia e Slovenia** dà avvio alla sanguinosa dissoluzione della Jugoslavia.
+
+La coalizione guidata dagli Stati Uniti conduce la **Guerra del Golfo** (*Operazione Desert Storm*) liberando il Kuwait dall'occupazione irachena e mostrando al mondo il primo conflitto ampiamente trasmesso in diretta televisiva.
+
+Linus Torvalds pubblica la prima versione del **kernel Linux**, un progetto nato quasi per gioco che, unito agli strumenti del progetto GNU, diventerà il pilastro dell'open source, dei server, del cloud e di Android.
+
+Il CERN apre ufficialmente il **World Wide Web al pubblico**, segnando l'inizio dell'era moderna della rete.
+
+In Finlandia viene effettuata la prima chiamata commerciale su rete **GSM**, inaugurando la standardizzazione europea della telefonia mobile digitale.
+
+Riguardo allo standard **MP3**, nel 1991 il gruppo MPEG approva la bozza tecnica finale dell'algoritmo di compressione audio *Layer III* (la ratifica ufficiale ISO/IEC arriverà poi tra il 1992 e il 1993), ponendo le basi per la rivoluzione della musica digitale; nello stesso anno Guido van Rossum rilascia la prima versione pubblica del linguaggio **Python**.
 
 # 1992
-- Trattato di Maastricht
-- Stragi di Capaci e via D'Amelio
-- Inchiesta Mani pulite
-- Primo SMS commerciale
-- Windows 3.1
+
+I paesi della Comunità Europea firmano il **Trattato di Maastricht**, gettando le fondamenta dell'Unione Europea e dell'unione economica e monetaria.
+
+L'Italia è sconvolta dalle **stragi mafiose di Capaci e via D'Amelio**, in cui vengono assassinati i giudici Giovanni Falcone e Paolo Borsellino con le rispettive scorte, mentre a Milano esplode l'inchiesta **Mani pulite** che scoperchia il sistema di corruzione noto come Tangentopoli e segna la fine della cosiddetta Prima Repubblica.
+
+Viene inviato il **primo SMS commerciale** su rete GSM, un semplice messaggio di auguri natalizi trasmesso da un computer a un telefono cellulare che anticipa la comunicazione testuale di massa.
+
+Microsoft pubblica **Windows 3.1**, consolidando l'interfaccia grafica sui PC IBM compatibili e introducendo i font TrueType.
+
+In ambito informatico e culturale si diffonde il celebre virus **Michelangelo**, id Software pubblica *Wolfenstein 3D* aprendo la strada agli sparatutto in prima persona e IBM lancia il primo laptop **ThinkPad**.
 
 # 1993
-- Dissoluzione della Cecoslovacchia
-- Nascita dell'Unione Europea (entrata in vigore di Maastricht)
-- Mosaic (browser grafico)
-- Pentium (Intel)
-- Doom
+
+La **dissoluzione della Cecoslovacchia** avviene pacificamente attraverso il cosiddetto "divorzio di velluto", dando origine alla Repubblica Ceca e alla Slovacchia.
+
+Con l'entrata in vigore del Trattato di Maastricht nasce ufficialmente l'**Unione Europea**, mentre in Italia la mafia prosegue la sua stagione stragista con attentati dinamitardi a Firenze, Milano e Roma.
+
+Il rilascio del browser grafico **Mosaic**, sviluppato presso il NCSA, rende finalmente il World Wide Web accessibile e visivamente intuitivo anche al di fuori degli ambienti accademici, mentre il CERN decide di rendere pubblica e gratuita la tecnologia del Web.
+
+Intel presenta il processore **Pentium**, abbandonando la numerazione x86 per proteggere il marchio e introducendo un'architettura superscalare che diventa lo standard di riferimento per i PC domestici.
+
+id Software lancia **Doom**, un fenomeno culturale e tecnico che trasforma gli sparatutto in prima persona e popolarizza la grafica 3D in tempo reale, mentre Adobe introduce il formato **PDF** e nasce la distribuzione Linux **Debian**.
 
 # 1994
-- Elezione di Nelson Mandela presidente del Sudafrica
-- Mondiali di calcio negli Stati Uniti
-- Netscape Navigator
-- QR code
-- PlayStation
 
-# 1995
-- Attacco con gas sarin nella metropolitana di Tokyo
-- Windows 95
-- Java e JavaScript
-- Lancio di Amazon ed eBay
-- DVD (specifiche)
+**Nelson Mandela** diventa il primo presidente nero del Sudafrica al termine delle prime elezioni democratiche aperte a tutta la popolazione, segnando la fine ufficiale dell'apartheid.
+
+Negli Stati Uniti si svolgono i **Mondiali di calcio**, vinti dal Brasile ai rigori contro l'Italia, mentre in Europa si inaugura il **tunnel sotto la Manica** (Eurotunnel), in Italia Silvio Berlusconi vince le elezioni politiche con Forza Italia e in Ruanda si consuma un drammatico genocidio.
+
+Nasce **Netscape Navigator**, il primo grande browser commerciale che domina rapidamente la prima fase del Web di massa, e in Giappone la società Denso Wave inventa il **QR code** per tracciare i componenti nel settore automobilistico.
+
+Sony lancia in Giappone la **PlayStation**, destinata a ridefinire l'industria videoludica spingendo in avanti la grafica poligonale 3D e l'uso del supporto CD-ROM.
+
+Nello stesso anno Jeff Bezos fonda Amazon (che aprirà al pubblico online l'anno successivo), nascono **Yahoo!** e il linguaggio **PHP**.
+
+
+
+# 1995, inizio l'Università
+
+In Giappone la setta religiosa Aum Shinrikyo compie un **attacco terroristico con gas sarin** nella metropolitana di Tokyo, causando morti e migliaia di intossicati.
+
+Microsoft rilascia **Windows 95**, una pietra miliare che introduce il menu Start, la barra delle applicazioni e il supporto integrato alle connessioni Internet, accompagnata da una campagna promozionale globale senza precedenti.
+
+Sun Microsystems lancia **Java** con la promessa della portabilità multipiattaforma, mentre Netscape introduce in tempi record **JavaScript** per rendere interattive le pagine web.
+
+Vanno online **Amazon** (inizialmente come libreria digitale) ed **eBay** (nato come AuctionWeb), inaugurando l'era moderna del commercio elettronico, mentre il consorzio industriale finalizza le specifiche del **DVD**.
+
+Sul piano storico entrano in vigore gli accordi di **Schengen**, nasce l'Organizzazione Mondiale del Commercio (**WTO**), nei Balcani si consuma il massacro di **Srebrenica** e al cinema Pixar distribuisce *Toy Story*, il primo lungometraggio animato interamente al computer.
 
 # 1996
-- Clonazione della pecora Dolly
-- Elezione di Romano Prodi in Italia
-- Deep Blue batte Kasparov (prima partita)
-- Hotmail
-- Palm Pilot
+
+In Scozia nasce la **pecora Dolly**, il primo mammifero clonato a partire da una cellula somatica adulta (evento annunciato poi al mondo all'inizio dell'anno successivo), aprendo un vasto dibattito scientifico ed etico sulle biotecnologie.
+
+In Italia la coalizione dell'Ulivo vince le elezioni politiche e porta **Romano Prodi** alla guida del governo.
+
+Il supercomputer IBM **Deep Blue** batte il campione del mondo di scacchi Garri Kasparov nella **prima partita** di una celebre sfida al meglio delle sei gare (Kasparov riuscirà comunque a vincere l'incontro complessivo, prima della rivincita definitiva della macchina nel 1997).
+
+Nasce **Hotmail**, uno dei primi servizi di posta elettronica accessibili direttamente via browser che contribuisce a rendere l'email gratuita un servizio di massa, mentre Palm Computing lancia il **Palm Pilot**, il primo palmare davvero pratico e diffuso.
+
+Nello stesso anno vengono pubblicate le specifiche **USB 1.0** e **CSS**, Nintendo lancia il **Nintendo 64** e a Stanford Larry Page e Sergey Brin avviano il progetto di ricerca *BackRub*, l'antenato diretto di Google.
