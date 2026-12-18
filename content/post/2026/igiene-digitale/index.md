@@ -306,7 +306,7 @@ Nella stessa app, attiva la funzione [IT-Wallet](https://innovazione.gov.it/prog
 # ICE kit (compreso backup password + chiavi 2FA)
 ICE = In Caso di Emergenza.  
 È il momento delle domande brutte che non ti eri ancora fatto.  
-Che succede se muori o se ti capita qualcosa che compromette le tue facoltà di accedere o di comunicare i tuoi dati? Magari sei tu a gestire banca, utenze, contratti, e tante altre cose di famiglia... Come farà chi vive con te ad accedere senza impazzire?  
+**Che succede se muori o se ti capita qualcosa** che compromette le tue facoltà di accedere o di comunicare i tuoi dati? Magari sei tu a gestire banca, utenze, contratti, e tante altre cose di famiglia... Come farà chi vive con te ad accedere senza impazzire?  
 
 Per fronteggiare questa eventualità, ho preparato un "kit di emergenza", composto di: 
 1. archivio cifrato, un singolo file consegnato ai miei familiari, che contiene:
