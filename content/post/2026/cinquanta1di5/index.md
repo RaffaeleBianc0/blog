@@ -173,7 +173,8 @@ Autodesk lancia **AutoCAD 1.0**, il software che porterà la progettazione CAD n
 Definizione di **TCP/IP** come protocollo principale di ARPANET, ed ancora oggi alla base di tutte le reti di computer, compreso Internet, di cui suppongo abbiate sentito parlare.  
 
 Ma soprattutto il **Commodore 64** invade il mercato e la mia infanzia, e diventerà il computer più venduto nella storia dell'informatica.  
-Ovviamente l'uso che ne ho fatto per il 99% del tempo sono stati i videogames, penso che scriverò un post dedicato con la mia personale Top 10 o qualcosa del genere. Il primissimo gioco che papà portò a casa insieme al computer fu [Slalom](https://www.youtube.com/watch?v=WW07MEbhqRs), probabilmente uno o due anni dopo rispetto all'uscita.
+L'uso che ne ho fatto per il 99% del tempo sono stati i videogames, figurarsi, ma su questo penso che scriverò un post dedicato con la mia personale Top 10 o qualcosa del genere. Qua dico solo che i primi 2 giochi che ricordo di aver visto sul C64 di papà furono [Slalom](https://www.youtube.com/watch?v=WW07MEbhqRs) e [Frogger](https://www.youtube.com/watch?v=nJGqiV-C9Rc), probabilmente uno o due anni dopo rispetto all'uscita.  
+La qualità dei giochi si sarebbe impennata in modo incredibile negli anni successivi.
 
 Esce nello stesso anno anche lo **Sinclair ZX Spectrum**, il rivale diretto del C64, di cui ho visto solamente un esemplare in vita mia (era molto diffuso in UK, ma qua da noi pochetto).  
 
@@ -181,21 +182,27 @@ Esce nello stesso anno anche lo **Sinclair ZX Spectrum**, il rivale diretto del 
 
 # 1983
 
-Arresto di Enzo **Tortora**, di cui non ricordo assolutamente nulla ma per qualche motivo mi stava simpatico; forse guardavo Portobello e non me lo ricordo.  
+Arresto di Enzo **Tortora**, di cui non ricordo assolutamente nulla ma per qualche motivo mi stava simpatico, forse guardavo Portobello.  
 
 Esce l'**Apple Lisa**, il primo personal computer commerciale con interfaccia grafica e mouse, che come spesso accade in casa Apple è tecnicamente ok ma esageratamente costoso: 10000$ (del 1983, che equivalgono a circa 32500$ del 2026).  
 
-Microsoft rilascia **Word 1.0** per MS-DOS, e annuncia i lavori in corso su **Windows 1.0**; credo di averlo anche provato sul PC 8086 di un amico, quando si smanettava con DOS, GWBasic e Turbo Pascal.  
+Microsoft rilascia **Word 1.0** per MS-DOS, e annuncia i lavori in corso su **Windows 1.0**.  
+Come word processor su MS-DOS, anni dopo alle superiori usavo il concorrente WordPerfect, che al tempo era giudicato migliore di Word: la scrittura su schermo a caratteri, rigorosamente non-WYSIWYG, per poi stampare su stampante ad aghi ottenendo font e impaginazione desiderati, è stata un'esperienza particolare.  
+Windows 1.0 credo di averlo provato sul PC di un amico, quando si smanettava con DOS, GWBasic e Turbo Pascal, ma mi sembrava totalmente inutile - e probabilmente era vero al tempo.  
 
-Viene approvato per l'uso commerciale il **primo telefono cellulare portatile**, il "mattone" Motorola DynaTAC 8000X. Il primo cellulare che avrei usato invece arrivò durante l'università, ed era sempre un Motorola.  
+Viene approvato per l'uso commerciale il **primo telefono cellulare portatile**, il "mattone" Motorola DynaTAC 8000X.  
+Il primo cellulare che avrei usato invece arrivò durante l'università, ed era sempre un Motorola.  
 
-Philips/Sony definiscono lo standard Yellow Book per usare il Compact Disc come supporto dati (**CD-ROM**); quanti ne avrei masterizzati una quindicina d'anni più tardi!
+Philips/Sony definiscono lo standard Yellow Book per usare il Compact Disc come supporto dati (**CD-ROM**).  
+Quanti ne avrei masterizzati una quindicina d'anni più tardi, soprattutto le mitiche compilation pirata [Twilight](https://it.wikipedia.org/wiki/Twilight_(CD-ROM)).
 
-Prime specifiche ufficiali del Domain Name System (**DNS**, RFC 882 e RFC 883) per sostituire il file statico HOSTS.TXT ormai ingestibile; interessante che il file "hosts" si usi ancora oggi per forzare la risoluzione degli hostname su IP a piacere, a lavoro mi capita regolarmente.  
+Prime specifiche ufficiali del Domain Name System (**DNS**, RFC 882 e RFC 883) per sostituire il file statico HOSTS.TXT.  
+Trovo interessante che il file "hosts" si usi ancora oggi per forzare la risoluzione degli hostname su IP a piacere, a lavoro mi capita regolarmente.  
 
 Bjarne Stroustrup progetta le funzionalità chiave del linguaggio **C++**, protagonista dello sviluppo software ancora oggi e pure di almeno un paio di miei esami universitari.  
 
-Richard Stallman annuncia su Usenet il progetto **GNU** per creare un sistema operativo libero compatibile con Unix, gettando le basi filosofiche e tecniche del software libero, e in seguito dell'ecosistema GNU/Linux; oggi uso Linux con soddisfazione sui computer meno potenti, e sto meditando (da anni) di adottarlo per l'uso quotidiano sul PC personale.  
+Richard Stallman annuncia su Usenet il progetto **GNU** per creare un sistema operativo libero compatibile con Unix, gettando le basi filosofiche e tecniche del software libero, e in seguito dell'ecosistema GNU/Linux.  
+Oggi uso Linux con soddisfazione sui computer meno potenti, e sto meditando (da anni) di adottarlo per l'uso quotidiano sul PC personale.  
 
 
 
@@ -203,56 +210,71 @@ Richard Stallman annuncia su Usenet il progetto **GNU** per creare un sistema op
 
 Apple ci riprova: con il lancio del primo **Macintosh** porta l'interfaccia grafica e il mouse sulle scrivanie, stavolta ad un prezzo più accessibile - ammesso di considerare 2495$ del 1984, corrispondenti a circa 7500€ nel 2026, un prezzo "accessibile" per un computer.  
 
-William Gibson scrive **Neuromante**, il romanzo che definisce l'immaginario cyberpunk, che mi affascina da fine anni '90. Già in coda di lettura, prima o poi ci arrivo.   
+William Gibson scrive **Neuromante**, il romanzo che definisce l'immaginario cyberpunk, che mi affascina da fine anni '90.  
+Già in coda di lettura, prima o poi ci arrivo.   
 
-Aleksej Pažitnov crea **Tetris**, una di quelle idee semplici ma geniali, che ho giocato un po' ovunque: il mitico cabinato dove fare i doppi, l'ottima versione per GameBoy (anche questa molto divertente in doppio, per chi ha potuto provare la connessione di 2 GameBoy via cavo), le orrende versioni per PC e C64, e tante re-interpretazioni sul tema un po' dappertutto.  
+Aleksej Pažitnov crea **Tetris**, una di quelle idee semplici ma geniali, che ho giocato un po' ovunque: il mitico cabinato dove fare i doppi, l'ottima versione per Game Boy (anche questa molto divertente in doppio, per chi ha potuto provare la connessione di 2 Game Boy via cavo), le orrende versioni per PC e C64, e tante re-interpretazioni sul tema un po' dappertutto.  
 
 Esce anche **Elite**, un videogame di cui ho sempre letto grandi lodi, ma che non ho nemmeno mai visto. Rimedierò. Forse.  
 
 Michael Dell fonda nella sua stanza del dormitorio universitario la **Dell Computer**, azienda che rivoluzionerà il mercato dei PC grazie alla vendita diretta su misura, nonché mio marchio preferito di PC per moltissimi anni, fino a quando ho scoperto i ThinkPad.  
 
-Esce lo **Psion Organiser**, il primo palmare tascabile; ne ho visti un paio, sognavo di averne uno, ma forse ancora di più sognavo di poter avere un _motivo_ per cui mi fosse utile davvero.  
+Esce lo **Psion Organiser**, il primo palmare tascabile.  
+Ne ho visti un paio, sognavo di averne uno, ma forse ancora di più sognavo di poter avere un _motivo_ per cui mi fosse utile davvero.  
 
-Nasce lo standard IBM **PC/AT con Intel 80286**, fissando lo standard hardware del decennio. Papà anni dopo avrebbe portato a casa un 286 in un gigantesco case tower, forse il PC con cui ho imparato più informatica tra tutti.  
+Nasce lo standard IBM **PC/AT con Intel 80286**, fissando lo standard hardware del decennio.  
+Papà anni dopo avrebbe portato a casa un 286 in un gigantesco case tower, forse il PC con cui ho imparato più informatica tra tutti.  
 
 
 
 # 1985
 
-**Michail Gorbačëv** diventa segretario generale del PCUS, avviando glasnost' e perestrojka, qualunque cosa siano; io mi ricordo solo la macchia sulla pelata, ero piccolo.  
+**Michail Gorbačëv** diventa segretario generale del PCUS, avviando glasnost' e perestrojka, qualunque cosa siano - io mi ricordo solo la macchia sulla pelata, ero piccolo.  
 
 Si scopre il relitto del **Titanic**, protagonista di uno dei film più famosi e devo dire pure bello, non per la parte romantica che mi interessa poco, ma per tutto il resto.  
 
-Si tiene il **Live Aid**, gigantesco concerto per beneficienza, che ho rivisto da adulto volentieri.  
+Si tiene il **Live Aid**, gigantesco concerto per beneficienza, che ho guardato online almeno 30 anni più tardi.  
 
 Si scopre il **buco nell'ozono** sopra l'Antartide, protagonista delle discussioni sull'ambiente per decenni, prima che "global warming" diventasse più trendy come locuzione.  
 
-**Francesco Cossiga** viene eletto Presidente della Repubblica; mi ricordo che era soprannominato "il picconatore", anche Forattini lo disegnava sempre col piccone.  
+**Francesco Cossiga** viene eletto Presidente della Repubblica.  
+Mi ricordo che era soprannominato "il picconatore" e anche Forattini lo disegnava sempre col piccone.  
 
-Esce **Super Mario Bros.** per NES, definendo lo standard moderno dei videogiochi platform a scorrimento orizzontale; per quanto non apprezzassi il mondo Nintendo, questo gioco è un altra opera classica che merita tutto il rispetto.
+Esce **Super Mario Bros.** per NES, definendo lo standard moderno dei videogiochi platform a scorrimento orizzontale.  
+Per quanto non apprezzassi il mondo Nintendo, questo gioco è un altra opera classica che merita tutto il rispetto.
 
-Intel presenta l'**80386**, CPU che porta l'architettura x86 a 32 bit; dopo il 286, in casa abbiamo avuto almeno fino al 1995 un 386DX-40, che era una variante AMD a 40MHz appunto, quindi un po' più veloce dei 33MHz massimi dell'originale Intel; ricordo che ci usavo Deluxe Paint II, Windows 3.1, e tanti videogame.  
+Intel presenta l'**80386**, CPU che porta l'architettura x86 a 32 bit.  
+Dopo il 286, in casa abbiamo avuto almeno fino al 1995 un 386DX-40, che era una variante AMD a 40MHz appunto, quindi un po' più veloce dei 33MHz massimi dell'originale Intel; ricordo che ci usavo Deluxe Paint II, Windows 3.1, e tanti videogame.  
 
 
 
 # 1986
 
-A **Černobyl'** esplode un reattore provocando la più grave catastrofe nucleare civile della storia, spargendo una nube radioattiva su gran parte d'Europa e segnando in modo irreversibile il dibattito sull'energia atomica. Ricordo i nonni che improvvisamente smisero di raccogliere la verdura dall'orto, e il referendum sul nucleare di qualche tempo dopo, pesantemente politicizzato, dove la democrazia ha mostrato ancora una volta i suoi limiti.  
+A **Černobyl'** esplode un reattore provocando la più grave catastrofe nucleare civile della storia, spargendo una nube radioattiva su gran parte d'Europa e segnando in modo irreversibile il dibattito sull'energia atomica.  
+I nonni improvvisamente smisero di raccogliere la verdura dall'orto, e nel referendum sul nucleare di qualche tempo dopo, pesantemente politicizzato, la democrazia mostrò ancora una volta i suoi limiti.  
 
-**Esplode lo Space Shuttle Challenger** poco dopo il decollo da Cape Canaveral, in diretta televisiva mondiale. Mi sono sempre chiesto che livello pazzesco di complessità c'è in questi progetti, e quanto tutto sia portato al limite, tanto da farli esplodere al lancio nonostante la quantità di risorse messe in campo.  
+**Esplode lo Space Shuttle Challenger** poco dopo il decollo da Cape Canaveral, in diretta televisiva mondiale.  
+Mi sono sempre chiesto che livello pazzesco di complessità c'è in questi progetti, e quanto tutto sia portato al limite, tanto da far esplodere tutto al lancio nonostante la quantità di risorse messe in campo.  
 
-Si apre il **maxiprocesso di Palermo**, il più imponente procedimento penale mai celebrato contro Cosa Nostra, quello con Falcone e Borsellino; quando penso al "coraggio", ho in mente loro due.  
+Si apre il **maxiprocesso di Palermo**, il più imponente procedimento penale mai celebrato contro Cosa Nostra, quello con Falcone e Borsellino.  
+Quando penso al concetto di "coraggio", ho in mente loro due.  
 
-L'Argentina vince i Mondiali di calcio in Messico trascinata da Diego Armando **Maradona**, autore nella stessa partita contro l'Inghilterra sia del "gol del secolo", sia della celebre "Mano de Dios". Non mi interessa il _giuoco del pallone_ da quando ho finito le elementari, però questo gol rubato mi ha sempre fatto uno schifo marcio fin da bambino.  
+L'Argentina vince i Mondiali di calcio in Messico trascinata da Diego Armando **Maradona**, autore nella stessa partita contro l'Inghilterra sia del "gol del secolo", sia della celebre "Mano de Dios".  
+Non mi interessa il calcio da quando ho finito le elementari, però questo gol rubato mi ha sempre fatto uno schifo marcio fin da bambino.  
 
 In Italia scoppia lo scandalo del **vino al metanolo**, che scopro solo ora potesse causare cecità permanente e morte.  
 
-Si diffonde **Brain**, il primo virus informatico della storia per sistemi MS-DOS, che si replica nel boot sector dei floppy disk.  
-
 Steve Jobs acquista la divisione grafica della Lucasfilm da George Lucas e fonda la **Pixar**, destinata a rivoluzionare il cinema d'animazione digitale, e nel 2026 ancora protagonista di questo genere.  
 
-Esce **The Legend of Zelda** su Nintendo, il primo di una delle saghe più famose della storia dei videogiochi. Non ci ho mai giocato, ma dev'essere una gran bella storia, ci hanno fatto non so quanti capitoli.  
+Si diffonde **Brain**, il primo virus informatico della storia per sistemi MS-DOS, che si replica nel boot sector dei floppy disk.  
+Nei PC gli antivirus più famosi sotto DOS diventarono presto quelli della McAfee: c'erano VSCAN che serviva a fare la scansione on-demand, e poi VSHIELD che era invece residente in memoria e scansionava tutti i file in tempo reale, man mano che il sistema operativo li usava. Prima che Windows integrasse un antivirus più che sufficiente al proprio interno, ho sempre seguito con grande interesse questo argomento.
 
-IBM lancia il PC Convertible, il suo primo computer portatile dotato dei nuovi **floppy disk rigidi da 3,5 pollici** da 720 KB al posto dei vecchi dischi flessibili (i veri "floppy" appunto) da 5,25 pollici. Anche i 3,5" si potevano forare con un accessorio meccanico per ottenere dei floppy (molto inaffidabili) con il doppio di capacità, 1,44MB, ma lo spazio raddoppiava tutto sulla stessa facciata, non serviva girarli sottosopra come i 5,25". Più tardi nella storia sarebbe uscito anche lo standard a 2,88MB, di nuovo "il doppio", ma ormai era tardi, giravano già i gli ZIP disk (pochi) e soprattutto i CDROM.  
+Esce **The Legend of Zelda** su Nintendo, il primo di una delle saghe più famose della storia dei videogiochi.  
+Non ci ho mai giocato, ma dev'essere una gran bella storia, ci hanno fatto non so quanti capitoli.  
 
-Nasce lo standard industriale **SCSI**, che si pronuncia _skàsi_ per oscuri motivi; ho avuto uno scanner e la coppia lettore CD + masterizzatore della Plextor con cui ho duplicato centinaia di album, e si collegavano al PC tramite questo protocollo; serviva una scheda SCSI dedicata da installare dentro al PC, con mille fastidi legati ai driver, altro che "plug'n'play".  
+IBM lancia il PC Convertible, il suo primo computer portatile dotato dei nuovi **floppy disk rigidi da 3,5 pollici** da 720 KB al posto dei vecchi dischi flessibili (i veri "floppy" appunto) da 5,25 pollici.  
+Anche i 3,5" si potevano forare con un accessorio meccanico per ottenere dei floppy (molto inaffidabili) con il doppio di capacità, 1,44MB, ma lo spazio raddoppiava tutto sulla stessa facciata, non serviva girarli sottosopra come i 5,25".  
+Più tardi nella storia sarebbe uscito anche lo standard a 2,88MB, di nuovo "il doppio", ma ormai era tardi, giravano già i gli ZIP disk (pochi) e soprattutto i CDROM.  
+
+Nasce lo standard industriale **SCSI**, che si pronuncia _skàsi_ per motivi a me ignoti.  
+Ho avuto uno scanner e la coppia lettore CD + masterizzatore della Plextor con cui ho duplicato centinaia di album, e si collegavano al PC tramite questo protocollo; serviva una scheda SCSI dedicata da installare dentro al PC, con mille fastidi legati ai driver, altro che "plug'n'play".  
