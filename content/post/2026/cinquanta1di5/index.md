@@ -1,8 +1,8 @@
 ---
 title: "Cinquanta (1976-1986)"
 description: "Cose successe durante i miei primi 50 anni (parte 1/5)"
-date: "2026-12-11"
-lastmod: "2026-12-16"
+date: 2026-12-11
+lastmod: 2026-12-18
 categories: 
   - "amarcord"
   - "tecnologia"
@@ -11,8 +11,9 @@ syndication:
   - "https://mastodon.uno/@raffaelebianco/117798350063670393"
   - "https://bsky.app/profile/raffaelebianco.bsky.social/post/3n4szd5sirr23"
   - "https://www.facebook.com/raffaelebianco/posts/pfbid02MQCSXySiDXVp2NhryuXjKZ1rFZZoJMJhw9wULXmvrJ5UvCWUtMVErRuHSjwqbj4Sl"
-  - "https://www.threads.com/@raffaelebianc0/post/DhIq_k1lVoQ"
+  - "https://www.threads.com/@raffaelebianc0/post/DhIy4vsgO8o"
   - "https://www.instagram.com/p/DhIw7CZtscB/"
+  - "https://raffaelebianco.tumblr.com/post/836449014249570304/per-i-miei-50-anni-ho-messo-in-pratica-unidea-che"
   - "https://x.com/RaffaeleBianco/status/2134312846104182933"
 draft: false
 ---
@@ -21,11 +22,11 @@ draft: false
 
 Compio 50 anni.  
 
-Non c'è miglior occasione per una piccola serie di post [amarcord]({{< ref "/categories/amarcord" >}}), dentro ai quali ricordarmi qualcuno degli eventi accaduti ogni anno, ovviamente con il focus sugli eventi a [tema tecnologico]({{< ref "/categories/tecnologia" >}}) perché questo non è un blog di cucito.  
+Non c'è miglior occasione per una piccola serie di post [amarcord]({{< ref "/categories/amarcord" >}}), dentro ai quali ricordarmi qualcuno degli eventi importanti accaduti ogni anno nel mondo, ovviamente con il focus sugli eventi a [tema tecnologico]({{< ref "/categories/tecnologia" >}}) perché questo non è un blog di cucito.  
 
-E per ogni evento ci scrivo qualcosa che lo collega alla mia vita, perché sennò bastava chiedere alle AI.
+E per ogni evento scrivo qualcosa che lo collega alla mia vita, perché sennò bastava chiedere ad una AI qualunque e finiva tutto lì, sai che bello.
 
-Tutti i 50 anni in un unico post stavano diventando un malloppone, quindi ho deciso di dividere tutto in 5 post distinti, e questo è il primo.  
+Tutti i 50 anni in un unico post stavano diventando un malloppone, quindi ho deciso di dividere tutto in 5 post, e questo è il primo.  
 
 Pronti? Via!
 
@@ -35,39 +36,47 @@ Pronti? Via!
 
 Nasco.  
 
-E' l'anno del **terremoto in Friuli**, mia mamma lo ha vissuto (da distante) in ospedale durante una visita, qualche mese prima che io nascessi.  
+E' l'anno del **terremoto in Friuli**.  
+Mia mamma lo ha vissuto (da distante) in ospedale durante una visita, qualche mese prima che io nascessi.  
 
 In Cina muore **Mao Tse-Tung**, che conosco solo come simbolo di roba vecchia, "dell'epoca di Mao Tse-Tung".  
 
-Vola per la prima volta il **Concorde**, ricordo che era fighissimo, molto più veloce degli altri aerei di linea, consumava un fottìo, e soprattutto aveva il muso che si abbassava per agevolare la visuale dei piloti durante decollo e/o atterraggio, e da bimbo mi chiedevo "ma perché non fanno tutti gli aerei con questo sistema? va' che figata!".  
+Vola per la prima volta il **Concorde**.  
+Ricordo che era fighissimo, molto più veloce degli altri aerei di linea, consumava un fottìo, e soprattutto aveva il muso che si abbassava per agevolare la visuale dei piloti durante decollo o atterraggio, e da bimbo mi chiedevo "ma perché non fanno tutti gli aerei con questo sistema? va' che figata!".  
 
 E' anche l'anno di fondazione di **Apple**, azienda protagonista delle più accese diatribe nerd (Apple VS Windows, Apple VS Android, Apple VS qualunquecosa), nelle quali per me è sempre stata _dall'altra parte_ come si meritano tutte le aziende che funzionano soprattutto grazie al proprio reparto marketing.  
 
 Nasce **Microsoft** come marchio registrato, e ancora oggi sono "cliente" di questa azienda nella gran parte delle mie attività, senza esserne quasi mai contento, ma chi lo è mai stato?  
 
-JVC lancia il formato **VHS**. Quante videocassette ho registrato da bimbo, il 75% delle quali erano tutti i film di Bud Spencer e Terence Hill man mano che uscivano in TV.  
+JVC lancia il formato **VHS**.  
+Quante videocassette ho registrato da bimbo! Il 75% di quel lavoro era costituito da tutti i film di Bud Spencer e Terence Hill man mano che uscivano in TV, con meticolosa attenzione per i tagli durante le pubblicità.  
 
 Nasce la CPU **Zilog Z80**, uno dei progetti del nostro Federico Faggin, e cuore di tanti home computer (ZX Spectrum, MSX, Amstrad CPC) che sono esistiti nello stesso periodo del mio adorato Commodore 64.  
 
-Nasce anche la **crittografia a chiave pubblica**, la base matematica su cui si regge ancora oggi la sicurezza di internet; un tema che mi affascina da sempre, un altro di quei pilastri geniali della modernità che passa inosservato.
+Nasce anche la **crittografia a chiave pubblica**, la base matematica su cui si regge ancora oggi la sicurezza di internet.  
+La crittografia è un tema che mi affascina da sempre, un altro di quei pilastri geniali della modernità che passa inosservato ma che fa tutta la differenza.
 
 
 
 # 1977
 
-Muore **Elvis Presley**. Non che mi sia mai piaciuta la sua musica, però il rock sì, parecchio, e lui c'entra ben qualcosa.  
+Muore **Elvis Presley**.  
+Non che mi sia mai piaciuta la sua musica, però il rock sì, parecchio, e lui c'entra ben qualcosa.  
 
-Viene mozzata l'ultima testa con la **ghigliottina** in Francia, che è anche l'ultima esecuzione capitale in tutta Europa.  
+Viene mozzata l'ultima testa con la **ghigliottina** in Francia, che è anche l'ultima esecuzione capitale in tutta Europa.
+E' sempre stato uno strumento strano, la ghigliottina, per esempio mi ha fatto un po' ribrezzo quando ho scoperto che non sempre andava giù perfettamente fino in fondo.  
 
 Ultimo caso al mondo di **vaiolo**, la prima malattia umana nella storia a essere debellata grazie a una campagna vaccinale globale; forse grazie alla totale assenza di no-vax, chissà.  
 
-La NASA lancia due sonde interstellari con a bordo il **Voyager Golden Record**, un disco d'oro con suoni, immagini e musica della Terra, incluso Chuck Berry; oggi sono gli oggetti costruiti dall'uomo più lontani nello spazio. Quand'ero piccolo provavo ad immaginarmi il giradischi alieno su cui sarebbe stato appoggiato questo disco.  
+La NASA lancia due sonde interstellari con a bordo il **Voyager Golden Record**, un disco d'oro con suoni, immagini e musica della Terra, incluso Chuck Berry; oggi sono gli oggetti costruiti dall'uomo più lontani nello spazio.  
+Quand'ero piccolo provavo ad immaginarmi il giradischi alieno su cui sarebbe stato appoggiato questo disco.  
 
-Ma soprattutto esce il primo **Star Wars**, senza il quale non avremmo mai avuto dieci anni più tardi uno dei film che ricordo con più affetto: **Spaceballs**.  
+Esce il primo **Star Wars**, senza il quale non avremmo mai avuto dieci anni più tardi uno dei film che ricordo con più affetto, Spaceballs, e nemmeno l'eterna diatriba supergeek tra fan di Star Wars e fan di Star Trek, che ora risolverò in 3 parole: son bruttini entrambi. Scherzo ovviamente.  
 
-Esce l'**Atari 2600**, la prima console domestica con cartucce intercambiabili; in casa però non ne abbiamo mai avuta una, escludendo il GameBoy di mio fratello.  
+Esce l'**Atari 2600**, la prima console domestica con cartucce intercambiabili; in casa però non ne abbiamo mai avuta una, escludendo il Game Boy di mio fratello che però era "portatile", non "domestica", non confondiamo le categorie.  
 
-Nasce **Oracle**, che porta sul mercato il primo database relazionale SQL commerciale; tutta la mia vita professionale ha avuto a che fare anche con questo tipo di software, anche se quasi mai quello di Oracle.
+Nasce **Oracle**, che porta sul mercato il primo database relazionale SQL commerciale.  
+Tutta la mia vita professionale ha avuto a che fare con questo tipo di software, anche se quasi mai quello di Oracle.
 
 
 
@@ -79,25 +88,34 @@ Nasce l'Intel 8086, capostipite dell'**architettura x86** che sta alla base del 
 
 Compare il primo **spam via email** su ARPANET: in pratica internet comincia a dare fastidio prima ancora di esistere.  
 
-Esce in Giappone **Space Invaders**, l'arcade di Taito che fa esplodere l'industria dei videogiochi da sala, causando perfino una temporanea carenza delle monetine necessarie per giocarci; è un gioco che mi ha sempre messo un po' a disagio, credo per l'avvicinarsi ansiogeno delle file di alieni.  
+Esce in Giappone **Space Invaders**, l'arcade di Taito che fa esplodere l'industria dei videogiochi da sala, causando perfino una temporanea carenza delle monetine necessarie per giocarci.  
+E' un gioco che mi ha sempre messo un po' a disagio, con quell'avvicinarsi ansiogeno a zig-zag delle file di alieni.  
 
-Viene messa online la prima **BBS** a Chicago, inaugurando l'era delle bacheche elettroniche via modem; molti anni dopo ho usato anche io le BBS non tramite telefono, ma tramite radio, grazie a mio papà che quando era radioamatore aveva interfacciato il 286 con un modem credo autocostruito, con il quale collegarsi ad alcune BBS. Evitavo di scrivere nelle bacheche, perché in quel momento impersonavo papà, mentre invece scaricavo le versioni aggiornate di PKZIP, ARJ, VSCAN, VSHIELD e tanti altri famosi programmi per MS-DOS su cui smanettavo.  
+Viene messa online la prima **BBS** a Chicago, inaugurando l'era delle bacheche elettroniche via modem.  
+Molti anni dopo ho usato anche io le BBS non tramite telefono, ma tramite radio, grazie a mio papà che quando era radioamatore aveva interfacciato il 286 con un modem credo autocostruito, con il quale collegarsi ad alcune BBS amatoriali gestite da altri radioamatori. Evitavo di scrivere nelle bacheche, perché in quel momento impersonavo papà e non era consentito; e scaricavo le versioni aggiornate di PKZIP, ARJ, VSCAN, VSHIELD e tanti altri famosi programmi per MS-DOS su cui smanettavo.  
 
-Texas Instruments mette sul mercato il **Grillo Parlante**, un giocattolo educativo che introduce per la prima volta la sintesi vocale a basso costo. Ce l'aveva mio fratello almeno 7 anni più tardi. _"Riprova e controlla!"_.  
+Texas Instruments mette sul mercato il **Grillo Parlante**, un giocattolo educativo che introduce per la prima volta la sintesi vocale a basso costo.  
+Ce l'aveva mio fratello almeno 7 anni più tardi. _"Riprova e controlla!"_.  
 
 
 
 # 1979, vado all'asilo
 
-Ricordo poche cose dell'asilo. Una è che si giocava a polverizzare dei sassolini usando sassi più grandi, e facendo dei mucchietti, roba che oggi richiederebbe una liberatoria firmata dai genitori e protocollata dall'ufficio igiene del Comune. Ricordo anche i lavoretti che si facevano in classe col punteruolo, bucherellando il foglio per realizzare un disegno tipo colapasta. E ricordo due Alfa Romeo sul prato, donate da qualcuno, dipinte con fiori e altre figure, su cui giocavamo a guidare; ne ricordo ancora il profumo, è incredibile, era quel profumo che avevano un po' tutte le auto un po' vecchie quando ero piccolo, auto come le Fiat 127 128 131 o l'Autobianchi A112.
+Ricordo poche cose dell'asilo.  
+Una è che si giocava a polverizzare dei sassolini usando sassi più grandi, e facendo dei mucchietti, roba che oggi richiederebbe una liberatoria firmata dai genitori e protocollata dall'ufficio igiene del Comune.  
+Ricordo anche i lavoretti che si facevano in classe col punteruolo, bucherellando il cartoncino per realizzare un disegno.  
+E ricordo due Alfa Romeo scassate parcheggiate sul prato, donate da qualcuno, private di vetri e porte e dipinte a colori accesi, su cui noi bambini giocavamo a guidare; ne ricordo ancora il profumo, è incredibile, era quel profumo che avevano tante auto un po' vecchie, come le Fiat 127 128 131 o l'Autobianchi A112.
 
-Nasce il **Sony Walkman**, il primo lettore di musicassette portatile, e con lui il concetto di musica personale in mobilità; l'uso più intensivo lo ho fatto 15 anni più tardi, camminando in giro per Padova durante l'università, per raggiungere la zona dove vivevano gli amici, mentre ascoltavo metal.  
+Nasce il **Sony Walkman**, il primo lettore di musicassette portatile, e con lui il concetto di musica personale in mobilità.  
+L'uso più intensivo lo ho fatto 15 anni più tardi, camminando in giro per Padova durante l'università, per raggiungere la zona dove vivevano gli amici; ci ascoltavo metal ad un volume abbastanza alto da isolarmi dal mondo, così anche se era l'una di notte e gli spacciatori presidiavano gli incroci io camminavo più sereno.
 
 Esce la CPU **Motorola 68000** che negli anni '80 diventerà il cuore di workstation Unix, Apple Macintosh, Atari ST e soprattutto Commodore Amiga, il computer con cui i miei amici più fortunati giocavano sulla TV di casa videogame che avevano la stessa qualità di quelli che potevo giocare solo nei cabinati in giro per i bar di Oderzo o nelle sale giochi, mentre io a casa avevo "solo" il Commodore 64.  
 
-Nasce VisiCalc, il **primo antenato di Excel**; il primo foglio di calcolo che ho visto era Lotus 1-2-3 su MS-DOS, forse papà l'aveva tra i suoi floppy da 5,25", ma ero troppo piccolo per capire l'utilità di un software del genere.  
+Nasce VisiCalc, il **primo antenato di Excel**.  
+Il primo foglio di calcolo che ho visto era Lotus 1-2-3 su MS-DOS, forse papà l'aveva tra i suoi floppy da 5,25", ma ero troppo piccolo per capire l'utilità di un software del genere.  
 
-Nasce **Usenet**, la rete di messaggi antenata di forum, Reddit, e Gruppi Facebook, senza il moderno cancro algoritmico; Usenet è stato uno dei primissimi servizi che ho usato su internet in vita mia, al laboratorio di informatica dell'università.  
+Nasce **Usenet**, la rete di messaggi antenata di forum, Reddit, e Gruppi Facebook, senza il moderno cancro algoritmico.  
+Usenet è stato uno dei primissimi servizi che ho usato su internet in vita mia, al laboratorio di informatica dell'Università, e al tempo era un'esperienza incredibile - ma ne ho già scritto altrove nel blog.  
 
 
 
@@ -105,11 +123,14 @@ Nasce **Usenet**, la rete di messaggi antenata di forum, Reddit, e Gruppi Facebo
 
 Strage di Bologna, strage di Ustica, terremoto dell'Irpinia, assassinio di John Lennon. Che pesantezza! Nasce anche la CNN.  
 
-Nascono i videogame portatili **Nintendo Game & Watch**, quelli a cristalli liquidi col ritmo scandito da beep, ne ho avuti un paio da bambino - ma più probabilmente dei cloni, ce n'erano tantissimi.  
+Nascono i videogame portatili **Nintendo Game & Watch**, quelli a cristalli liquidi col ritmo scandito da beep.  
+Ne ho avuti un paio da bambino di videogiochi di questo tipo, entrambi di calcio, uno elementare coi soliti due controlli sinistra + destra, mentre l'altro era più avanzato, con il controller a 4 direzioni - mentre sto scrivendo lo ho ritrovato, era [Gakken Soccer](https://www.youtube.com/watch?v=ej-5yXRMpEo). E un caro amico ne aveva altri, tra cui un Nintendo Donkey Kong che si apriva a libro, con il gioco che si sviluppava su due schermi.
 
-Nasce il **Commodore VIC-20**, il primo computer nella storia a superare il milione di unità vendute. Avevo solo un compagno di classe alle elementari che ce l'aveva, con una manciata di giochi su cartuccia, ricordo ancora il nome di uno di questi: Radar Rat Race.  
+Nasce il **Commodore VIC-20**, il primo computer nella storia a superare il milione di unità vendute.  
+Avevo solo un compagno di classe alle elementari che ce l'aveva, con una manciata di giochi su cartuccia, ricordo ancora il nome di uno di questi: [Radar Rat Race](https://www.youtube.com/watch?v=I2hxCMjk0vY).  
 
-**Pac-Man** è il primo personaggio di un videogame ad "uscire" dalle sale giochi per diventare un'icona pop conosciuta da chiunque; a me non ha mai divertito granché, né il personaggio né il videogame, ma son gusti.  
+**Pac-Man** è il primo personaggio di un videogame ad "uscire" dalle sale giochi per diventare un'icona pop conosciuta da chiunque.  
+A me non ha mai divertito granché, né il personaggio né il videogame, ma son gusti.  
 
 Nasce **QDOS**, di cui l'anno dopo Microsoft acquisirà i diritti per ribattezzarlo PC-DOS e più avanti MS-DOS, il sistema operativo di buona parte della mia vita, dove ho imparato tante cose; sembra incredibile ma molte di quelle nozioni le uso ancora quasi quotidianamente, soprattutto a lavoro.  
 
@@ -119,34 +140,40 @@ Nasce **QDOS**, di cui l'anno dopo Microsoft acquisirà i diritti per ribattezza
 
 Attentato a Giovanni Paolo II, primi casi riconosciuti di AIDS, matrimonio di Carlo e Diana, inaugurazione del TGV in Francia, primo lancio dello Space Shuttle.  
 
-Nascita di **MTV**, il primo video trasmesso è "Video Killed the Radio Star" che conosciamo tutti. Di MTV il ricordo più vivido che ho è la sorpresa di vedere il metal in TV nella trasmissione "Headbanger's balls", dove ho visto per la prima volta il video di "One" dei Metallica, caposaldo della loro discografia prima di diventare una band mainstream, e anche il video di "Wasted years" dei miei amati Iron Maiden, che prima di quel momento nemmeno sapevo avessero mai fatto un videoclip. Pensavo che i videoclip fossero solo roba per gli sfigati del pop commerciale.  
+Nascita di **MTV**, il primo video trasmesso è "Video Killed the Radio Star" che conosciamo tutti.  
+Di MTV il ricordo più vivido che ho è la sorpresa di vedere il metal in TV nella trasmissione "Headbanger's balls", dove ho visto per la prima volta il video di "One" dei Metallica, caposaldo della loro discografia prima di diventare una band mainstream, e anche il video di "Wasted years" dei miei amati Iron Maiden, che prima di quel momento nemmeno sapevo avessero mai fatto un videoclip. Pensavo che i videoclip fossero solo roba per gli sfigati del pop commerciale.  
 
-Esce nelle sale giochi **Donkey Kong**, il videogame Nintendo nel quale fa il suo esordio anche Mario, l'idraulico che diventerà ben più famoso del gorilla protagonista. A me il mondo Nintendo, tutto così coccoloso e semplificato, non è mai piaciuto, fin dai tempi del NES che un amico aveva e che mi sembrava già troppo "semplice" rispetto a quello che vedevo sul mio Commodore 64. Oh, quando uno è nerd, è nerd.  
+Esce nelle sale giochi **Donkey Kong**, il videogame Nintendo nel quale fa il suo esordio anche Mario, l'idraulico che diventerà ben più famoso del gorilla protagonista.  
+Il mondo Nintendo, tutto così coccoloso e semplificato, mi è sempre stato un po' stretto fin dai tempi del NES che un amico aveva e che mi sembrava un po' "ridotto" rispetto a quello che vedevo sul mio Commodore 64. Oh, quando uno è nerd, è nerd.  
 
-Nasce l'**IBM PC 5150**, basato su CPU Intel 8088 e sistema operativo PC-DOS / MS-DOS 1.0, inaugurando una architettura aperta che sarà la base per tutti i PC "assemblati" sui quali metterò le mani una quindicina di anni più tardi.  
+Nasce l'**IBM PC 5150**, basato su CPU Intel 8088 e sistema operativo PC-DOS / MS-DOS 1.0, inaugurando una architettura aperta che sarà la base per tutti i PC "assemblati" dentro ai quali metterò le mani abbondantemente una quindicina di anni più tardi.  
 
 
 
 # 1982, inizio le elementari
 
 Andavo bene alle elementari, ma senza studiare granché. Questa sproporzione tra sforzi e risultati sul lungo periodo si è rivelata una zavorra, avrei voluto imparare la tenacia, da piccolo.  
-Per esempio andavo bene in matematica, mi ricordo che mi inventavo esercizi extra per fare esperimenti con i numeri, non so la maestra ci dava da calcolare 125+92, e io sotto ci aggiungevo un'altra addizione "bella da vedere" come 123456789+234567890, 99999999+10203040 e cose così, e mi divertiva risolverle per vedere se anche il risultato era "bello". Alle superiori sono stato rimandato in matematica 2 volte, poi ho fatto Ingegneria Informatica superando con fatica gli esami di matematica, tanto per tornare sul tema di cui sopra. Però è una disciplina di cui ho sempre avuto totale rispetto, e ancora oggi ogni tanto mi guardo volentieri qualche contenuto divulgativo sul tema.  
-Non so in quale anno, ma credo negli ultimi, ricordo che disegnavo automobili, cruscotti di automobili, cerchioni di automobili, e quadranti di orologi digitali su un quadernetto A5 a quadretti che tenevo sempre nella cartella. Incredibile come esattamente gli stessi temi continuino ad appassionarmi ancora oggi: la fissa per i cerchi in lega grandi come primo elemento assoluto che migliora l'estetica di qualunque auto, per l'ergonomia dei cruscotti ben progettati e farciti di informazioni, e per le watchfaces che ho meticolosamente selezionato per il mio smartwatch. 
-E alle elementari ho iniziato a suonare la batteria, solo sul banco di scuola però. La maestra mi richiamava spesso per questa cosa. Qualche compagno provava a fare la stessa cosa ma non gli veniva.
+Per esempio andavo bene in matematica, mi ricordo che mi inventavo esercizi extra per fare esperimenti con i numeri, non so la maestra ci dava da calcolare 125+92, e io sotto ci aggiungevo un'altra addizione "bella da vedere" come 123456789+234567890, 99999999+10203040 e cose così, e mi piaceva vedere se anche il risultato era "bello". Alle superiori sono stato rimandato in matematica 2 volte, poi ho fatto Ingegneria Informatica superando con fatica gli esami di matematica, tanto per tornare sul tema di cui sopra. Però è una disciplina di cui ho sempre avuto totale rispetto, e ancora oggi ogni tanto mi guardo volentieri qualche contenuto divulgativo sul tema.  
+Non so in quale anno delle elementari, ma credo negli ultimi, disegnavo automobili, cruscotti di automobili, cerchioni di automobili, e quadranti di orologi digitali su un quadernetto A5 a quadretti che tenevo sempre nella cartella. Incredibile come esattamente gli stessi temi continuino ad appassionarmi ancora oggi: la fissa per i cerchi in lega grandi come primo elemento che migliora l'estetica di qualunque auto, per l'ergonomia dei cruscotti ben progettati, e per le watchfaces che ho meticolosamente selezionato per il mio smartwatch.  
+E alle elementari ho iniziato anche a suonare la batteria, solo sul banco di scuola però. La maestra mi richiamava spesso per questa cosa. Qualche compagno provava a fare la stessa cosa ma non gli veniva.
 
 Esce Thriller di Michael Jackson, l'Italia vince ai mondiali di calcio.  
 
-Viene lanciato commercialmente il **compact disc**; ricordo ancora il primo CD entrato in casa qualche anno dopo, per provare subito il lettore CD attaccato allo stereo, una compilation di musica pop che ascoltavo più per il gusto di poter saltare traccia istantaneamente, rivoluzionario rispetto a cassette e vinili che avevo maneggiato fino a quel momento (da bimbo mi registravo i vinili in cassetta).  
+Viene lanciato commercialmente il **compact disc**.  
+Il primo CD entrato in casa anni più tardi insieme al nuovo lettore CD da collegare allo stereo fu la compilation [Freeway](https://www.discogs.com/it/release/10111970-Various-Freeway-15-Grandi-Successi), che ascoltavo più per il gusto di poter saltare traccia istantaneamente, rivoluzionario rispetto a cassette e vinili che avevo maneggiato fino a quel momento (da bimbo mi registravo i vinili in cassetta).  
 
-Esce Tron, il primo film a fare uso estensivo di **computer grafica 3D**. Il primo esempio di grafica 3D della mia vita è stato probabilmente il videogame International 3D Tennis su C64, uscito molti anni dopo, oltremodo lento quindi non "divertente" nel senso che uno si aspetta normalmente da un videogame di tennis, ma il fatto di essere 3D autentico era per me rivoluzionario.  
+Esce Tron, il primo film a fare uso estensivo di **computer grafica 3D**.  
+Il primo esempio di grafica 3D della mia vita è stato probabilmente il videogame [International 3D Tennis](https://it.wikipedia.org/wiki/International_3D_Tennis) su C64, uscito molti anni dopo, oltremodo lento quindi non "divertente" nel senso che uno si aspetta normalmente da un videogame di tennis, ma il fatto di essere 3D autentico (anche se puramente vettoriale) era rivoluzionario.  
 
-Nasce lo standard **MIDI**, che consentirà di far dialogare tra loro strumenti musicali elettronici come tastiere, PC, controller vari; mi è servito almeno 20 anni più tardi, e solo per ricevere il tempo nel mio metronomo elettronico Yamaha quando suonavo la batteria a click, sincronizzato con le basi eseguite dal tastierista.  
+Nasce lo standard **MIDI**, che consentirà di far dialogare tra loro strumenti musicali elettronici come tastiere, PC, controller vari.  
+Mi è servito almeno 20 anni più tardi solo per ricevere il tempo nel mio metronomo elettronico Yamaha quando suonavo la batteria a click, sincronizzato con le basi eseguite dal tastierista.  
 
 Autodesk lancia **AutoCAD 1.0**, il software che porterà la progettazione CAD nei personal computer, antesignano dei software CAD 3D con cui ho a che fare (tangenzialmente) nel mio lavoro dal 2003.  
 
-Definizione di **TCP/IP** come protocollo principale di ARPANET, ed ancora oggi alla base di tutte le reti di computer, compreso Internet.  
+Definizione di **TCP/IP** come protocollo principale di ARPANET, ed ancora oggi alla base di tutte le reti di computer, compreso Internet, di cui suppongo abbiate sentito parlare.  
 
 Ma soprattutto il **Commodore 64** invade il mercato e la mia infanzia, e diventerà il computer più venduto nella storia dell'informatica.  
+Ovviamente l'uso che ne ho fatto per il 99% del tempo sono stati i videogames, penso che scriverò un post dedicato con la mia personale Top 10 o qualcosa del genere. Il primissimo gioco che papà portò a casa insieme al computer fu [Slalom](https://www.youtube.com/watch?v=WW07MEbhqRs), probabilmente uno o due anni dopo rispetto all'uscita.
 
 Esce nello stesso anno anche lo **Sinclair ZX Spectrum**, il rivale diretto del C64, di cui ho visto solamente un esemplare in vita mia (era molto diffuso in UK, ma qua da noi pochetto).  
 

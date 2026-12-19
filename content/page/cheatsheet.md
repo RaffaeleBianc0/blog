@@ -24,6 +24,13 @@ links:
     description: Link description
     website: https://www.link.org
     image: link-image.jpg
+syndication:
+  - "https://mastodon.uno/@raffaelebianco/?"
+  - "https://bsky.app/profile/raffaelebianco.bsky.social/post/?"
+  - "https://www.facebook.com/raffaelebianco/posts/?"
+  - "https://www.threads.com/@raffaelebianc0/post/?"
+  - "https://www.instagram.com/p/?"
+  - "https://x.com/RaffaeleBianco/status/?"
 draft: true
 ---
 
