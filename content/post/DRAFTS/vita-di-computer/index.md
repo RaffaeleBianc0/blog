@@ -36,7 +36,7 @@ pc XT portabile
 386dx-33?
 - tgm + K
 - il sogno di scrivere giochi, lettera a rivista
-Cyrix
+Cyrix Era il periodo in cui parlavano bene della CPU [Cyrix 6x86](https://it.wikipedia.org/wiki/Cyrix_6x86) dichiarandola migliore del più noto concorrente Intel Pentium nel rapporto prestazioni/prezzo. Come scheda video mi pare ci fosse una S3 ViRGE.
 AMD vari (da qui in avanti cfr. gsheet)
 
 Linkare https://widdershins.verja.net/re-im-not-excited-about-tech-anymore

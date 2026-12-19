@@ -15,7 +15,7 @@ syndication:
   - "https://www.instagram.com/p/DhIw7CZtscB/"
   - "https://raffaelebianco.tumblr.com/post/836449014249570304/per-i-miei-50-anni-ho-messo-in-pratica-unidea-che"
   - "https://x.com/RaffaeleBianco/status/2134312846104182933"
-draft: false
+# draft: true
 ---
 
 

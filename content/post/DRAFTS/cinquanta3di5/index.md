@@ -1,12 +1,19 @@
 ---
 title: "Cinquanta (1997-2006)"
 description: "Cose successe durante i miei primi 50 anni (parte 3/5)"
-date: "2026-12-11"
-lastmod: "2026-12-18"
+date: "2026-12-13"
+lastmod: "2026-12-20"
 categories: 
   - "amarcord"
   - "tecnologia"
 image: "images/cover.jpeg"
+syndication:
+  # - "https://mastodon.uno/@raffaelebianco/?"
+  # - "https://bsky.app/profile/raffaelebianco.bsky.social/post/?"
+  # - "https://www.facebook.com/raffaelebianco/posts/?"
+  # - "https://www.threads.com/@raffaelebianc0/post/?"
+  # - "https://www.instagram.com/p/?"
+  # - "https://x.com/RaffaeleBianco/status/?"
 draft: true
 ---
 
