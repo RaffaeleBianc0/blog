@@ -1,6 +1,6 @@
 ---
 title: "Cinquanta (1987-1996)"
-description: "Cose successe nel mondo durante i miei primi 50 anni (parte 2/5)"
+description: "Cose successe durante i miei primi 50 anni (parte 2/5)"
 date: "2026-12-11"
 lastmod: "2026-12-18"
 categories: 

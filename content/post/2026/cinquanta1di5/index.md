@@ -1,6 +1,6 @@
 ---
 title: "Cinquanta (1976-1986)"
-description: "Cose successe nel mondo durante i miei primi 50 anni (parte 1/5)"
+description: "Cose successe durante i miei primi 50 anni (parte 1/5)"
 date: "2026-12-11"
 lastmod: "2026-12-16"
 categories: 
@@ -10,6 +10,10 @@ image: "images/cover.jpeg"
 syndication:
   - "https://mastodon.uno/@raffaelebianco/117798350063670393"
   - "https://bsky.app/profile/raffaelebianco.bsky.social/post/3n4szd5sirr23"
+  - "https://www.facebook.com/raffaelebianco/posts/pfbid02MQCSXySiDXVp2NhryuXjKZ1rFZZoJMJhw9wULXmvrJ5UvCWUtMVErRuHSjwqbj4Sl"
+  - "https://www.threads.com/@raffaelebianc0/post/DhIq_k1lVoQ"
+  - "https://www.instagram.com/p/DhIw7CZtscB/"
+  - "https://x.com/RaffaeleBianco/status/2134312846104182933"
 draft: false
 ---
 

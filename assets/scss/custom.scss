@@ -265,6 +265,12 @@ h6 {
     }
 }
 
+.slashpages a svg {
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+}
+
 /* Link color in article content only - make hrefs */
 .article-content a {
     color: rgb(192, 231, 255);

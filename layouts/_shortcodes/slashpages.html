@@ -1,0 +1,24 @@
+{{- $menus := where site.Menus.main "Identifier" "slashes" -}}
+{{- if not $menus -}}
+  {{- errorf "slashpages: voce di menu slashes non trovata" -}}
+{{- end -}}
+{{- range $menus -}}
+    {{- /* Mostra solo le pagine figlie, nell'ordine del menu. */ -}}
+    <div class="slashpages">
+      {{- range .Children -}}
+        {{- if not .Page -}}
+          {{- errorf "slashpages: pagina non trovata per la voce di menu %q" .Name -}}
+        {{- end -}}
+        {{- /* Escludi le bozze anche quando Hugo è avviato con --buildDrafts. */ -}}
+        {{- if not .Page.Draft -}}
+        <a href="{{ .URL }}">
+          <b>
+            {{- with (default .Pre .Params.Icon) }}<span aria-hidden="true">{{ partial "helper/icon" . }}</span> {{ end -}}
+            {{- .Name -}}
+          </b>
+        </a> &nbsp;  
+        {{- .Page.Description -}}<br/>
+        {{- end -}}
+      {{- end -}}
+    </div>
+{{- end -}}

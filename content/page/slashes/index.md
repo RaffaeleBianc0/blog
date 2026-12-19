@@ -1,8 +1,8 @@
 ---
 title: "/slashes"
-description: "Slash pages: questa poteva anche restare solo una voce del menu, e invece"
+description: "Tutte le mie slash pages"
 date: 2026-12-08
-lastmod: 2026-12-10
+lastmod: 2026-12-19
 slug: "slashes"
 image: "images/cover-slashes.webp"
 comments: true
@@ -15,6 +15,6 @@ outputs:
 
 
 
-> Info sulle slash pages: [Slashpages.net](https://slashpages.net)
+> Info sulle slash pages: [slashpages.net](https://slashpages.net)
 
-Trovi le mie nel menu principale sotto a **"/slashes"** - che a sua volta è una slash page. 😉
+{{< slashpages >}}

@@ -1,6 +1,6 @@
 ---
 title: "Cinquanta (2007-2016)"
-description: "Cose successe nel mondo durante i miei primi 50 anni (parte 4/5)"
+description: "Cose successe durante i miei primi 50 anni (parte 4/5)"
 date: "2026-12-11"
 lastmod: "2026-12-19"
 categories: 
