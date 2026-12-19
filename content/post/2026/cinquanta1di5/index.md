@@ -16,10 +16,12 @@ draft: false
 
 
 Compio 50 anni.  
-Non c'è miglior occasione per una piccola serie di post [amarcord]({{< ref "/categories/amarcord" >}}), dentro alla quale ricordarmi qualcuno degli eventi accaduti ogni anno, e ovviamente anche gli eventi a [tema tecnologico]({{< ref "/categories/tecnologia" >}}) che sono quelli per me più interessanti.  
-E quasi sempre, scrivere per ciascuno di questi eventi due parole che lo collegano alla mia vita.
 
-Tutti i 50 anni in un unico post sono un malloppone difficile da maneggiare, quindi ho deciso di dividere i 50 anni in 5 post distinti, e questo è il primo.  
+Non c'è miglior occasione per una piccola serie di post [amarcord]({{< ref "/categories/amarcord" >}}), dentro ai quali ricordarmi qualcuno degli eventi accaduti ogni anno, ovviamente con il focus sugli eventi a [tema tecnologico]({{< ref "/categories/tecnologia" >}}) perché questo non è un blog di cucito.  
+
+E per ogni evento ci scrivo qualcosa che lo collega alla mia vita, perché sennò bastava chiedere alle AI.
+
+Tutti i 50 anni in un unico post stavano diventando un malloppone, quindi ho deciso di dividere tutto in 5 post distinti, e questo è il primo.  
 
 Pronti? Via!
 
@@ -29,7 +31,7 @@ Pronti? Via!
 
 Nasco.  
 
-E' l'anno del **terremoto in Friuli**, mia mamma lo ha vissuto (anche se da distante) in ospedale durante una visita, qualche mese prima che io nascessi.  
+E' l'anno del **terremoto in Friuli**, mia mamma lo ha vissuto (da distante) in ospedale durante una visita, qualche mese prima che io nascessi.  
 
 In Cina muore **Mao Tse-Tung**, che conosco solo come simbolo di roba vecchia, "dell'epoca di Mao Tse-Tung".  
 
