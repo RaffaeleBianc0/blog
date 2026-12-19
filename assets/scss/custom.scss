@@ -373,6 +373,24 @@ h6 {
     border-radius: 0;
     box-shadow: none;
   }
+
+  .article-page .main-container {
+    padding-inline: calc(var(--container-padding) * 0.5);
+  }
+
+  .article-page .article-content {
+    padding-inline: calc(var(--card-padding) * 0.5);
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      margin-inline-start: calc(var(--card-padding) * -0.5);
+      padding-inline-start: calc(var(--card-padding) * 0.5 - var(--heading-border-size));
+    }
+  }
 }
 
 
