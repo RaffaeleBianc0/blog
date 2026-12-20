@@ -126,7 +126,7 @@ Mi sono però dedicato a **perfezionare la mia homepage**: ho smanettato un po' 
 
 
 
-# 2015: blog su Wordpress
+# 2015: Wordpress
 
 ![](images/2015wordpress.png)
 
@@ -141,4 +141,4 @@ E ho continuato nel tempo aggiungendo le cose che trovi anche qui, per la maggio
 
 # 2024: sito statico con Hugo
 
-La versione attuale di questo blog merita una pagina per conto suo: [Hugo]({{< ref "/post/2024/hugo" >}}).
+La versione attuale di questo blog merita una pagina per conto suo: [Hugo]({{< ref "hugo" >}}).

@@ -282,11 +282,11 @@ h6 {
 
 [data-scheme="light"] {
     .article-content a {
-        color: #07a;
+        color: #346;
     }
 
     .article-content a:visited {
-        color: #538;
+        color: #325;
     }
 }
 
@@ -400,16 +400,33 @@ h6 {
 }
 
 [data-scheme="light"] {
+    .article-title,
+    .article-title a {
+        color: #700;
+    }
+
     .article-page .main-article {
         background-color: #fff;
     }
 
     .article-page .article-content,
     .article-page .article-content strong,
-    .article-page .article-content b,
+    .article-page .article-content b {
+        color: #000;
+    }
+
+    .article-page .article-content h1,
+    .article-page .article-content h2,
+    .article-page .article-content h3,
+    .article-page .article-content h4,
+    .article-page .article-content h5,
+    .article-page .article-content h6 {
+        color: #700;
+    }
+
     .article-page .article-content a,
     .article-page .article-content a:visited {
-        color: #000;
+        color: #346;
     }
 }
 

@@ -44,3 +44,5 @@ Uno sfogo molto condivisibile contro tutto ciò che c'è di sbagliato nella tecn
 https://theindex.fyi  
 Un meta-indice dedicato all'IndieWeb che raccoglie e classifica 38 directory, motori di ricerca, aggregatori RSS e webring pensati per scoprire siti personali e blog indipendenti, lontani dalle piattaforme centralizzate e dagli algoritmi. Un po' quello che facevano Yahoo e altri nei primi anni del web.
 
+https://matthiasott.com/articles/into-the-personal-website-verse
+Sull'importanza, la bellezza e la ricchezza dei microcosmo dei siti web personali.

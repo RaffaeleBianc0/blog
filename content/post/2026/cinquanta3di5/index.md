@@ -28,7 +28,7 @@ Terzo post della serie "Cinquanta", che ho iniziato a scrivere appena diventato 
 
 # 1997
 
-L'UK restituisce Hong Kong alla Cina, muore la principessa Diana, la missione Mars Pathfinder porta su Marte un rover che inizia l'esplorazione del pianeta muovendosi sulla superficie autonomamente, Steve Jobs rientra in Apple, viene pubblicato il primo standard Wi-Fi.  
+L'UK restituisce Hong Kong alla Cina, muore la principessa Diana, la missione Mars Pathfinder porta su Marte un rover che inizia l'esplorazione del pianeta muovendosi sulla superficie autonomamente, Steve Jobs rientra in Apple, viene pubblicato il primo standard alla base del Wi-Fi.
 
 Il supercomputer IBM **Deep Blue** batte il campione del mondo di scacchi Garri Kasparov, segnando uno spartiacque simbolico nella storia dell'intelligenza artificiale.  
 C'è stato un periodo nel quale ho provato a giocare a scacchi, ma perdevo praticamente sempre qualunque fosse l'avversario, e presto ho lasciato perdere (ricordiamoci sempre il discorso della tenacia). Però sono davvero un gioco geniale, e come con la Matematica anche se sono una schiappa porto profondo rispetto e ammirazione per la materia in sé e per chi sa padroneggiarla.
@@ -71,15 +71,15 @@ Scelgo di fare il servizio civile, incrocio le dita, e per fortuna mi chiamano a
 Dal punto di vista del percorso di vita, sono stati 10 mesi buttati via, che hanno intralciato la mia già troppo lenta carriera di studente. C'è di buono che almeno ho avuto occasione di dare una mano a persone che ne avevano bisogno, di conoscere un po' di amici nuovi, e di girare per le strade del mio paese (cosa che in generale ho sempre fatto poco).  
 
 La popolazione mondiale raggiunge convenzionalmente i 6 miliardi di persone.  
-Esplode la guerra del Kosovo.
+Esplode la guerra del Kosovo.  
+Vengono pubblicate le prime specifiche Bluetooth.
 
 Shawn Fanning lancia **Napster**, la prima rete peer-to-peer per la condivisione gratuita di MP3, che mette in ginocchio il modello di business tradizionale della musica su CD.  
-Tra Napster, WinMX, KaZaA, Shareaza, eMule, BitTorrent e MLDonkey, in quegli anni ho dato un certo contributo allo scambio peer-to-peer. In particolare era figo MLDonkey: la parte server girava come servizio sul PC principale di casa, e scambiava file su 7 protocolli contemporaneamente, compresi quelli di eMule KaZaA e BitTorrent; e per gestirlo potevi collegarti con un software client, oppure alla sua interfaccia web: lo facevo dal mio portatile che tenevo in camera.
+Tra Napster, WinMX, KaZaA, Shareaza, eMule, BitTorrent e MLDonkey, in quegli anni ho dato un certo contributo allo scambio peer-to-peer. In particolare era figo MLDonkey: la parte server girava come servizio sul PC principale di casa, e scambiava file su 7 protocolli contemporaneamente, compresi quelli di eMule KaZaA e BitTorrent; e per gestirlo potevi collegarti con un software client, oppure alla sua interfaccia web: lo facevo dal mio portatile che usavo in camera.
 
-Vengono pubblicate le specifiche **Bluetooth 1.0** per la comunicazione wireless a corto raggio
-
-
-Nvidia presenta la **GeForce 256**, pubblicizzata come la prima GPU.
+Nvidia presenta la **GeForce 256**, la prima GPU.  
+Ne ho acquistata una usata, che rispetto alla mia precedente scheda video (una Riva TNT2) era un salto in avanti pazzesco nelle prestazioni con i videogiochi.  
+Il marchio GeForce è ancora oggi dopo più di 25 anni il riferimento nel settore delle schede video da gaming.
 
 Nasce **Blogger**, e poco dopo l'hosting gratuito abbinato Blogspot.  
 Ho ancora alcuni post nel mio spazio Blogspot, ne ho scritto [altrove]({{< ref "storia-del-sito#2009-blogger" >}}).
@@ -88,76 +88,124 @@ Ho ancora alcuni post nel mio spazio Blogspot, ne ho scritto [altrove]({{< ref "
 
 # 2000
 
-Il mondo entra nel nuovo millennio accompagnato dalla grande psicosi del **Y2K** (il *millennium bug* legato al formato a due cifre delle date nei vecchi sistemi informatici), risolta senza le catastrofi annunciate grazie a un imponente lavoro preventivo di aggiornamento software.
+George W. Bush batte Al Gore e diventa presidente USA.  
+Sony lancia la **PlayStation 2**, che diventerà la console più venduta nella storia.  
 
-Le **elezioni presidenziali statunitensi tra George W. Bush e Al Gore** si trasformano in un caso storico di riconteggi in Florida, deciso infine dalla Corte Suprema a favore di Bush.
+Esplode la **bolla delle dot-com**.  
+Oggi che mi interesso un po' di investimenti faccio sempre i miei backtest abbracciando gli anni attorno al 2000 così da simulare un periodo brutto.
 
-A Sydney si disputano i **Giochi olimpici**, ricordati per la forte attenzione all'organizzazione e alle tematiche ambientali, mentre sul piano tech arrivano sul mercato le prime **chiavette USB** (*USB Flash Drive*), mandate rapidamente in pensione i vecchi floppy disk da 1,44 MB.
+Il mondo entra nel nuovo millennio accompagnato dalla psicosi del **millennium bug**, il problema legato al formato a due cifre dell'anno nei vecchi sistemi informatici.  
+Miliardi di dollari spesi nel mondo in aggiornamenti soprattutto dei sistemi legacy, ma anche un'occasione d'oro per fatturare come pazzi facendo aggiornamenti software "urgenti" e vendendo nuovo hardware "Y2K-compliant" anche dove non ce n'era alcun bisogno. Una fetta gigante del business dell'informatica è costituita da questo tipo di aggiornamenti obbligati, legati non ad una reale esigenza di chi li usa, ma solo a cause esterne: patch di sicurezza, qualche interlocutore che ti invia dei file nel formato nuovo e quindi ti tocca aggiornare, uscita dal supporto della versione vecchia del software. "Software treadmill" lo chiamano, è una pratica talmente diffusa e spesso automatizzata (contratti di manutenzione, aggiornamenti automatici) che ormai non ci si fa neanche più caso, ma se ci pensi è sostanzialmente immorale. Per quanto mi riguarda, W il riuso, e W il software libero.
 
-Jimmy Wales e Larry Sanger avviano **Nupedia**, un'enciclopedia online con revisione accademica che, risultando troppo lenta e rigida, preparerà il terreno al lancio di Wikipedia l'anno seguente.
+Arrivano sul mercato le prime **chiavette USB**.  
+I vecchi floppy disk vengono così mandati in pensione.  
+Le chiavette USB più capienti oggi arrivano a 4TB, corrispondenti a circa 3 milioni di quei floppy disk, con velocità di lettura di circa 15.000 volte più alta, ma servono tutto sommato raramente, perché i dati si condividono online piuttosto che tramite dispositivi fisici. Incredibile anche su questo fronte il progresso che abbiamo potuto vedere.
 
-Sony lancia la **PlayStation 2**, destinata a diventare la console più venduta nella storia grazie anche al lettore DVD integrato a prezzo accessibile; nello stesso anno esplode negli Stati Uniti la **bolla delle dot-com** e Microsoft pubblica il dimenticabile **Windows Me** insieme al solido **Windows 2000**.
+Microsoft pubblica il dimenticabile **Windows Me** insieme al solido **Windows 2000**.  
+WinME lo ho usato per un po' di tempo.  
+Win2000 invece l'avevo installato ma non faceva girare qualche gioco a cui stavo giocando in quel periodo, quindi ho lasciato perdere quasi subito.
+
+
 
 # 2001
 
-Gli **attentati dell'11 settembre** contro le Torri Gemelle e il Pentagono ridisegnano radicalmente la geopolitica globale, la sicurezza dei trasporti, le politiche di sorveglianza e la percezione della vulnerabilità occidentale.
+Gli **attentati dell'11 settembre** contro le Torri Gemelle e il Pentagono ridisegnano la geopolitica e la sicurezza del mondo intero, e a Genova si tiene il drammatico **G8**.  
+Apple lancia il primo **iPod** insieme a iTunes.  
 
-Come risposta diretta prende il via l'**invasione dell'Afghanistan** guidata dagli Stati Uniti e dalla coalizione internazionale per rovesciare il regime dei talebani e smantellare al-Qaida.
+Nasce **Wikipedia**, democratizzando l'accesso alla conoscenza su scala planetaria.  
+L'enciclopedia cartacea in 20+ volumi che i miei hanno in libreria, e le enciclopedie multimediali che giravano al tempo come Microsoft Encarta smettono improvvisamente di avere qualunque senso. Wikipedia è ancora oggi uno dei siti internet più utili in assoluto, nella sua semplicità unita alla vastità (20+ milioni di pagine). Ho fatto varie donazioni al progetto nel tempo, secondo me merita di essere supportato.
 
-Nasce ufficialmente **Wikipedia**, l'enciclopedia libera e collaborativa costruita sulla tecnologia wiki che democratizza l'accesso alla conoscenza su scala planetaria.
+Microsoft pubblica **Windows XP**.  
+Questo gli viene proprio bene: la robustezza business di Win2000 unita alla compatibilità con giochi e accessori di WinME convergono verso un unico sistema operativo che dominerà case e uffici per più di un decennio.  
+Sempre Microsoft rilascia anche la prima console **Xbox**.
 
-Apple lancia **iTunes** e il primo **iPod** (*«1.000 canzoni in tasca»*), trasformando la musica digitale in un ecosistema commerciale pulito e portatile, mentre Microsoft pubblica **Windows XP** (destinato a restare il sistema operativo desktop più longevo di un'intera era), **Internet Explorer 6** (destinato invece a diventare l'incubo degli sviluppatori web negli anni successivi) e la prima console **Xbox**, con cui entra stabilmente nel mercato videoludico.
+Sul web nasce la licenza **Creative Commons**, sotto la quale pubblico tutti i contenuti di questo sito.
 
-Sul fronte economico e culturale si tiene a Genova il drammatico **G8**, la Cina entra nel **WTO** diventando il motore manifatturiero mondiale e sul web nasce la licenza **Creative Commons**.
+
 
 # 2002
 
-In dodici paesi dell'Unione Europea **l'euro entra in circolazione sotto forma di monete e banconote fisiche**, sostituendo definitivamente le vecchie valute nazionali come la Lira italiana.
+Entra in circolazione l'**Euro**.
+iRobot lancia il Roomba, il primo robot aspirapolvere domestico di massa.
 
-Dalle ceneri della suite Netscape nasce il progetto **Phoenix** (poi rinominato Firebird e infine **Mozilla Firefox**), con l'obiettivo di offrire un browser leggero, rapido e rispettoso degli standard rispetto al monopolio di Internet Explorer.
+Dalle ceneri di Netscape nasce **Mozilla Firefox**, con il nobile obiettivo di offrire un browser leggero, rapido e rispettoso degli standard - altro che Internet Explorer.  
+Ogni tanto lo uso in versione portable come strumento per verificare il comportamento di alcune pagine, ma se dovessi un giorno *de-googlarmi* credo che sarebbe la mia scelta.
 
-Viene fondato **LinkedIn** (che sarà poi lanciato ufficialmente l'anno successivo), primo grande social network pensato esplicitamente per il mondo professionale e del lavoro, mentre iRobot lancia il **Roomba**, il primo robot aspirapolvere domestico di massa.
+Viene fondato **LinkedIn**.  
+Come gli altri social, l'intenzione è ottima ma le persone rovinano tutto, e LinkedIn oggi è una landa di ipocrisia, sapientoni e fuffa corporate. Ci sono perché bisogna esserci e per vedere se mi si presentano opportunità interessanti, su questo credo faccia ancora il suo mestiere.
 
-Sul fronte globale entra in funzione la **Corte Penale Internazionale** dell'Aia, scoppiano grandi scandali finanziari statunitensi come Enron e WorldCom e si diffonde l'epidemia di **SARS** nei primi focolai in Cina meridionale.
+
 
 # 2003
 
-Viene completata in via definitiva la sequenza del **Progetto Genoma Umano**, una delle più grandi imprese scientifiche della storia, mentre lo **Space Shuttle Columbia** si disintegra al rientro nell'atmosfera terrestre causando la morte di tutti i sette membri dell'equipaggio e segnando la lenta fine dell'era delle navette spaziali.
+Fine del Progetto Genoma Umano, una delle più grandi imprese scientifiche della storia. 20 anni più tardi si completerà il restante 8% del sequenziamento, arrivando al 100%.  
+Lo Space Shuttle Columbia si disintegra al rientro nell'atmosfera terrestre causando la morte di tutti i sette membri dell'equipaggio e segnando la lenta fine dell'era delle navette spaziali.  
+L'epidemia di SARS raggiunge una scala globale.  
+Gli Stati Uniti guidano l'invasione dell'Iraq che porterà alla caduta del regime di Saddam Hussein.
 
-L'epidemia di **SARS** raggiunge una scala globale mettendo sotto pressione i sistemi sanitari di Asia e Canada, mentre sul piano geopolitico gli Stati Uniti guidano l'**invasione dell'Iraq** che porterà alla caduta del regime di Saddam Hussein.
+Apple apre l'**iTunes Store**, dimostrando che il pubblico è disposto a pagare per singoli brani digitali pur di avere un servizio comodo.  
 
-Sul web nascono **MySpace** (il primo vero social network di massa basato su profili personalizzabili e musica), **WordPress** (la piattaforma open source che finirà per alimentare una quota enorme dei siti mondiali) e **Skype** (che rivoluziona le telefonate gratuite tramite protocollo VoIP).
+Nasce **MySpace**, il primo vero social network di massa.  
+Aveva i profili personalizzabili, un po' come erano le homepage personali che ci facevamo in HTML.  
+Dopo essermi creato il profilo MySpace, pensavo che non avrei mai più dovuto avere un mio sito personale, bastava mettere tutto lì, e c'erano anche gli amici... e invece eccomi qua con un blog e una manciata di social a corredo.
 
-Apple apre l'**iTunes Store**, dimostrando che il pubblico è disposto a pagare per singoli brani digitali pur di avere un servizio comodo e legale; nello stesso anno debutta lo standard wireless **Wi-Fi 802.11g** e in Italia si svolge uno storico blackout elettrico nazionale notturno.
+Nasce **WordPress**, la piattaforma open source che ancora oggi alimenta una quota enorme dei siti mondiali.  
+Ho usato WordPress anche per questo blog, ne ho scritto [qui]({{< ref "storia-del-sito#2015-wordpress" >}}).
+
+Nasce **Skype** e rivoluziona le telefonate gratuite tramite protocollo VoIP.  
+Lo ho usato tantissimo, a lavoro ma anche per uso personale. Aveva una qualità dell'audio nelle chiamate nettamente migliore rispetto ai telefoni. Poi è stata acquisita da Microsoft, che come sempre ne ha _enshittificato_ l'applicazione anno dopo anno, e alla fine la ha dismessa e ha traslocato gli account in Teams, che è già pre-installato in Windows 11.
+
+
 
 # 2004, inizio carriera
 
-Con il più grande **allargamento dell'Unione Europea**, dieci nuovi Stati (soprattutto dell'Europa centro-orientale, insieme a Malta e Cipro) entrano a far parte dell'Unione.
+Avevo già fatto un paio di lavori brevi prima del 2004, ma è questo l'anno in cui vengo assunto per fare il lavoro che faccio ancora oggi, anche se in un'altra azienda.  
+Inizio part-time, perché nel frattempo sto ancora studiando.  
 
-Un devastante **tsunami nell'Oceano Indiano**, generato da un sisma sottomarino al largo di Sumatra, provoca centinaia di migliaia di vittime e una distruzione immane lungo le coste di Indonesia, Thailandia, Sri Lanka e India.
+TODO: 
 
-Dal campus di Harvard Mark Zuckerberg lancia **Facebook** (inizialmente riservato agli studenti universitari), mentre Google sorprende il mercato presentando **Gmail**, con un'interfaccia web rivoluzionaria e 1 gigabyte di spazio gratuito.
+Dieci nuovi Stati entrano a far parte dell'Unione Europea.  
+Uno **tsunami nell'Oceano Indiano** provoca centinaia di migliaia di vittime lungo le coste di Indonesia, Thailandia, Sri Lanka e India.
 
-Viene rilasciata la versione definitiva di **Firefox 1.0**, che inizia a erodere concretamente il dominio di Internet Explorer; nello stesso anno nasce **Ubuntu**, la distribuzione Linux pensata per rendere il sistema operativo accessibile a un pubblico più ampio, debutta il **Nintendo DS** e viene fondato **Flickr** nel pieno della nascente era del cosiddetto Web 2.0.
+Da Harvard, Mark Zuckerberg lancia **Facebook**.
+
+Google presenta **Gmail**, con un'interfaccia web rivoluzionaria e 1 gigabyte di spazio gratuito.
+
+Nasce **Ubuntu**, la distribuzione Linux pensata per rendere il sistema operativo accessibile a un pubblico più ampio
+
+Debutta il **Nintendo DS**
+
+Viene fondato **Flickr** nel pieno della nascente era del cosiddetto Web 2.0.
+
+
 
 # 2005
 
-Negli Stati Uniti l'**uragano Katrina** colpisce violentemente la costa del Golfo e sommerge New Orleans, evidenziando gravi lacune nella gestione delle emergenze e nelle infrastrutture di protezione civile.
-
-A Roma la **morte di Giovanni Paolo II** dopo quasi ventisette anni di pontificato apre il conclave che porta all'**elezione di Benedetto XVI**, mentre sul piano ambientale entra finalmente in vigore il **Protocollo di Kyoto**.
+L'uragano Katrina colpisce violentemente e sommerge New Orleans.  
+Benedetto XVI succede a Giovanni Paolo II.  
 
 Tre ex dipendenti di PayPal lanciano **YouTube**, trasformando per sempre la fruizione dei video online e dando origine all'era dei contenuti generati dagli utenti.
 
-Linus Torvalds crea **Git** in pochi giorni per gestire lo sviluppo del kernel Linux, dando vita al sistema di controllo versione distribuito più diffuso al mondo; nello stesso anno Google lancia **Google Maps** (seguito poco dopo da **Google Earth**), Microsoft pubblica **Xbox 360** e nasce **Reddit**.
+Linus Torvalds crea **Git** in pochi giorni per gestire lo sviluppo del kernel Linux, dando vita al sistema di controllo versione distribuito più diffuso al mondo; 
+
+Google lancia **Google Maps** (seguito poco dopo da **Google Earth**), 
+
+Microsoft pubblica **Xbox 360**
+
+Nasce **Reddit**.
+
+
 
 # 2006, mi laureo
 
-Ai **Mondiali di calcio in Germania** l'Italia vince il suo quarto titolo mondiale battendo la Francia ai rigori nella finale di Berlino.
+L'Italia vince i Mondiali di calcio in Germania.
 
-In Iraq viene eseguita la **condanna a morte di Saddam Hussein**, catturato tre anni prima dopo l'invasione americana, segnando uno dei momenti più controversi del dopoguerra iracheno.
+In Iraq viene eseguita la **condanna a morte di Saddam Hussein**.
 
 Nasce **Twitter**, che introduce il formato del microblogging a 140 caratteri trasformando il modo in cui circolano notizie in tempo reale e commenti pubblici.
 
 Amazon lancia **Amazon Web Services (S3 ed EC2)**, inaugurando formalmente l'era moderna del *cloud computing* e permettendo alle aziende di noleggiare spazio di archiviazione e potenza di calcolo su richiesta.
 
-Nintendo lancia la **Wii**, una console che rinuncia alla corsa all'alta definizione per puntare sui controlli di movimento e conquistare un pubblico trasversale di famiglie e neofiti; nello stesso anno la **Unione Astronomica Internazionale** declassa **Plutone** a pianeta nano e Google acquisisce **YouTube**.
+Nintendo lancia la **Wii**, una console che rinuncia alla corsa all'alta definizione per puntare sui controlli di movimento e conquistare un pubblico trasversale di famiglie e neofiti
+
+Google acquisisce **YouTube**.
