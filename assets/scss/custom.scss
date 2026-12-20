@@ -375,7 +375,7 @@ h6 {
 
 @media (max-width: 767px) {
   .article-page .main-article {
-    background: var(--body-background);
+    background: var(--card-background);
     border-radius: 0;
     box-shadow: none;
   }
@@ -399,6 +399,19 @@ h6 {
   }
 }
 
+[data-scheme="light"] {
+    .article-page .main-article {
+        background-color: #fff;
+    }
+
+    .article-page .article-content,
+    .article-page .article-content strong,
+    .article-page .article-content b,
+    .article-page .article-content a,
+    .article-page .article-content a:visited {
+        color: #000;
+    }
+}
 
 
 
