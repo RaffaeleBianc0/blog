@@ -1,25 +1,28 @@
 ---
 title: "Cinquanta (1987-1996)"
 description: "Cose successe durante i miei primi 50 anni (parte 2/5)"
-date: "2026-12-12"
-lastmod: "2026-12-19"
+date: 2026-12-12
+lastmod: 2026-12-20
 categories: 
   - "amarcord"
   - "tecnologia"
 image: "images/cover.jpeg"
 syndication:
-  # - "https://mastodon.uno/@raffaelebianco/?"
-  # - "https://bsky.app/profile/raffaelebianco.bsky.social/post/?"
-  # - "https://www.facebook.com/raffaelebianco/posts/?"
-  # - "https://www.threads.com/@raffaelebianc0/post/?"
-  # - "https://www.instagram.com/p/?"
-  # - "https://x.com/RaffaeleBianco/status/?"
+  - "https://mastodon.uno/@raffaelebianco/117818345309630046"
+  - "https://bsky.app/profile/raffaelebianco.bsky.social/post/3n53vhubvof2s"
+  - "https://www.threads.com/@raffaelebianc0/post/DhK3Kl3lvcw"
+  - "https://www.tumblr.com/raffaelebianco/836520702743134208/cinquanta-1987-1996"
+  - "https://x.com/RaffaeleBianco/status/2134621123455184976"
 # draft: true
 ---
 
 
 
 Secondo post della serie "Cinquanta", che ho iniziato a scrivere appena diventato cinquantenne.
+
+> **Puntate precedenti:**  
+> Parte 1/5: [Cinquanta (1976-1986)]({{< ref "cinquanta1di5" >}})
+
 
 
 

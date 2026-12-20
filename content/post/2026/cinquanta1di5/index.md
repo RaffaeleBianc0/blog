@@ -26,7 +26,7 @@ Non c'è miglior occasione per una piccola serie di post [amarcord]({{< ref "/ca
 
 E per ogni evento scrivo qualcosa che lo collega alla mia vita, perché sennò bastava chiedere ad una AI qualunque e finiva tutto lì, sai che bello.
 
-Tutti i 50 anni in un unico post stavano diventando un malloppone, quindi ho deciso di dividere tutto in 5 post, e questo è il primo.  
+Tutti i 50 anni in un unico post stavano diventando un malloppone, quindi ho deciso di dividerlo in 5 post, e questo è il primo.  
 
 Pronti? Via!
 
@@ -42,7 +42,7 @@ Mia mamma lo ha vissuto (da distante) in ospedale durante una visita, qualche me
 In Cina muore **Mao Tse-Tung**, che conosco solo come simbolo di roba vecchia, "dell'epoca di Mao Tse-Tung".  
 
 Vola per la prima volta il **Concorde**.  
-Ricordo che era fighissimo, molto più veloce degli altri aerei di linea, consumava un fottìo, e soprattutto aveva il muso che si abbassava per agevolare la visuale dei piloti durante decollo o atterraggio, e da bimbo mi chiedevo "ma perché non fanno tutti gli aerei con questo sistema? va' che figata!".  
+Era fighissimo, molto più veloce degli altri aerei di linea, consumava un fottìo, e soprattutto aveva il muso che si abbassava per agevolare la visuale dei piloti durante decollo o atterraggio, e da bimbo mi chiedevo "ma perché non fanno tutti gli aerei con questo sistema? va' che figata!".  
 
 E' anche l'anno di fondazione di **Apple**, azienda protagonista delle più accese diatribe nerd (Apple VS Windows, Apple VS Android, Apple VS qualunquecosa), nelle quali per me è sempre stata _dall'altra parte_ come si meritano tutte le aziende che funzionano soprattutto grazie al proprio reparto marketing.  
 
@@ -103,8 +103,8 @@ Ce l'aveva mio fratello almeno 7 anni più tardi. _"Riprova e controlla!"_.
 
 Ricordo poche cose dell'asilo.  
 Una è che si giocava a polverizzare dei sassolini usando sassi più grandi, e facendo dei mucchietti, roba che oggi richiederebbe una liberatoria firmata dai genitori e protocollata dall'ufficio igiene del Comune.  
-Ricordo anche i lavoretti che si facevano in classe col punteruolo, bucherellando il cartoncino per realizzare un disegno.  
-E ricordo due Alfa Romeo scassate parcheggiate sul prato, donate da qualcuno, private di vetri e porte e dipinte a colori accesi, su cui noi bambini giocavamo a guidare; ne ricordo ancora il profumo, è incredibile, era quel profumo che avevano tante auto un po' vecchie, come le Fiat 127 128 131 o l'Autobianchi A112.
+Poi facevamo dei lavoretti in classe con un punteruolo, bucherellando il cartoncino per realizzare un disegno.  
+In giardino c'era una specie di tunnel rotondo di cemento bianco e blu con le finestrelle che correva lungo un bordo, e sull'erba c'erano parcheggiate due Alfa Romeo scassate, forse una Giulia e una Alfasud, donate da qualcuno, private di vetri e porte e dipinte a colori accesi, su cui noi bambini giocavamo a guidare; ne ricordo ancora il profumo, è incredibile, era quel profumo che avevano tante auto un po' vecchie, come le Fiat 127 128 131 o l'Autobianchi A112.
 
 Nasce il **Sony Walkman**, il primo lettore di musicassette portatile, e con lui il concetto di musica personale in mobilità.  
 L'uso più intensivo lo ho fatto 15 anni più tardi, camminando in giro per Padova durante l'università, per raggiungere la zona dove vivevano gli amici; ci ascoltavo metal ad un volume abbastanza alto da isolarmi dal mondo, così anche se era l'una di notte e gli spacciatori presidiavano gli incroci io camminavo più sereno.
@@ -127,7 +127,7 @@ Nascono i videogame portatili **Nintendo Game & Watch**, quelli a cristalli liqu
 Ne ho avuti un paio da bambino di videogiochi di questo tipo, entrambi di calcio, uno elementare coi soliti due controlli sinistra + destra, mentre l'altro era più avanzato, con il controller a 4 direzioni - mentre sto scrivendo lo ho ritrovato, era [Gakken Soccer](https://www.youtube.com/watch?v=ej-5yXRMpEo). E un caro amico ne aveva altri, tra cui un Nintendo Donkey Kong che si apriva a libro, con il gioco che si sviluppava su due schermi.
 
 Nasce il **Commodore VIC-20**, il primo computer nella storia a superare il milione di unità vendute.  
-Avevo solo un compagno di classe alle elementari che ce l'aveva, con una manciata di giochi su cartuccia, ricordo ancora il nome di uno di questi: [Radar Rat Race](https://www.youtube.com/watch?v=I2hxCMjk0vY).  
+Avevo solo un compagno di classe alle elementari che ce l'aveva, con una manciata di giochi su cartuccia, uno dei quali era sicuramente [Radar Rat Race](https://www.youtube.com/watch?v=I2hxCMjk0vY).  
 
 **Pac-Man** è il primo personaggio di un videogame ad "uscire" dalle sale giochi per diventare un'icona pop conosciuta da chiunque.  
 A me non ha mai divertito granché, né il personaggio né il videogame, ma son gusti.  
@@ -173,7 +173,7 @@ Autodesk lancia **AutoCAD 1.0**, il software che porterà la progettazione CAD n
 Definizione di **TCP/IP** come protocollo principale di ARPANET, ed ancora oggi alla base di tutte le reti di computer, compreso Internet, di cui suppongo abbiate sentito parlare.  
 
 Ma soprattutto il **Commodore 64** invade il mercato e la mia infanzia, e diventerà il computer più venduto nella storia dell'informatica.  
-L'uso che ne ho fatto per il 99% del tempo sono stati i videogames, figurarsi, ma su questo penso che scriverò un post dedicato con la mia personale Top 10 o qualcosa del genere. Qua dico solo che i primi 2 giochi che ricordo di aver visto sul C64 di papà furono [Slalom](https://www.youtube.com/watch?v=WW07MEbhqRs) e [Frogger](https://www.youtube.com/watch?v=nJGqiV-C9Rc), probabilmente uno o due anni dopo rispetto all'uscita del C64.  
+L'uso che ne ho fatto per il 99% del tempo sono stati i videogames, figurarsi, ma su questo penso che scriverò un post dedicato con la mia personale Top 10 o qualcosa del genere. Qua dico solo che i primi 2 giochi che se non sbaglio ho visto sul C64 di papà furono [Slalom](https://www.youtube.com/watch?v=WW07MEbhqRs) e [Frogger](https://www.youtube.com/watch?v=nJGqiV-C9Rc), probabilmente uno o due anni dopo rispetto all'uscita del C64.  
 La qualità dei giochi si sarebbe impennata in modo incredibile negli anni successivi.
 
 Esce nello stesso anno anche lo **Sinclair ZX Spectrum**, il rivale diretto del C64, di cui ho visto solamente un esemplare in vita mia, perché era molto diffuso in UK, ma qua da noi pochetto.  
@@ -182,7 +182,7 @@ Esce nello stesso anno anche lo **Sinclair ZX Spectrum**, il rivale diretto del 
 
 # 1983
 
-Arresto di Enzo **Tortora**, di cui non ricordo assolutamente nulla ma per qualche motivo mi stava simpatico, forse guardavo Portobello.  
+Arresto di Enzo **Tortora**, di cui non so assolutamente nulla ma per qualche motivo mi stava simpatico, forse guardavo Portobello.  
 
 Esce l'**Apple Lisa**, il primo personal computer commerciale con interfaccia grafica e mouse, che come spesso accade in casa Apple è tecnicamente ok ma esageratamente costoso: 10000$ (del 1983, che equivalgono a circa 32500$ del 2026).  
 
@@ -238,13 +238,13 @@ Si tiene il **Live Aid**, gigantesco concerto per beneficienza, che ho guardato 
 Si scopre il **buco nell'ozono** sopra l'Antartide, protagonista delle discussioni sull'ambiente per decenni, prima che "global warming" diventasse più trendy come locuzione.  
 
 **Francesco Cossiga** viene eletto Presidente della Repubblica.  
-Mi ricordo che era soprannominato "il picconatore" e anche Forattini lo disegnava sempre col piccone.  
+Era soprannominato "il picconatore" e anche Forattini lo disegnava sempre col piccone in mano. Papà aveva tutti i libri di Forattini.  
 
 Esce **Super Mario Bros.** per NES, definendo lo standard moderno dei videogiochi platform a scorrimento orizzontale.  
 Per quanto non apprezzassi il mondo Nintendo, questo gioco è un altra opera classica che merita tutto il rispetto.
 
 Intel presenta l'**80386**, CPU che porta l'architettura x86 a 32 bit.  
-Dopo il 286, in casa abbiamo avuto almeno fino al 1995 un 386DX-40, che era una variante AMD a 40MHz appunto, quindi un po' più veloce dei 33MHz massimi dell'originale Intel; ricordo che ci usavo Deluxe Paint II, Windows 3.1, e tanti videogame.  
+Dopo il 286, in casa abbiamo avuto almeno fino al 1995 un 386DX-40, che era una variante AMD a 40MHz appunto, quindi un po' più veloce dei 33MHz massimi dell'originale Intel; ci usavo Deluxe Paint II, Windows 3.1, e naturalmente tanti videogame.  
 
 
 
@@ -272,7 +272,7 @@ Nei PC gli antivirus più famosi sotto DOS diventarono presto quelli della McAfe
 Esce **The Legend of Zelda** su Nintendo, il primo di una delle saghe più famose della storia dei videogiochi.  
 Non ci ho mai giocato, ma dev'essere una gran bella storia, ci hanno fatto non so quanti capitoli.  
 
-IBM lancia il PC Convertible, il suo primo computer portatile dotato dei nuovi **floppy disk rigidi da 3,5 pollici** da 720 KB al posto dei vecchi dischi flessibili (i veri "floppy" appunto) da 5,25 pollici.  
+IBM lancia il PC Convertible, il suo primo computer portatile dotato dei nuovi **floppy disk rigidi _(nota l'ossimoro)_ da 3,5 pollici** da 720 KB al posto dei vecchi dischi flessibili ("floppy" per davvero) da 5,25 pollici.  
 Anche i 3,5" si potevano forare con un accessorio meccanico per ottenere dei floppy (molto inaffidabili) con il doppio di capacità, 1,44MB, ma lo spazio raddoppiava tutto sulla stessa facciata, non serviva girarli sottosopra come i 5,25".  
 Più tardi nella storia sarebbe uscito anche lo standard a 2,88MB, di nuovo "il doppio", ma ormai era tardi, giravano già i gli ZIP disk (pochi) e soprattutto i CDROM.  
 

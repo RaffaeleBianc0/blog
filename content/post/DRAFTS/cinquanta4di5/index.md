@@ -10,9 +10,8 @@ image: "images/cover.jpeg"
 syndication:
   # - "https://mastodon.uno/@raffaelebianco/?"
   # - "https://bsky.app/profile/raffaelebianco.bsky.social/post/?"
-  # - "https://www.facebook.com/raffaelebianco/posts/?"
   # - "https://www.threads.com/@raffaelebianc0/post/?"
-  # - "https://www.instagram.com/p/?"
+  # - "https://raffaelebianco.tumblr.com/post/?"
   # - "https://x.com/RaffaeleBianco/status/?"
 draft: true
 ---
@@ -20,6 +19,11 @@ draft: true
 
 
 Quarto post della serie "Cinquanta", che ho iniziato a scrivere appena diventato cinquantenne. 
+
+> **Puntate precedenti:**  
+> Parte 1/5: [Cinquanta (1976-1986)]({{< ref "cinquanta1di5" >}})  
+> Parte 2/5: [Cinquanta (1987-1996)]({{< ref "cinquanta2di5" >}})  
+> Parte 3/5: [Cinquanta (1997-2006)]({{< ref "cinquanta3di5" >}})  
 
 
 

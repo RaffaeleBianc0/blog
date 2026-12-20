@@ -1,8 +1,8 @@
 ---
 title: "Cinquanta (1997-2006)"
 description: "Cose successe durante i miei primi 50 anni (parte 3/5)"
-date: "2026-12-13"
-lastmod: "2026-12-20"
+date: 2026-12-13
+lastmod: 2026-12-20
 categories: 
   - "amarcord"
   - "tecnologia"
@@ -10,9 +10,8 @@ image: "images/cover.jpeg"
 syndication:
   # - "https://mastodon.uno/@raffaelebianco/?"
   # - "https://bsky.app/profile/raffaelebianco.bsky.social/post/?"
-  # - "https://www.facebook.com/raffaelebianco/posts/?"
   # - "https://www.threads.com/@raffaelebianc0/post/?"
-  # - "https://www.instagram.com/p/?"
+  # - "https://raffaelebianco.tumblr.com/post/?"
   # - "https://x.com/RaffaeleBianco/status/?"
 draft: true
 ---
@@ -21,18 +20,28 @@ draft: true
 
 Terzo post della serie "Cinquanta", che ho iniziato a scrivere appena diventato cinquantenne.
 
+> **Puntate precedenti:**  
+> Parte 1/5: [Cinquanta (1976-1986)]({{< ref "cinquanta1di5" >}})  
+> Parte 2/5: [Cinquanta (1987-1996)]({{< ref "cinquanta2di5" >}})
+
 
 
 # 1997
 
-L'UK restituisce Hong Kong alla Cina, muore la principessa Diana, atterra su Marte la navetta Mars Pathfinder.
+L'UK restituisce Hong Kong alla Cina, muore la principessa Diana, la missione Mars Pathfinder porta su Marte un rover che inizia l'esplorazione del pianeta muovendosi sulla superficie autonomamente, Steve Jobs rientra in Apple, viene pubblicato il primo standard Wi-Fi.  
 
 Il supercomputer IBM **Deep Blue** batte il campione del mondo di scacchi Garri Kasparov, segnando uno spartiacque simbolico nella storia dell'intelligenza artificiale.  
-C'è stato un periodo nel quale ho provato a giocare a scacchi, ma serve un avversario e gli unici che avevo a portata di mano erano mia sorella e un mio amico, entrambi molto più bravi di me per cui perdevo sempre e ho lasciato perdere (ricordiamoci sempre il discorso della tenacia).
+C'è stato un periodo nel quale ho provato a giocare a scacchi, ma perdevo praticamente sempre qualunque fosse l'avversario, e presto ho lasciato perdere (ricordiamoci sempre il discorso della tenacia). Però sono davvero un gioco geniale, e come con la Matematica anche se sono una schiappa porto profondo rispetto e ammirazione per la materia in sé e per chi sa padroneggiarla.
 
-Nel settore informatico debutta **Clippy** (l'assistente animato di Microsoft Office 97, destinato a diventare tanto iconico quanto odiato), viene pubblicato il primo standard **Wi-Fi (IEEE 802.11)**, Reed Hastings e Marc Randolph fondano **Netflix** (inizialmente come servizio di noleggio DVD per posta), mentre sul fronte climatico viene firmato il **Protocollo di Kyoto** e Steve Jobs rientra in **Apple** ponendo le basi per il rilancio dell'azienda.
+Debutta **Clippy**, lo stramaledetto assistente animato dentro a Microsoft Office 97: tasto destro disabilita, senza pietà. Di fronte a questo tipo di puttanate penso sempre alle persone stipendiate che si riuniscono in meeting per decidere di farle, in questo caso hanno deciso che ad un word processor servono i personaggini coccolosi da far comparire sopra al foglio. Sogno un universo dove non esistano più reparti marketing nel mondo dell'informatica.
+
+Viene fondata **Netflix**, inizialmente come servizio di noleggio DVD per posta.  
+Oggi è il nome principale dello streaming, la tecnologia che ha portato a casa di tutti film e serie tv tramite Internet e "in prestito": paghi poco e guardi facilmente, una gran cosa rispetto a noleggiare DVD o scaricare file dalle reti P2P; per contro, nulla è tuo, e nulla resta a catalogo per sempre: se hai qualche contenuto che ti piacerebbe conservare o aver la sicurezza di poter riguardare quando vuoi, è necessario un piano B.
+
+
 
 # 1998, cambio Università
+
 
 Viene fondata **Google** da Larry Page e Sergey Brin in un garage di Menlo Park, partendo dall'algoritmo *PageRank* che cambierà per sempre il modo di cercare informazioni sul Web (nota: avevi indicato la voce due volte nell'elenco).
 

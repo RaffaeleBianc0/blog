@@ -30,6 +30,7 @@ syndication:
   - "https://www.facebook.com/raffaelebianco/posts/?"
   - "https://www.threads.com/@raffaelebianc0/post/?"
   - "https://www.instagram.com/p/?"
+  - "https://raffaelebianco.tumblr.com/post/?"
   - "https://x.com/RaffaeleBianco/status/?"
 draft: true
 ---
