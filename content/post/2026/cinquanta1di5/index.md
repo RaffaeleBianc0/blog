@@ -153,8 +153,8 @@ Nasce l'**IBM PC 5150**, basato su CPU Intel 8088 e sistema operativo PC-DOS / M
 # 1982, inizio le elementari
 
 Andavo bene alle elementari, ma senza studiare granché. Questa sproporzione tra sforzi e risultati sul lungo periodo si è rivelata una zavorra, avrei voluto imparare la tenacia, da piccolo.  
-Per esempio andavo bene in matematica, mi ricordo che mi inventavo esercizi extra per fare esperimenti con i numeri, non so la maestra ci dava da calcolare 125+92, e io sotto ci aggiungevo un'altra addizione "bella da vedere" come 123456789+234567890, 99999999+10203040 e cose così, e mi piaceva vedere se anche il risultato era "bello". Alle superiori sono stato rimandato in matematica 2 volte, poi ho fatto Ingegneria Informatica superando con fatica gli esami di matematica, tanto per tornare sul tema di cui sopra. Però è una disciplina di cui ho sempre avuto totale rispetto, e ancora oggi ogni tanto mi guardo volentieri qualche contenuto divulgativo sul tema.  
-Non so in quale anno delle elementari, ma credo negli ultimi, disegnavo automobili, cruscotti di automobili, cerchioni di automobili, e quadranti di orologi digitali su un quadernetto A5 a quadretti che tenevo sempre nella cartella. Incredibile come esattamente gli stessi temi continuino ad appassionarmi ancora oggi: la fissa per i cerchi in lega grandi come primo elemento che migliora l'estetica di qualunque auto, per l'ergonomia dei cruscotti ben progettati, e per le watchfaces che ho meticolosamente selezionato per il mio smartwatch.  
+Per esempio andavo bene in matematica: su un quadernetto a parte mi inventavo operazioni per fare esperimenti con i numeri, per esempio 123456789+234567890, 99999999+10203040 e cose così, operazioni "belle", e mi piaceva risolverle per vedere se anche il risultato era "bello". Poi però alle superiori sono stato rimandato in matematica 2 volte, e dopo ho fatto Ingegneria Informatica superando soprattutto gli esami di matematica con fatica. Però è una disciplina di cui ho sempre avuto totale rispetto, e ancora oggi ogni tanto mi guardo volentieri qualche contenuto divulgativo sul tema.  
+Sempre alle elementari, credo negli ultimi anni, disegnavo poi automobili, cruscotti di automobili, cerchioni di automobili, e quadranti di orologi digitali su un quadernetto A5 a quadretti che tenevo sempre nella cartella. Incredibile come esattamente gli stessi temi continuino ad appassionarmi ancora oggi: la fissa per i cerchi in lega grandi come primo elemento che migliora l'estetica di qualunque auto, per l'ergonomia dei cruscotti ben progettati, e per le watchfaces che ho meticolosamente selezionato per il mio smartwatch.  
 E alle elementari ho iniziato anche a suonare la batteria, solo sul banco di scuola però. La maestra mi richiamava spesso per questa cosa. Qualche compagno provava a fare la stessa cosa ma non gli veniva.
 
 Esce Thriller di Michael Jackson, l'Italia vince ai mondiali di calcio.  
@@ -165,18 +165,18 @@ Il primo CD entrato in casa anni più tardi insieme al nuovo lettore CD da colle
 Esce Tron, il primo film a fare uso estensivo di **computer grafica 3D**.  
 Il primo esempio di grafica 3D della mia vita è stato probabilmente il videogame [International 3D Tennis](https://it.wikipedia.org/wiki/International_3D_Tennis) su C64, uscito molti anni dopo, oltremodo lento quindi non "divertente" nel senso che uno si aspetta normalmente da un videogame di tennis, ma il fatto di essere 3D autentico (anche se puramente vettoriale) era rivoluzionario.  
 
-Nasce lo standard **MIDI**, che consentirà di far dialogare tra loro strumenti musicali elettronici come tastiere, PC, controller vari.  
-Mi è servito almeno 20 anni più tardi solo per ricevere il tempo nel mio metronomo elettronico Yamaha quando suonavo la batteria a click, sincronizzato con le basi eseguite dal tastierista.  
+Nasce lo standard **MIDI**, che consentirà di far dialogare tra loro strumenti musicali elettronici come tastiere, drum machines, PC e controller vari.  
+Mi è servito almeno 15 anni più tardi solo per ricevere il tempo nel mio metronomo elettronico quando suonavo la batteria a click, sincronizzato con le basi eseguite dal tastierista.  
 
 Autodesk lancia **AutoCAD 1.0**, il software che porterà la progettazione CAD nei personal computer, antesignano dei software CAD 3D con cui ho a che fare (tangenzialmente) nel mio lavoro dal 2003.  
 
 Definizione di **TCP/IP** come protocollo principale di ARPANET, ed ancora oggi alla base di tutte le reti di computer, compreso Internet, di cui suppongo abbiate sentito parlare.  
 
 Ma soprattutto il **Commodore 64** invade il mercato e la mia infanzia, e diventerà il computer più venduto nella storia dell'informatica.  
-L'uso che ne ho fatto per il 99% del tempo sono stati i videogames, figurarsi, ma su questo penso che scriverò un post dedicato con la mia personale Top 10 o qualcosa del genere. Qua dico solo che i primi 2 giochi che ricordo di aver visto sul C64 di papà furono [Slalom](https://www.youtube.com/watch?v=WW07MEbhqRs) e [Frogger](https://www.youtube.com/watch?v=nJGqiV-C9Rc), probabilmente uno o due anni dopo rispetto all'uscita.  
+L'uso che ne ho fatto per il 99% del tempo sono stati i videogames, figurarsi, ma su questo penso che scriverò un post dedicato con la mia personale Top 10 o qualcosa del genere. Qua dico solo che i primi 2 giochi che ricordo di aver visto sul C64 di papà furono [Slalom](https://www.youtube.com/watch?v=WW07MEbhqRs) e [Frogger](https://www.youtube.com/watch?v=nJGqiV-C9Rc), probabilmente uno o due anni dopo rispetto all'uscita del C64.  
 La qualità dei giochi si sarebbe impennata in modo incredibile negli anni successivi.
 
-Esce nello stesso anno anche lo **Sinclair ZX Spectrum**, il rivale diretto del C64, di cui ho visto solamente un esemplare in vita mia (era molto diffuso in UK, ma qua da noi pochetto).  
+Esce nello stesso anno anche lo **Sinclair ZX Spectrum**, il rivale diretto del C64, di cui ho visto solamente un esemplare in vita mia, perché era molto diffuso in UK, ma qua da noi pochetto.  
 
 
 
@@ -187,11 +187,11 @@ Arresto di Enzo **Tortora**, di cui non ricordo assolutamente nulla ma per qualc
 Esce l'**Apple Lisa**, il primo personal computer commerciale con interfaccia grafica e mouse, che come spesso accade in casa Apple è tecnicamente ok ma esageratamente costoso: 10000$ (del 1983, che equivalgono a circa 32500$ del 2026).  
 
 Microsoft rilascia **Word 1.0** per MS-DOS, e annuncia i lavori in corso su **Windows 1.0**.  
-Come word processor su MS-DOS, anni dopo alle superiori usavo il concorrente WordPerfect, che al tempo era giudicato migliore di Word: la scrittura su schermo a caratteri, rigorosamente non-WYSIWYG, per poi stampare su stampante ad aghi ottenendo font e impaginazione desiderati, è stata un'esperienza particolare.  
+Come word processor su MS-DOS, alle superiori per fare le tesine usavo il concorrente WordPerfect, che al tempo era giudicato migliore di Word: la scrittura su schermo a caratteri, rigorosamente non-WYSIWYG, per poi stampare su stampante ad aghi ottenendo font e impaginazione desiderati, è stata un'esperienza particolare.  
 Windows 1.0 credo di averlo provato sul PC di un amico, quando si smanettava con DOS, GWBasic e Turbo Pascal, ma mi sembrava totalmente inutile - e probabilmente era vero al tempo.  
 
 Viene approvato per l'uso commerciale il **primo telefono cellulare portatile**, il "mattone" Motorola DynaTAC 8000X.  
-Il primo cellulare che avrei usato invece arrivò durante l'università, ed era sempre un Motorola.  
+Il primo cellulare che avrei usato io invece arrivò all'inizio dell'Università, per chiamare comodamente a casa una volta alla settimana; era sempre un Motorola.  
 
 Philips/Sony definiscono lo standard Yellow Book per usare il Compact Disc come supporto dati (**CD-ROM**).  
 Quanti ne avrei masterizzati una quindicina d'anni più tardi, soprattutto le mitiche compilation pirata [Twilight](https://it.wikipedia.org/wiki/Twilight_(CD-ROM)).

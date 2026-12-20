@@ -25,13 +25,10 @@ Terzo post della serie "Cinquanta", che ho iniziato a scrivere appena diventato 
 
 # 1997
 
-Il Regno Unito effettua la **restituzione di Hong Kong alla Cina**, segnando la fine del dominio coloniale britannico sulla città sotto il principio "un Paese, due sistemi".
+L'UK restituisce Hong Kong alla Cina, muore la principessa Diana, atterra su Marte la navetta Mars Pathfinder.
 
-La **morte di Diana Spencer** a Parigi, seguita da un'ondata mediatica globale senza precedenti, trasforma il rapporto tra stampa, celebrità e opinione pubblica.
-
-Su Marte avviene l'**atterraggio di Mars Pathfinder**, che deposita sul pianeta rosso il piccolo rover *Sojourner*, dimostrando che è possibile esplorare altri pianeti con missioni più economiche e agili rispetto al passato.
-
-Il supercomputer IBM **Deep Blue** batte il campione del mondo di scacchi Garri Kasparov nell'intero match di rivincita, segnando uno spartiacque simbolico nella storia dell'intelligenza artificiale applicata.
+Il supercomputer IBM **Deep Blue** batte il campione del mondo di scacchi Garri Kasparov, segnando uno spartiacque simbolico nella storia dell'intelligenza artificiale.  
+C'è stato un periodo nel quale ho provato a giocare a scacchi, ma serve un avversario e gli unici che avevo a portata di mano erano mia sorella e un mio amico, entrambi molto più bravi di me per cui perdevo sempre e ho lasciato perdere (ricordiamoci sempre il discorso della tenacia).
 
 Nel settore informatico debutta **Clippy** (l'assistente animato di Microsoft Office 97, destinato a diventare tanto iconico quanto odiato), viene pubblicato il primo standard **Wi-Fi (IEEE 802.11)**, Reed Hastings e Marc Randolph fondano **Netflix** (inizialmente come servizio di noleggio DVD per posta), mentre sul fronte climatico viene firmato il **Protocollo di Kyoto** e Steve Jobs rientra in **Apple** ponendo le basi per il rilancio dell'azienda.
 
