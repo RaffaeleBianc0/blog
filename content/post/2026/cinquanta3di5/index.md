@@ -157,12 +157,13 @@ Lo ho usato tantissimo, a lavoro ma anche per uso personale. Aveva una qualità 
 
 
 
-# 2004, inizio carriera
+# TODO: 2004, inizio carriera
 
-Avevo già fatto un paio di lavori brevi prima del 2004, ma è questo l'anno in cui vengo assunto per fare il lavoro che faccio ancora oggi, anche se in un'altra azienda.  
-Inizio part-time, perché nel frattempo sto ancora studiando.  
+Avevo già fatto un paio di lavori prima del 2004, ma è questo l'anno in cui vengo assunto per fare il lavoro che faccio ancora oggi, anche se in un'altra azienda. Inizio part-time, perché nel frattempo sto ancora studiando.  
+L'occasione nasce chiacchierando con l'amico di un amico. Praticamente tutti i lavori che ho fatto sono partiti da una chiacchiera, quindi immagina il fastidio nel pensare alle ore spese per aggiornare il CV e fare i colloqui in giro.  
+Il mestiere che faccio mi piace, perché mi consente di applicare tante competenze informatiche diverse (un po' di sistemistica, un po' di database, un po' di CAD 3D, un po' di scripting, un po' di sviluppo)
 
-TODO: 
+
 
 Dieci nuovi Stati entrano a far parte dell'Unione Europea.  
 Uno **tsunami nell'Oceano Indiano** provoca centinaia di migliaia di vittime lungo le coste di Indonesia, Thailandia, Sri Lanka e India.
