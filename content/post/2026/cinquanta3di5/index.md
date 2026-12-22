@@ -186,12 +186,12 @@ E poi il motore anti-spam efficace come pochi, non sbaglia un colpo, non passa q
 E poi l'integrazione con gli altri strumenti Google, come Calendario, Meet, Maps, Gemini, tutto che "dialoga" per agevolare la vita.  
 Insomma: "è solo la mail", ma è ancora oggi un cardine della mia identità digitale, con un livello di servizio "alla Google", cioè imbattibile.
 
-# TODO: 
-Nasce **Ubuntu**, la distribuzione Linux pensata per rendere il sistema operativo accessibile a un pubblico più ampio
+Nasce **Ubuntu**, la distribuzione Linux pensata per rendere il sistema operativo accessibile a un pubblico più ampio.  
+Più di qualche volta ho sentito usare il nome "Ubuntu" quasi come sinonimo di "Linux" da chi non ci ha mai messo le mani, forse il nome è così strano da restare impresso più facilmente.  
 
-Debutta il **Nintendo DS**
-
-Viene fondato **Flickr** nel pieno della nascente era del cosiddetto Web 2.0.
+Debutta il **Nintendo DS**, la console portatile più venduta di sempre.  
+"DS" perché era "Dual Screen", quello in alto era il principale, e quello sotto era pure touch: un'altra piccola rivoluzione di Nintendo, che sarà pure fissata coi giochi troppo carini e coccolosi per i miei gusti, però quanto a innovazione ha sempre insegnato tante cose ai concorrenti.  
+C'era [una card](https://it.wikipedia.org/wiki/R4_Revolution) che consentiva di inserire una micro-sd farcita di giochi pirata e software homebrew, ci ho fatto lunghe partite a vari Tony Hawk, GTA, e provato gli emulatori di Game Boy e di C64. Bell'aggeggio davvero!
 
 
 
@@ -200,7 +200,10 @@ Viene fondato **Flickr** nel pieno della nascente era del cosiddetto Web 2.0.
 L'uragano Katrina colpisce violentemente e sommerge New Orleans.  
 Benedetto XVI succede a Giovanni Paolo II.  
 
-Tre ex dipendenti di PayPal lanciano **YouTube**, trasformando per sempre la fruizione dei video online e dando origine all'era dei contenuti generati dagli utenti.
+# TODO: 
+Tre ex dipendenti di PayPal lanciano **YouTube**, trasformando per sempre la fruizione dei video online e dando origine all'era dei contenuti generati dagli utenti.  
+Da qualche anno è la cosa che guardo più spesso sulla TV, ultimamente tramite [SmartTube](https://smarttubeapp.github.io/) che è nettamente migliore rispetto alla app ufficiale.  
+Di YT sono impressionanti le statistiche: vengono caricate oltre 500 ore di video al minuto (circa 720.000 ore al giorno); per guardare solo la roba caricata in un singolo giorno servirebbero più di 80 anni di fila; ha 2,7 miliardi di utenti mensili, e 1 miliardo di ore guardate ogni giorno solo sugli schermi TV; nel 2025 il giro d’affari complessivo (tra pubblicità e abbonamenti) ha superato i 60 miliardi di dollari, più di Netflix; il 99% del materiale caricato non lo guarderà mai nessuno, ma l'infrastruttura deve comunque contenere l'intero archivio.  
 
 Linus Torvalds crea **Git** in pochi giorni per gestire lo sviluppo del kernel Linux, dando vita al sistema di controllo versione distribuito più diffuso al mondo; 
 
