@@ -159,11 +159,11 @@ Lo ho usato tantissimo, a lavoro ma anche per uso personale. Aveva una qualità 
 
 # TODO: 2004, inizio carriera
 
-Avevo già fatto un paio di lavori prima del 2004, ma è questo l'anno in cui vengo assunto per fare il lavoro che faccio ancora oggi, anche se in un'altra azienda. Inizio part-time, perché nel frattempo sto ancora studiando.  
-L'occasione nasce chiacchierando con l'amico di un amico, come praticamente tutti i lavori che ho fatto - quindi immagina che fastidio pensare alle ore spese per aggiornare CV e fare colloqui.  
-Il mestiere che faccio mi piace, perché mi consente di applicare tante competenze informatiche diverse (amministrazione Windows, database, CAD 3D, scripting, sviluppo, un po' di ogni cosa), e anche di mixarle con un po' di relazione con le persone.
-
-
+Avevo già fatto un paio di lavori per brevi periodi prima del 2004, e un po' di "stage informale" per qualche mese prima di essere assunto (part-time all'inizio, perché devo finire l'Università) per fare il lavoro che diventerà la mia professione.  
+L'occasione nasce chiacchierando con l'amico di un amico, come praticamente tutti i lavori che ho fatto. Ore dedicate a rifinire il CV e fare colloqui, ma le relazioni autentiche vincono sempre.  
+Inizio occupandomi di CAD 3D, un mondo interessante fino a quando non devi affrontare i problemi veri dei clienti che lo usano, su temi di meccanica di cui non me ne è mai fregato nulla, come la piegatura delle lamiere, gli standard di foratura, gli standard delle minuterie, e cento altre cose distantissime dall'informatica.  
+Per fortuna il mio responsabile ci vede lungo, e mi mette all'opera sul primo PDM della mia vita. I PDM sono software per gestire documenti e dati collegati a questi documenti, soprattutto in abbinamento al CAD 3D che trattavamo: i dati diventano il cardine, questa è informatica e non più meccanica, questo _sì_ che mi interessa, sempre di più, fino ad abbandonare la parte CAD e dedicarmi 100% al PDM per tanti anni, prima come tecnico applicativo, poi per svilupparci delle procedure, poi per farci anche un po' di prevendita e di consulenza. Quasi 20 anni più avanti, alla ricerca di qualche stimolo nuovo, cambierò azienda e mi occuperò di un PLM, una classe di software che gestisce l'intero ciclo di vita del prodotto anche al di fuori dell'ambito progettazione.
+Il mestiere che faccio mi piace perché posso applicare competenze informatiche diverse apprese nei momenti più diversi della vita, anche prima di lavorare (amministrazione Windows, database, CAD 3D, sviluppo, un po' di ogni cosa), e di mixare tutto con un aspetto relazionale con le persone (colleghi e clienti) che decisamente arricchisce l'esperienza complessiva.
 
 Dieci nuovi Stati entrano a far parte dell'Unione Europea.  
 Uno **tsunami nell'Oceano Indiano** provoca centinaia di migliaia di vittime lungo le coste di Indonesia, Thailandia, Sri Lanka e India.
