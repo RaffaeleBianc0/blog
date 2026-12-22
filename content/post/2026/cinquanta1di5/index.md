@@ -20,6 +20,13 @@ syndication:
 
 
 
+> **Tutte le puntate:**  
+> Parte 1/5: [Cinquanta (1976-1986)]({{< ref "cinquanta1di5" >}})  
+> Parte 2/5: [Cinquanta (1987-1996)]({{< ref "cinquanta2di5" >}})  
+> Parte 3/5: [Cinquanta (1997-2006)]({{< ref "cinquanta3di5" >}})  
+
+
+
 Compio 50 anni.  
 
 Non c'è miglior occasione per una piccola serie di post [amarcord]({{< ref "/categories/amarcord" >}}), dentro ai quali ricordarmi qualcuno degli eventi importanti accaduti ogni anno nel mondo, ovviamente con il focus sugli eventi a [tema tecnologico]({{< ref "/categories/tecnologia" >}}) perché questo non è un blog di cucito.  

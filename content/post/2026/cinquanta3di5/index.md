@@ -1,8 +1,8 @@
 ---
 title: "Cinquanta (1997-2006)"
 description: "Cose successe durante i miei primi 50 anni (parte 3/5)"
-date: 2026-12-13
-lastmod: 2026-12-20
+date: 2026-12-22
+lastmod: 2026-12-22
 categories: 
   - "amarcord"
   - "tecnologia"
@@ -13,16 +13,17 @@ syndication:
   # - "https://www.threads.com/@raffaelebianc0/post/?"
   # - "https://raffaelebianco.tumblr.com/post/?"
   # - "https://x.com/RaffaeleBianco/status/?"
-draft: true
+# draft: true
 ---
 
 
 
 Terzo post della serie "Cinquanta", che ho iniziato a scrivere appena diventato cinquantenne.
 
-> **Puntate precedenti:**  
+> **Tutte le puntate:**  
 > Parte 1/5: [Cinquanta (1976-1986)]({{< ref "cinquanta1di5" >}})  
-> Parte 2/5: [Cinquanta (1987-1996)]({{< ref "cinquanta2di5" >}})
+> Parte 2/5: [Cinquanta (1987-1996)]({{< ref "cinquanta2di5" >}})  
+> Parte 3/5: [Cinquanta (1997-2006)]({{< ref "cinquanta3di5" >}})  
 
 
 
@@ -69,6 +70,7 @@ Oggi sembra 'na cafonata di plasticone, ma se lo si metteva a confronto con i pa
 Eccola, la cartolina.  
 Scelgo di fare il servizio civile, incrocio le dita, e per fortuna mi chiamano a farlo proprio per il Comune di Oderzo: non potevo cascare meglio.  
 Dal punto di vista del percorso di vita, sono stati 10 mesi buttati via, che hanno intralciato la mia già troppo lenta carriera di studente. C'è di buono che almeno ho avuto occasione di dare una mano a persone che ne avevano bisogno, di conoscere un po' di amici nuovi, e di girare per le strade del mio paese (cosa che in generale ho sempre fatto poco).  
+E' anche il periodo in cui accompagno alcuni amici verso la perdizione che è il gaming su PC. Nei nostri assemblati sono installati gli AMD K6, mezzo giga di RAM, hard disk da 4 GB; io giro col MistoMare, formatto, installo tutto, preparo ICQ, e "ti ho messo qualche gioco... se vuoi provarli... magari ti piace" 😏 A distanza di 25+ anni ci ricordiamo ancora volentieri di quel periodo, si è imparato molto, e ci si è divertiti ancora di più.
 
 La popolazione mondiale raggiunge convenzionalmente i 6 miliardi di persone.  
 Esplode la guerra del Kosovo.  
@@ -199,32 +201,37 @@ C'era [una card](https://it.wikipedia.org/wiki/R4_Revolution) che consentiva di 
 
 L'uragano Katrina colpisce violentemente e sommerge New Orleans.  
 Benedetto XVI succede a Giovanni Paolo II.  
+Microsoft distribuisce **Xbox 360**.  
 
-# TODO: 
 Tre ex dipendenti di PayPal lanciano **YouTube**, trasformando per sempre la fruizione dei video online e dando origine all'era dei contenuti generati dagli utenti.  
 Da qualche anno è la cosa che guardo più spesso sulla TV, ultimamente tramite [SmartTube](https://smarttubeapp.github.io/) che è nettamente migliore rispetto alla app ufficiale.  
 Di YT sono impressionanti le statistiche: vengono caricate oltre 500 ore di video al minuto (circa 720.000 ore al giorno); per guardare solo la roba caricata in un singolo giorno servirebbero più di 80 anni di fila; ha 2,7 miliardi di utenti mensili, e 1 miliardo di ore guardate ogni giorno solo sugli schermi TV; nel 2025 il giro d’affari complessivo (tra pubblicità e abbonamenti) ha superato i 60 miliardi di dollari, più di Netflix; il 99% del materiale caricato non lo guarderà mai nessuno, ma l'infrastruttura deve comunque contenere l'intero archivio.  
 
-Linus Torvalds crea **Git** in pochi giorni per gestire lo sviluppo del kernel Linux, dando vita al sistema di controllo versione distribuito più diffuso al mondo; 
+Linus Torvalds crea **Git** in pochi giorni per gestire lo sviluppo del kernel Linux, dando vita al sistema di controllo versione distribuito più diffuso al mondo.  
+Oggi per la pubblicazione di questo blog entra in gioco anche Git, implementato su GitHub.
 
-Google lancia **Google Maps** (seguito poco dopo da **Google Earth**), 
+Google lancia **Google Maps** (seguito poco dopo da Google Earth).  
+Oggi Maps mi accompagna alla guida in ogni spostamento fuori dal comune in cui vivo, compreso il tragitto casa-lavoro-casa: più di qualche volta mi ha salvato da code chilometriche causate da incidenti o altro, quindi sarebbe stupido non attivarlo, a chi piace stare in coda? Ma in generale: a chi piace metterci di più? "Conosco una strada che ci fa arrivare prima di Maps" è quasi sempre un bias cognitivo.  
 
-Microsoft pubblica **Xbox 360**
-
-Nasce **Reddit**.
+Nasce **Reddit**.  
+Io lo ho scoperto molto tardi.  
+Sono stato appassionato utente di forum durante la mia vita online (su tutti [forum.hwupgrade.it](https://forum.hwupgrade.it) insieme ad alcuni amici di Oderzo); oggi per quanto mi riguarda il ruolo dei forum viene coperto un po' dai gruppi di discussione su Facebook, e molto da Reddit, che su alcuni canali mi regala ancora delle scoperte interessanti, dei punti di vista altrui che aiutano a farsi un'idea molto più ampia su tanti temi, perché l'esperienza di altre persone spesso ha un valore più alto rispetto alle sterili pagine di Wikipedia o alle rimasticazioni accomodanti di qualche AI.
 
 
 
 # 2006, mi laureo
 
-L'Italia vince i Mondiali di calcio in Germania.
+Finalmente finisco gli studi.  
+Ero molto fuori corso, e avendo studiato al teledidattico non avevo dei veri e propri compagni di studio con cui condividere l'evento. Io semplicemente non vedevo l'ora di chiudere il capitolo e sbarazzarmi di questo impegno: stavo già lavorando, il pezzo di carta non mi sarebbe mai servito, e andava semplicemente chiusa questa cosa per poter passare al full-time a lavoro.
 
+L'Italia vince i Mondiali di calcio in Germania.  
 In Iraq viene eseguita la **condanna a morte di Saddam Hussein**.
+Google acquisisce **YouTube**.  
+Nintendo lancia la **Wii**, una console che rinuncia alla corsa all'alta definizione per puntare sui controlli di movimento e conquistare anche stavolta un pubblico trasversale di famiglie e neofiti.
 
-Nasce **Twitter**, che introduce il formato del microblogging a 140 caratteri trasformando il modo in cui circolano notizie in tempo reale e commenti pubblici.
+Nasce **Twitter**, che introduce il formato del microblogging a 140 caratteri e trasforma il modo in cui circolano notizie in tempo reale e commenti pubblici.  
+Per lungo tempo è stato probabilmente il miglior veicolo di informazioni in tempo reale che ci fosse, e il limite a 140 caratteri era una gran cosa, perché come in tante altre cose della vita _less is more_, e anche qua il limite costringeva ad essere creativi e sintetici.  
+Peccato che sia stato acquistato da Elon Musk, rinominato in X (distruggendo inutilmente un brand noto ed efficace), ed enshittificato pure questo per dar spazio a fake news e AI slop.
 
-Amazon lancia **Amazon Web Services (S3 ed EC2)**, inaugurando formalmente l'era moderna del *cloud computing* e permettendo alle aziende di noleggiare spazio di archiviazione e potenza di calcolo su richiesta.
-
-Nintendo lancia la **Wii**, una console che rinuncia alla corsa all'alta definizione per puntare sui controlli di movimento e conquistare un pubblico trasversale di famiglie e neofiti
-
-Google acquisisce **YouTube**.
+Amazon lancia **Amazon Web Services (S3 ed EC2)**, inaugurando l'era moderna del *cloud computing*.  
+Ho sempre guardato con sospetto questa cosa del cloud: ottima soluzione per tanti motivi (condivisione, backup, delega dell'infrastruttura IT), ma immaginarmi interi business vincolati ad una connessione a internet, all'uptime di servizi terzi, e ai cambi arbitrari di condizioni imposti dal fornitore mi ha sempre lasciato perplesso. Personalmente sto tornando quanto possibile ad un modello "local-first" dove possibile - per esempio questo blog è prima di tutto una cartella nel mio PC, e il cloud lo uso per backup e deploy (GDrive e GitHub). E molti documenti Google li ho convertiti in documenti LibreOffice locali, sincronizzati su GDrive ed editabili da Google Documents nel browser in caso di necessità. Il [vendor lock-in](https://it.wikipedia.org/wiki/Vendor_lock-in) è immorale!

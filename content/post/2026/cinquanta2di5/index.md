@@ -2,7 +2,7 @@
 title: "Cinquanta (1987-1996)"
 description: "Cose successe durante i miei primi 50 anni (parte 2/5)"
 date: 2026-12-12
-lastmod: 2026-12-20
+lastmod: 2026-12-22
 categories: 
   - "amarcord"
   - "tecnologia"
@@ -20,9 +20,10 @@ syndication:
 
 Secondo post della serie "Cinquanta", che ho iniziato a scrivere appena diventato cinquantenne.
 
-> **Puntate precedenti:**  
-> Parte 1/5: [Cinquanta (1976-1986)]({{< ref "cinquanta1di5" >}})
-
+> **Tutte le puntate:**  
+> Parte 1/5: [Cinquanta (1976-1986)]({{< ref "cinquanta1di5" >}})  
+> Parte 2/5: [Cinquanta (1987-1996)]({{< ref "cinquanta2di5" >}})  
+> Parte 3/5: [Cinquanta (1997-2006)]({{< ref "cinquanta3di5" >}})  
 
 
 
@@ -236,5 +237,10 @@ Prima dell'USB collegare cose al computer era complicato: c'erano come minimo se
 Vengono pubblicate le specifiche di **CSS**, lo standard ancora oggi usato ovunque che definisce l'estetica delle pagine web separandola dal contenuto vero e proprio.  
 L'invenzione anche in questo caso è geniale e passata sottotraccia, perché rendere il documento adattabile a contesti che l'autore non controlla mette le basi per i layout responsive, l'accessibilità, i temi. Anche questo blog fa uso di questa tecnologia ovviamente: visualizzandolo dal telefono o dal PC vengono applicati due layout radicalmente diversi per il menu e i widget.
 
-A Stanford Larry Page e Sergey Brin avviano il progetto di ricerca **BackRub**, l'antenato diretto di Google.  
-Ne avrai sentito parlare.
+A Stanford Larry Page e Sergey Brin avviano il progetto di ricerca **BackRub**, l'antenato diretto di Google.
+
+Nasce **ICQ**, un software desktop per la messaggistica istantanea.  
+Al tempo c'erano questi software che dicevano agli amici quando eravamo online e che ci consentivano di chattare.  
+Prima che diventassero di moda MSN Messenger e Skype, era mia abitudine installare ICQ nel PC degli amici, creargli l'account, e impostarlo per l'avvio automatico con il PC. Era bellissimo sentirsi in compagnia quando si era online.  
+Qualche anno più tardi sarei passato a Trillian, che aggregava in una unica lista tutti i contatti ICQ, MSN Messenger e Yahoo! Messenger, avendo i contatti sparsi un po' dappertutto era una ottima soluzione.  
+Speravo in un futuro in cui un software come questi fosse automaticamente presente su tutti i PC, per raggiungere chiunque... beh la realtà ha superato la mia fantasia, con Teams pre-installato in Windows 11 che si porta dietro la lista contatti che avevo in Skype, ma soprattutto Whatsapp presente praticamente in tutti smartphone, e gli smartphone presenti praticamente in tutte le tasche. _"Uh-oh!"_
