@@ -157,20 +157,32 @@ Lo ho usato tantissimo, a lavoro ma anche per uso personale. Aveva una qualità 
 
 
 
-# TODO: 2004, inizio carriera
+# 2004, inizio carriera
 
-Avevo già fatto un paio di lavori per brevi periodi prima del 2004, e un po' di "stage informale" per qualche mese prima di essere assunto (part-time all'inizio, perché devo finire l'Università) per fare il lavoro che diventerà la mia professione.  
-L'occasione nasce chiacchierando con l'amico di un amico, come praticamente tutti i lavori che ho fatto. Ore dedicate a rifinire il CV e fare colloqui, ma le relazioni autentiche vincono sempre.  
-Inizio occupandomi di CAD 3D, un mondo interessante fino a quando non devi affrontare i problemi veri dei clienti che lo usano, su temi di meccanica di cui non me ne è mai fregato nulla, come la piegatura delle lamiere, gli standard di foratura, gli standard delle minuterie, e cento altre cose distantissime dall'informatica.  
-Per fortuna il mio responsabile ci vede lungo, e mi mette all'opera sul primo PDM della mia vita. I PDM sono software per gestire documenti e dati collegati a questi documenti, soprattutto in abbinamento al CAD 3D che trattavamo: i dati diventano il cardine, questa è informatica e non più meccanica, questo _sì_ che mi interessa, sempre di più, fino ad abbandonare la parte CAD e dedicarmi 100% al PDM per tanti anni, prima come tecnico applicativo, poi per svilupparci delle procedure, poi per farci anche un po' di prevendita e di consulenza. Quasi 20 anni più avanti, alla ricerca di qualche stimolo nuovo, cambierò azienda e mi occuperò di un PLM, una classe di software che gestisce l'intero ciclo di vita del prodotto anche al di fuori dell'ambito progettazione.
-Il mestiere che faccio mi piace perché posso applicare competenze informatiche diverse apprese nei momenti più diversi della vita, anche prima di lavorare (amministrazione Windows, database, CAD 3D, sviluppo, un po' di ogni cosa), e di mixare tutto con un aspetto relazionale con le persone (colleghi e clienti) che decisamente arricchisce l'esperienza complessiva.
+Avevo già fatto un paio di lavori per brevi periodi prima del 2004, e qualche mese di stage prima di essere assunto (part-time all'inizio, perché dovevo finire l'Università) per fare il lavoro che diventerà la mia professione.  
+L'occasione nasce chiacchierando con l'amico di un amico, come praticamente tutti i lavori che ho fatto. Buffo pensare alle ore dedicate a cesellare il CV e fare colloqui mai servite a nulla, alla fine i contatti personali stravincono sempre.  
+Inizio occupandomi di CAD 3D, un mondo interessante fino a quando non devi affrontare i problemi veri dei clienti su temi di meccanica di cui non me ne è mai fregato nulla, come la piegatura delle lamiere, gli standard di foratura, gli standard delle minuterie, e cento altre cose distanti dal mio mondo.  
+Per fortuna il mio responsabile ci vede lungo, e mi mette all'opera sul primo PDM della mia vita (ne avrei trattati altri 3 negli anni successivi). I PDM sono software per gestire i documenti in azienda e dati collegati a questi documenti, nel nostro caso trattavamo la progettazione CAD 3D quindi i "documenti" erano soprattutto quelli prodotti dal CAD. I dati diventano il cardine, questa è informatica e non più meccanica, questo _sì_ che mi interessa, sempre di più, fino ad abbandonare quasi completamente la parte CAD e dedicarmi 100% al PDM, per tanti anni, prima come tecnico applicativo, poi per svilupparci delle procedure, poi per farci anche un po' di prevendita e di consulenza. Quasi 20 anni più avanti, alla ricerca di qualche stimolo nuovo, cambierò azienda e mi occuperò di PLM, una classe di software che gestisce l'intero ciclo di vita del prodotto anche al di fuori dell'ambito progettazione.
+Questo mestiere mi piace perché posso applicare competenze informatiche diverse (amministrazione Windows, database, CAD 3D, sviluppo, un po' di ogni cosa), mixando questa parte con un aspetto relazionale con colleghi e clienti che decisamente arricchisce l'esperienza complessiva.
 
 Dieci nuovi Stati entrano a far parte dell'Unione Europea.  
-Uno **tsunami nell'Oceano Indiano** provoca centinaia di migliaia di vittime lungo le coste di Indonesia, Thailandia, Sri Lanka e India.
 
-Da Harvard, Mark Zuckerberg lancia **Facebook**.
+Uno **tsunami nell'Oceano Indiano** provoca centinaia di migliaia di vittime lungo le coste di Indonesia, Thailandia, Sri Lanka e India.  
+Mi ha sempre impressionato come il progresso ci abbia portato a dialogare oggi con macchine onniscenti che teniamo in tasca, ma basta un colpo di coda della natura per azzerare totalmente la civiltà.
 
-Google presenta **Gmail**, con un'interfaccia web rivoluzionaria e 1 gigabyte di spazio gratuito.
+Da Harvard, Mark Zuckerberg lancia **Facebook**.  
+Quasi tutti ne diventiamo utenti, chi prima chi dopo, io nel 2007 quando ormai MySpace non se lo badava più nessuno. Ci ho passato tantissime ore, sicuramente troppe.  
+Nel corso del tempo FB acquisisce nuove funzionalità, puoi pubblicarci di tutto: testi lunghi (come i blog), testi brevi (come Twitter/X), foto (come Instagram), video brevi (come TikTok), video lunghi (come YouTube), link (come Digg una volta), ci sono i gruppi (come i forum), ci sono i giochini (come sullo smartphone), insomma è una sandbox che per molti diventa quasi tutto l'internet che utilizzano.  
+Tecnicamente è un lavoro fantastico, ma _s'ha da fattura'_, quindi col passare del tempo l'invasione della profilazione e dell'advertising lenta e progressiva, da sindrome della rana bollita, porta la piattaforma ad essere oggi uno scempio della versione di 20 anni fa, metà di quello che vediamo è pubblicità o contenuti che non seguiamo, un eterno annaspare alla ricerca della nostra attenzione, di farci seguire un account in più, di farci stare un minuto in più a scrollare, _retention-at-all-costs_ per poterci spingere addosso quelle due pubblicità in più e portarsi a casa lo spicciolo anche da noi. Che intanto smettiamo di usarlo, sempre più spesso, passiamo su altre piattaforme o proprio su nessuna, il trend no-social sembra in lenta ma costante crescita, ed è solo un bene per tutti probabilmente.
+
+# TODO: 
+Google presenta **Gmail**.  
+La migliore mailbox ancora oggi, se uno ignora l'aspetto privacy (l'indicizzazione completa dei messaggi applicata per anni, così da ottenere una profilazione perfetta degli utenti sempre agli stessi scopi... il famoso slogan "se non paghi per un prodotto, allora il prodotto sei tu").  
+UN GIGA di spazio per le email, centinaia di volte quello che offrivano i concorrenti, e una interfaccia web molto più veloce e comoda rispetto ai client installati nel PC. Poi la ricerca fulltext istantanea, le etichette invece delle cartelle (è qui che ho imparato  )
+threads
+
+Inizialmente potevi attivare il tuo account solo su invito: un amico me l'ha girato e da allora GMail è la mia mailbox.  
+
 
 Nasce **Ubuntu**, la distribuzione Linux pensata per rendere il sistema operativo accessibile a un pubblico più ampio
 
