@@ -1,8 +1,8 @@
 ---
 title: "Cinquanta (2007-2016)"
 description: "Cose successe durante i miei primi 50 anni (parte 4/5)"
-date: "2026-12-14"
-lastmod: "2026-12-20"
+date: "2026-12-22"
+lastmod: "2026-12-23"
 categories: 
   - "amarcord"
   - "tecnologia"
