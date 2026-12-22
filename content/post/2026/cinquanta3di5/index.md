@@ -13,7 +13,7 @@ syndication:
   # - "https://www.threads.com/@raffaelebianc0/post/?"
   # - "https://raffaelebianco.tumblr.com/post/?"
   # - "https://x.com/RaffaeleBianco/status/?"
-draft: true
+# draft: true
 ---
 
 
