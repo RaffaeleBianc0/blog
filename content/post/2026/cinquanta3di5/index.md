@@ -170,20 +170,23 @@ Dieci nuovi Stati entrano a far parte dell'Unione Europea.
 Uno **tsunami nell'Oceano Indiano** provoca centinaia di migliaia di vittime lungo le coste di Indonesia, Thailandia, Sri Lanka e India.  
 Mi ha sempre impressionato come il progresso ci abbia portato a dialogare oggi con macchine onniscenti che teniamo in tasca, ma basta un colpo di coda della natura per azzerare totalmente la civiltà.
 
-Da Harvard, Mark Zuckerberg lancia **Facebook**.  
-Quasi tutti ne diventiamo utenti, chi prima chi dopo, io nel 2007 quando ormai MySpace non se lo badava più nessuno. Ci ho passato tantissime ore, sicuramente troppe.  
+Mark Zuckerberg lancia **Facebook**.  
+Quasi tutti ne diventiamo utenti, chi prima chi dopo, io nel 2007 quando MySpace era all'apice del proprio successo. Ci ho passato tantissime ore, sicuramente troppe.  
 Nel corso del tempo FB acquisisce nuove funzionalità, puoi pubblicarci di tutto: testi lunghi (come i blog), testi brevi (come Twitter/X), foto (come Instagram), video brevi (come TikTok), video lunghi (come YouTube), link (come Digg una volta), ci sono i gruppi (come i forum), ci sono i giochini (come sullo smartphone), insomma è una sandbox che per molti diventa quasi tutto l'internet che utilizzano.  
-Tecnicamente è un lavoro fantastico, ma _s'ha da fattura'_, quindi col passare del tempo l'invasione della profilazione e dell'advertising lenta e progressiva, da sindrome della rana bollita, porta la piattaforma ad essere oggi uno scempio della versione di 20 anni fa, metà di quello che vediamo è pubblicità o contenuti che non seguiamo, un eterno annaspare alla ricerca della nostra attenzione, di farci seguire un account in più, di farci stare un minuto in più a scrollare, _retention-at-all-costs_ per poterci spingere addosso quelle due pubblicità in più e portarsi a casa lo spicciolo anche da noi. Che intanto smettiamo di usarlo, sempre più spesso, passiamo su altre piattaforme o proprio su nessuna, il trend no-social sembra in lenta ma costante crescita, ed è solo un bene per tutti probabilmente.
+Tecnicamente è un lavoro fantastico, ma _s'ha da fattura'_, quindi col passare del tempo l'invasione della profilazione e dell'advertising lenta e progressiva, da sindrome della rana bollita, porta la piattaforma ad essere oggi uno scempio della versione di 20 anni fa, metà di quello che vediamo sono pubblicità o contenuti che non ci interessano, un eterno annaspare alla ricerca della nostra attenzione, di farci seguire un account in più, di farci stare un minuto in più a scrollare, _retention-at-all-costs_ per poterci spingere addosso quelle due pubblicità in più e portarsi a casa lo spicciolo in più. E noi intanto smettiamo di usarlo sempre più spesso, passiamo su altre piattaforme o proprio su nessuna, perché il trend no-social sembra in lenta ma costante crescita, ed è solo un bene per tutti probabilmente.
+
+Google presenta **Gmail**.  
+E' probabilmente la migliore mailbox ancora oggi a distanza di 20+ anni, se uno ignora l'aspetto privacy, cioè la scansione completa dei tuoi messaggi applicata per anni per da ottenere una profilazione perfetta e poterti spammare la pubblicità con precisione chirurgica.  
+Inizialmente potevi attivare il tuo account solo su invito, un amico me l'ha girato.  
+Al lancio regalava UN GIGA di spazio per le email, centinaia di volte quello che offrivano i concorrenti, uno spazio enorme dove archiviare tutte le email e poterle ricercare con risultati istantanei, come Google Search: la mailbox locale nel computer diventa immediatamente obsoleta, tanto che qualche anno dopo con uno script avrei fatto l'upload di tutto il mio storico email di Outlook dentro a GMail "per avere tutto archiviato in un posto solo" - cosa di rara inutilità, anche se devo dire che ogni tanto dopo una ricerca spuntano fuori messaggi vecchissimi che è bello rileggere, puro distillato di [amarcord]({{< ref "/categories/amarcord" >}}) di cui sono sommelier.  
+Poi l'interfaccia web [AJAX](https://it.wikipedia.org/wiki/AJAX), una novità di quegli anni, super reattiva, molto più veloce e comoda di tutte le altre webmail e addirittura anche dei client installati nel PC.  
+E poi le etichette, anzi è stato proprio con GMail che ho avuto l'illuminazione, la relazione molti-a-molti tra classificazione e messaggio, il paradigma che si rovescia: una conversazione può andare solo in una cartella, ma a volte starebbe bene in due o tre, per esempio se si parla di "acquisto di un PC" dovrei archiviarla in "acquisti" _e anche_ in "PC", con le cartelle non puoi senza creare doppioni, ma se rovesci il modello e invece di "mettere la mail nella cartella" puoi "mettere la categoria nella mail" allora puoi metterle tutte e due, o anche tre o quante ne vuoi. E subito le vecchie cartelle diventano obsolete. E' quello che succede anche in questo blog con le [categorie]({{< ref "/categories" >}}), anche la pagina che stai leggendo appartiene a 2 categorie contemporaneamente.  
+C'è da dire che, con una ricerca così potente, anche categorizzare le email perde molto di significato, infatti quasi sempre la gestione si riduce a una sola scelta sulla conversazione: ELIMINA per le cose ricevute che sicuramente non servirà mai più ritrovare (come le notifiche, o le mailing list), oppure ARCHIVIA per tutto il resto, senza perdere tempo ad etichettare con cura.  
+E poi il motore anti-spam efficace come pochi, non sbaglia un colpo, non passa quasi nulla.  
+E poi l'integrazione con gli altri strumenti Google, come Calendario, Meet, Maps, Gemini, tutto che "dialoga" per agevolare la vita.  
+Insomma: "è solo la mail", ma è ancora oggi un cardine della mia identità digitale, con un livello di servizio "alla Google", cioè imbattibile.
 
 # TODO: 
-Google presenta **Gmail**.  
-La migliore mailbox ancora oggi, se uno ignora l'aspetto privacy (l'indicizzazione completa dei messaggi applicata per anni, così da ottenere una profilazione perfetta degli utenti sempre agli stessi scopi... il famoso slogan "se non paghi per un prodotto, allora il prodotto sei tu").  
-UN GIGA di spazio per le email, centinaia di volte quello che offrivano i concorrenti, e una interfaccia web molto più veloce e comoda rispetto ai client installati nel PC. Poi la ricerca fulltext istantanea, le etichette invece delle cartelle (è qui che ho imparato  )
-threads
-
-Inizialmente potevi attivare il tuo account solo su invito: un amico me l'ha girato e da allora GMail è la mia mailbox.  
-
-
 Nasce **Ubuntu**, la distribuzione Linux pensata per rendere il sistema operativo accessibile a un pubblico più ampio
 
 Debutta il **Nintendo DS**
