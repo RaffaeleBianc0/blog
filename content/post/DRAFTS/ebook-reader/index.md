@@ -1,22 +1,33 @@
 ---
 title: "Ebook reader"
 description: "Come sceglierei un dispositivo per leggere ebook"
-date: "2026-11-23"
-lastmod: "2026-11-23"
+date: 2026-11-23
+lastmod: 2026-12-23
 categories: 
   - "tecnologia"
-image: "images/cover.jpg"
+image: "images/cover-ebook-reader.jpeg"
 draft: true
 ---
 
-Nel 2026 mi sono [reso leggermente più scomodo l'accesso ai social]({{< ref "digital-detox.md" >}}) e [ho migliorato un bel po' il mio vecchio Kindle]({{< ref "kindle.md" >}}). 
- 
-Mi è tornata la voglia di leggere, e mi è venuta anche voglia di cambiare dispositivo.
-  
-Per ora sto resistendo alla compulsione, perché non mi _serve_ in senso stretto fare questo cambio, sto leggendo senza problemi anche con il mio Kindle del 2016.
 
-Ma mi sono informato come se dovessi acquistarlo oggi stesso, e qui condivido le mie considerazioni.  
+
+# TL;DR
+Eink per leggere: perché e come.  
+Tre domande chiave e qualche esempio pratico, per aiutarti a decidere.
+
+
+
+# Introduzione
+
+A metà 2026 mi sono [reso leggermente più scomodo l'accesso ai social]({{< ref "digital-detox.md" >}}) e [ho migliorato un bel po' il mio vecchio Kindle]({{< ref "kindle.md" >}}). 
+ 
+Così mi è tornata la voglia di leggere, e mi è venuta anche voglia di cambiare dispositivo.  
+
+# TODO:
+Mi sono informato per capire dove sarebbe stato come se dovessi acquistarlo oggi stesso, e qui condivido le mie considerazioni.  
 Chissà che tornino utili a chi ha voglia di fare lo stesso acquisto, e magari non sa che oltre ai conosciutissimi Amazon Kindle ci sono altre scelte, secondo me praticamente sempre migliori per vari motivi.
+
+Per i miei [50 anni]({{< ref "cinquanta1di5" >}}) il mio desiderio viene esaudito, e ricevo in regalo un Onyx Boox Go 7 Color (Gen II): quindi ho qualcosa da aggiungere anche per esperienza diretta!
 
 
 
