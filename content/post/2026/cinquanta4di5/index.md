@@ -36,7 +36,9 @@ In Francia viene eletto presidente **Nicolas Sarkozy**, mentre sul piano tecnolo
 
 Apple lancia il primo **iPhone**, ridefinendo completamente il concetto di smartphone grazie all'interfaccia capacitiva multi-touch e al browser web completo in tasca.
 
-Nello stesso anno Amazon lancia il primo **Kindle**, sdoganando la lettura digitale grazie allo schermo e-ink riposante per gli occhi, e Google guida la nascita dell'**Open Handset Alliance** presentando ufficialmente **Android**, destinato a diventare il sistema operativo mobile più diffuso al mondo; sul fronte dei trasporti e delle infrastrutture, in Europa entra in vigore il Trattato di Lisbona (firmato proprio in quell'anno).
+Nello stesso anno Amazon lancia il primo **Kindle**, sdoganando la lettura digitale grazie allo schermo e-ink riposante per gli occhi
+
+Google guida la nascita dell'**Open Handset Alliance** presentando ufficialmente **Android**, destinato a diventare il sistema operativo mobile più diffuso al mondo; sul fronte dei trasporti e delle infrastrutture, in Europa entra in vigore il Trattato di Lisbona (firmato proprio in quell'anno).
 
 # 2008
 
