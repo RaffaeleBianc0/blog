@@ -12,10 +12,12 @@ runs:
         # Aggiorna il riferimento locale a main anche in job dove il checkout era ritenuto obsoleto.
         git fetch origin +refs/heads/main:refs/remotes/origin/main
         # Controlla sia discendenza sia modifiche ai file sorgente.
-        # I tre file esclusi sono registri di stato, quindi un loro commit non invalida il deploy.
+        # I registri social sono esclusi dal controllo sorgente:
+        # possono cambiare senza invalidare l'artefatto o il commit da pubblicare.
         if ! git merge-base --is-ancestor "$GITHUB_SHA" origin/main ||
            ! git diff --quiet "$GITHUB_SHA" origin/main -- . \
-             ':(exclude).bridgy-sent.txt' ':(exclude).bluesky-sent.txt' \
+             ':(exclude).mastodon-sent.txt' ':(exclude).bridgy-sent.txt' \
+             ':(exclude).bluesky-sent.txt' \
              ':(exclude).syndication-pending.json'; then
           echo "::error::La sorgente su main è cambiata: eseguire il workflow sul commit più recente."
           exit 1

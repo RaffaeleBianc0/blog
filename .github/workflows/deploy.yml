@@ -73,8 +73,8 @@ jobs:
           server-dir: ./blog/
           timeout: 120000
 
-  # Ramo Mastodon/Bridgy indipendente dal ramo Bluesky.
-  publish-bridgy:
+  # Ramo Mastodon indipendente dal ramo Bluesky.
+  publish-mastodon:
     needs: [build, deploy]
     runs-on: ubuntu-latest
     permissions:
@@ -88,10 +88,10 @@ jobs:
         with:
           name: ${{ needs.build.outputs.site_artifact }}
           path: public
-      - name: Publish to Bridgy
+      - name: Publish to Mastodon via Micropub
         env:
           BRIDGY_TOKEN: ${{ secrets.BRIDGY_MICROPUB_TOKEN }}
-        run: python3 .github/scripts/publish_bridgy.py
+        run: python3 .github/scripts/publish_mastodon.py
 
   # Legge il feed dell'artifact di build e crea una matrice JSON di post nuovi.
   prepare-bluesky:

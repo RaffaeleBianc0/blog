@@ -14,6 +14,7 @@ class PostMetadata(HTMLParser):
         super().__init__()
         self.image = ""
         self.categories = []
+        self.description = ""
         self.reading_category = False
         self.category = []
 
@@ -22,6 +23,11 @@ class PostMetadata(HTMLParser):
         # Copertina locale pubblicata da Hugo.
         if tag.lower() == "meta" and attrs.get("property", "").lower() == "og:image":
             self.image = attrs.get("content", "").strip()
+        elif tag.lower() == "meta" and (
+            attrs.get("name", "").lower() == "description"
+            or attrs.get("property", "").lower() == "og:description"
+        ):
+            self.description = attrs.get("content", "").strip()
         # Hugo marca le categorie con la classe Microformats p-category.
         elif tag.lower() == "a" and "p-category" in attrs.get("class", "").split():
             self.reading_category = True
@@ -68,8 +74,8 @@ def prepare(sent_file):
             continue
         metadata = PostMetadata()
         metadata.feed(local_file(url, page=True).read_text(encoding="utf-8"))
-        if not metadata.image or not metadata.categories:
-            raise RuntimeError(f"Copertina o categorie non trovate per {url}")
+        if not metadata.image or not metadata.description or not metadata.categories:
+            raise RuntimeError(f"Copertina, descrizione o categorie non trovate per {url}")
         image = local_file(metadata.image)
         if image.suffix.lower() not in {".jpg", ".jpeg", ".png", ".gif", ".webp"}:
             raise RuntimeError(f"Formato copertina non supportato: {image.suffix}")
@@ -77,7 +83,8 @@ def prepare(sent_file):
         cover = f"cover-{len(posts)}{image.suffix.lower()}"
         Path("bluesky-covers").mkdir(exist_ok=True)
         shutil.copyfile(image, Path("bluesky-covers") / cover)
-        posts.append({"url": url, "title": title, "text": f"{title}\n{url}",
+        posts.append({"url": url, "title": title,
+                      "text": f"{title}:\n{metadata.description}\n{url}",
                       "tags": ",".join(metadata.categories), "image": cover})
     # Limite espresso da GitHub Actions per una singola matrice.
     if len(posts) > 256:

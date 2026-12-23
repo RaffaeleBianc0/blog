@@ -10,7 +10,7 @@ import tempfile
 # - PENDING: prenotazioni senza conferma, per bloccare la pubblicazione duplicata;
 # - LOGS: URL già pubblicati con successo confermato.
 PENDING = ".syndication-pending.json"
-LOGS = {"bridgy": ".bridgy-sent.txt", "bluesky": ".bluesky-sent.txt"}
+LOGS = {"mastodon": ".mastodon-sent.txt", "bluesky": ".bluesky-sent.txt"}
 
 
 def git(*args, cwd=None, check=True):
@@ -28,7 +28,8 @@ def require_current_source():
         raise RuntimeError("Il commit del run non è antenato di main; usare un nuovo run.")
     diff = git(
         "diff", "--quiet", sha, "origin/main", "--", ".",
-        ":(exclude).bridgy-sent.txt", ":(exclude).bluesky-sent.txt",
+        ":(exclude).mastodon-sent.txt", ":(exclude).bridgy-sent.txt",
+        ":(exclude).bluesky-sent.txt",
         ":(exclude).syndication-pending.json", check=False,
     )
     if diff.returncode != 0:
@@ -41,6 +42,13 @@ def mutate(directory, operation, platform, url):
     directory = Path(directory)
     log = directory / LOGS[platform]
     sent = log.read_text(encoding="utf-8").splitlines() if log.exists() else []
+    # Migrazione senza duplicati: i vecchi URL registrati con il nome Bridgy restano
+    # considerati già pubblicati su Mastodon.
+    if platform == "mastodon":
+        legacy_log = directory / ".bridgy-sent.txt"
+        if legacy_log.exists():
+            sent.extend(line for line in legacy_log.read_text(encoding="utf-8").splitlines()
+                        if line not in sent)
     pending_path = directory / PENDING
     pending = json.loads(pending_path.read_text(encoding="utf-8")) if pending_path.exists() else []
     entry = {"platform": platform, "url": url}

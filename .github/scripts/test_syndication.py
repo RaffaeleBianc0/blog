@@ -8,7 +8,7 @@ from types import SimpleNamespace
 import unittest
 from unittest.mock import call, patch
 
-import publish_bridgy
+import publish_mastodon
 
 
 # Test usa un remote Git bare temporaneo, così state.py viene esercitato con push e
@@ -75,20 +75,20 @@ class SyndicationStateTest(unittest.TestCase):
         self.assertEqual(json.loads(self.remote_file(state.PENDING)), [])
 
     def test_platforms_preserve_each_others_state(self):
-        # Una prenotazione Bridgy non deve cancellare o confondere una prenotazione Bluesky.
+        # Una prenotazione Mastodon non deve cancellare o confondere una prenotazione Bluesky.
         url = "https://example.invalid/post/"
-        state.update("reserve", "bridgy", url)
+        state.update("reserve", "mastodon", url)
         state.update("reserve", "bluesky", url)
-        state.update("complete", "bridgy", url)
+        state.update("complete", "mastodon", url)
         self.assertEqual(json.loads(self.remote_file(state.PENDING)),
                          [{"platform": "bluesky", "url": url}])
-        self.assertEqual(self.remote_file(".bridgy-sent.txt").splitlines(), [url])
+        self.assertEqual(self.remote_file(".mastodon-sent.txt").splitlines(), [url])
 
     def test_changed_source_blocks_reservation_but_not_completion(self):
         # Complete resta consentito dopo un cambiamento di sorgente, perché deve riconciliare
         # un invio già avvenuto; una nuova prenotazione invece deve essere bloccata.
         url = "https://example.invalid/post/"
-        state.update("reserve", "bridgy", url)
+        state.update("reserve", "mastodon", url)
         self.run_git("fetch", "origin")
         self.run_git("merge", "--ff-only", "origin/main")
         (self.repo / "source.txt").write_text("v2", encoding="utf-8")
@@ -97,7 +97,7 @@ class SyndicationStateTest(unittest.TestCase):
         self.run_git("push", "origin", "main")
         with self.assertRaisesRegex(RuntimeError, "sorgente"):
             state.update("reserve", "bluesky", url)
-        self.assertTrue(state.update("complete", "bridgy", url))
+        self.assertTrue(state.update("complete", "mastodon", url))
 
     def test_retries_after_concurrent_log_push(self):
         # Simula un altro push mentre il test sta aggiornando main: il codice deve rilevare
@@ -113,9 +113,9 @@ class SyndicationStateTest(unittest.TestCase):
             nonlocal raced
             if args[0] == "push" and not raced:
                 raced = True
-                (other / ".bridgy-sent.txt").write_text("https://example.invalid/other/\n",
+                (other / ".mastodon-sent.txt").write_text("https://example.invalid/other/\n",
                                                         encoding="utf-8")
-                self.run_git("add", ".bridgy-sent.txt", cwd=other)
+                self.run_git("add", ".mastodon-sent.txt", cwd=other)
                 self.run_git("commit", "-m", "other publication", cwd=other)
                 self.run_git("push", "origin", "main", cwd=other)
             return original_git(*args, **kwargs)
@@ -123,7 +123,7 @@ class SyndicationStateTest(unittest.TestCase):
         with patch.object(state, "git", side_effect=concurrent_git):
             self.assertTrue(state.update("reserve", "bluesky", "https://example.invalid/post/"))
         self.assertTrue(raced)
-        self.assertEqual(self.remote_file(".bridgy-sent.txt").strip(),
+        self.assertEqual(self.remote_file(".mastodon-sent.txt").strip(),
                          "https://example.invalid/other/")
         self.assertEqual(len(json.loads(self.remote_file(state.PENDING))), 1)
 
@@ -137,6 +137,7 @@ class PrepareBlueskyTest(unittest.TestCase):
         Path("public/p/example").mkdir(parents=True)
         Path("public/p/example/index.html").write_text(
             '<meta property="og:image" content="https://example.invalid/blog/cover.jpg">'
+            '<meta name="description" content="Descrizione">'
             '<a class="p-category">Musica</a>', encoding="utf-8"
         )
         Path("public/cover.jpg").write_bytes(b"cover")
@@ -155,7 +156,8 @@ class PrepareBlueskyTest(unittest.TestCase):
         # Conferma JSON, file cover e comportamento a due passaggi: non-sent poi sent.
         url = "https://example.invalid/blog/p/example/"
         self.assertEqual(prepare_bluesky.prepare("sent.txt"), [{
-            "url": url, "title": "Titolo", "text": f"Titolo\n{url}",
+            "url": url, "title": "Titolo",
+            "text": f"Titolo:\nDescrizione\n{url}",
             "tags": "Musica", "image": "cover-0.jpg",
         }])
         self.assertEqual(Path("bluesky-covers/cover-0.jpg").read_bytes(), b"cover")
@@ -168,7 +170,8 @@ class PrepareBlueskyTest(unittest.TestCase):
             prepare_bluesky.local_file("https://example.invalid/blog/../secret")
 
 
-class PublishBridgyTest(unittest.TestCase):
+class PublishMastodonTest(unittest.TestCase):
+    """Test del ramo Mastodon; il nome Bridgy resta solo nel secret e nell'endpoint."""
     def setUp(self):
         # Mock minimo: feed reale in formato XML e HTML del post, senza rete esterna.
         self.temp = tempfile.TemporaryDirectory()
@@ -193,15 +196,22 @@ class PublishBridgyTest(unittest.TestCase):
         response = unittest.mock.MagicMock()
         response.__enter__.return_value.status = 201
         with (patch.dict(os.environ, {"BRIDGY_TOKEN": "test-token"}),
-              patch.object(publish_bridgy.subprocess, "run",
+              patch.object(publish_mastodon.subprocess, "run",
                            return_value=SimpleNamespace(stdout="")),
-              patch.object(publish_bridgy.time, "sleep"),
-              patch.object(publish_bridgy, "fetch", side_effect=[page, b"image"]),
-              patch.object(publish_bridgy, "update", return_value=True) as update,
-              patch.object(publish_bridgy, "urlopen", return_value=response)):
-            publish_bridgy.main()
+              patch.object(publish_mastodon.time, "sleep"),
+              patch.object(publish_mastodon, "fetch", side_effect=[page, b"image"]),
+              patch.object(publish_mastodon, "update", return_value=True) as update,
+              patch.object(publish_mastodon, "urlopen", return_value=response) as urlopen):
+            publish_mastodon.main()
         self.assertEqual(update.call_args_list,
-                         [call("reserve", "bridgy", url), call("complete", "bridgy", url)])
+                         [call("reserve", "mastodon", url),
+                          call("complete", "mastodon", url)])
+        request = urlopen.call_args.args[0]
+        body = request.data.decode("utf-8")
+        self.assertIn("content=Title%3A%0ADescription", body)
+        self.assertIn("Description", body)
+        self.assertIn(url.replace(":", "%3A").replace("/", "%2F"), body)
+        self.assertIn("photo=https%3A%2F%2Fexample.invalid%2Fimage.jpg", body)
 
     def test_failed_post_leaves_reservation_uncompleted(self):
         # Timeout mockato deve fermare lo script dopo reserve: il test esclude complete,
@@ -210,15 +220,15 @@ class PublishBridgyTest(unittest.TestCase):
                 b'<meta name="description" content="Description">'
                 b'<meta property="og:image" content="https://example.invalid/image.jpg">')
         with (patch.dict(os.environ, {"BRIDGY_TOKEN": "test-token"}),
-              patch.object(publish_bridgy.subprocess, "run",
+              patch.object(publish_mastodon.subprocess, "run",
                            return_value=SimpleNamespace(stdout="")),
-              patch.object(publish_bridgy.time, "sleep"),
-              patch.object(publish_bridgy, "fetch", side_effect=[page, b"image"]),
-              patch.object(publish_bridgy, "update", return_value=True) as update,
-              patch.object(publish_bridgy, "urlopen", side_effect=TimeoutError),
+              patch.object(publish_mastodon.time, "sleep"),
+              patch.object(publish_mastodon, "fetch", side_effect=[page, b"image"]),
+              patch.object(publish_mastodon, "update", return_value=True) as update,
+              patch.object(publish_mastodon, "urlopen", side_effect=TimeoutError),
               self.assertRaises(TimeoutError)):
-            publish_bridgy.main()
-        update.assert_called_once_with("reserve", "bridgy", "https://example.invalid/post/")
+            publish_mastodon.main()
+        update.assert_called_once_with("reserve", "mastodon", "https://example.invalid/post/")
 
 
 if __name__ == "__main__":

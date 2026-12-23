@@ -198,11 +198,19 @@ https://www.RaffaeleBianco.it/blog/index.xml
 Il workflow `.github/workflows/deploy.yml` parte con un push su `main` o manualmente su `main`. Compila Hugo, pubblica via FTP e condivide i nuovi post su Mastodon tramite Bridgy e su Bluesky:
 
 ```text
-build -> deploy -> publish-bridgy
+build -> deploy -> publish-mastodon
                 -> prepare-bluesky -> publish-bluesky (matrice: un job per post)
 ```
 
-I due rami social sono indipendenti dopo il deploy. La matrice Bluesky esegue un job alla volta, ma GitHub non garantisce l'ordine dei job; `fail-fast: false` evita che un post fallito cancelli gli altri. Una matrice conviene perché i post sono variabili e rilanciabili singolarmente; FTP e Bridgy restano job espliciti perché hanno funzioni e dipendenze diverse.
+I due rami social sono indipendenti dopo il deploy. Il ramo Mastodon usa il servizio Micropub/Bridgy solo come trasporto e mantiene nel workflow il nome `publish-mastodon`. La matrice Bluesky esegue un job alla volta, ma GitHub non garantisce l'ordine dei job; `fail-fast: false` evita che un post fallito cancelli gli altri. Una matrice conviene perché i post sono variabili e rilanciabili singolarmente; FTP e Mastodon restano job espliciti perché hanno funzioni e dipendenze diverse.
+
+Il testo pubblicato è composto da titolo seguito da due punti, descrizione sulla riga successiva e URL permanente originale su una riga separata. Mastodon riceve inoltre la copertina come allegato `photo`; Bluesky riceve lo stesso testo e la copertina come media. Bluesky crea automaticamente il collegamento dall'URL presente nel testo; i link preview sono disabilitati dall'uso della media. Nessuno dei due flussi usa URL shortener.
+
+Punti da controllare:
+
+- Mastodon limita la lunghezza del post in base alla singola istanza; titolo + descrizione + URL possono superare il limite. Il workflow non tronca il testo, quindi è preferibile mantenere le descrizioni brevi o aggiungere un controllo di lunghezza prima della pubblicazione.
+- L'URL viene inviato come testo piano. Mastodon e Bluesky dovrebbero riconoscere autonomamente un URL HTTPS originale, ma possono differire nella resa dell'autolink.
+- La copertina deve essere raggiungibile pubblicamente durante il passaggio di Bridgy/Micropub e durante l'upload di Bluesky; altrimenti il singolo job fallisce e resta da recuperare manualmente.
 
 #### Dati e rilanci
 
@@ -214,7 +222,7 @@ I due rami social sono indipendenti dopo il deploy. La matrice Bluesky esegue un
 
 #### Idempotenza social e intervento manuale
 
-Prima dell'invio, il job registra su `main` una prenotazione in `.syndication-pending.json`; dopo il successo aggiunge l'URL al rispettivo `.bridgy-sent.txt` o `.bluesky-sent.txt` e rimuove la prenotazione. Gli aggiornamenti usano fetch e retry in caso di push concorrenti. Un URL già registrato non viene ripubblicato.
+Prima dell'invio, il job registra su `main` una prenotazione in `.syndication-pending.json`; dopo il successo aggiunge l'URL al rispettivo `.mastodon-sent.txt` o `.bluesky-sent.txt` e rimuove la prenotazione. Gli aggiornamenti usano fetch e retry in caso di push concorrenti. Un URL già registrato nel nuovo log o nel precedente `.bridgy-sent.txt` non viene ripubblicato. Il vecchio file può essere mantenuto temporaneamente come compatibilità e eliminato solo dopo il primo push del nuovo nome.
 
 Non esiste una transazione atomica fra Git e i servizi social: un timeout, un errore del servizio, un job interrotto o un push fallito dopo l'invio lasciano una prenotazione dall'esito incerto. I retry automatici dell'action Bluesky sono disabilitati per non ripetere una richiesta dall'esito incerto. Il rilancio si blocca per evitare duplicati, anche se la richiesta potrebbe non essere mai partita. Per recuperare:
 
@@ -226,7 +234,7 @@ Non esiste una transazione atomica fra Git e i servizi social: un timeout, un er
 
 - Configurare i secret `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD`, `BRIDGY_MICROPUB_TOKEN`, `BLUESKY_IDENTIFIER` e `BLUESKY_PASSWORD`; usare credenziali dedicate. Non salvarle nei file.
 - Consentire al `GITHUB_TOKEN` di scrivere su `main` anche in presenza di branch protection/ruleset. Solo i job social richiedono `contents: write`; gli altri usano `contents: read`. Se il push è rifiutato, nessun nuovo invio viene tentato dopo una prenotazione fallita.
-- Controllare i registri esistenti, gli eventuali post pendenti e l'accessibilità delle copertine; provare il recupero prima di inviare post reali. L'invio Bridgy fallisce se pagina o immagine non sono raggiungibili, così può essere rilanciato.
+- Controllare i registri esistenti, gli eventuali post pendenti e l'accessibilità delle copertine; provare il recupero prima di inviare post reali. L'invio Mastodon/Bridgy fallisce se pagina o immagine non sono raggiungibili, così può essere rilanciato.
 - Verificare quota e retention degli artifact, minuti runner e tempo aggiuntivo per i job separati. La matrice supporta al massimo 256 post per run. Eseguire `python -m unittest discover -s .github/scripts -p 'test_*.py' -v` e una build Hugo.
 
 
