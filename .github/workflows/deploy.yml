@@ -1,36 +1,69 @@
 name: Hugo Build and FTP Deploy
+
+# Due eventi consentiti:
+# - manuale, per rilanciare o diagnosticare senza un nuovo commit;
+# - push su main, per pubblicare il commit corrente.
 on:
   workflow_dispatch:
   push:
-    branches:
-      - main
+    branches: [main]
+
+# Permessi predefiniti minimi. I job social possono richiedere write; gli altri lo ereditano
+# con read e non possono creare commit o cambiare il contenuto del repository.
+permissions:
+  contents: read
+
+# Impedisce a nuovi run dello stesso workflow di sostituire un deploy già in corso.
+# È importante per FTP e per evitare push concorrenti sui registri social.
+concurrency:
+  group: hugo-production-deploy
+  cancel-in-progress: false
+
 jobs:
-  deploy:
+  # Primo stadio indipendente: compila Hugo una sola volta e rende public/ disponibile
+  # agli altri job tramite artifact. La rete di GitHub azzera il disco fra i job.
+  build:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     outputs:
-      bluesky_posts: ${{ steps.prepare-bluesky.outputs.posts }}
-    
+      site_artifact: ${{ steps.artifact-name.outputs.name }}
     steps:
-      # Scarica il sito sorgente e i submoduli; la cronologia completa serve per aggiornare i log.
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      # Checkout con submodule: il tema è collegato come submodule e serve alla build.
+      - uses: actions/checkout@v4
         with:
           submodules: true
-          fetch-depth: 0
-      # Installa Hugo Extended e Dart Sass, necessari per compilare il tema.
-      - name: Setup Hugo + dartsass
-        uses: peaceiris/actions-hugo@v3 # .2.1
+      - uses: peaceiris/actions-hugo@v3
         with:
           hugo-version: 'latest'
           extended: true
-          dart-sass-version: '1.108.2' # specifica una versione fissa major.minor.patch
-      # Genera il sito statico nella cartella public/.
-      - name: Build
-        run: hugo --minify --logLevel info --templateMetrics
-      # Pubblica i file generati sul server FTP.
-      - name: FTP Deploy
+          dart-sass-version: '1.108.2'
+      - run: hugo --minify --logLevel info --templateMetrics
+      # Il nome include run e tentativo così un nuovo attempt non sovrascrive artifact vecchi.
+      - id: artifact-name
+        run: echo "name=hugo-site-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.artifact-name.outputs.name }}
+          path: public/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 30
+
+  # Dipende solo da build: può essere rilanciato separatamente dopo un errore FTP.
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: ./.github/actions/check-current
+      # Download deterministico dell'output costruito in build, non una ricostruzione locale.
+      - uses: actions/download-artifact@v4
+        with:
+          name: ${{ needs.build.outputs.site_artifact }}
+          path: public
+      - name: FTP deploy
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
           server: ${{ secrets.FTP_SERVER }}
@@ -39,295 +72,103 @@ jobs:
           local-dir: ./public/
           server-dir: ./blog/
           timeout: 120000
-      # Invia a Bridgy i post non ancora registrati in .bridgy-sent.txt.
-      - name: Syndicate new posts to Mastodon via Bridgy
+
+  # Ramo Mastodon/Bridgy indipendente dal ramo Bluesky.
+  publish-bridgy:
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: ./.github/actions/check-current
+      - uses: actions/download-artifact@v4
+        with:
+          name: ${{ needs.build.outputs.site_artifact }}
+          path: public
+      - name: Publish to Bridgy
         env:
           BRIDGY_TOKEN: ${{ secrets.BRIDGY_MICROPUB_TOKEN }}
-        run: |
-          set -euo pipefail
-          SENT_FILE=".bridgy-sent.txt"
-          FEED_FILE="public/index.xml"
-          touch "$SENT_FILE"
-          PAGE_FILE=$(mktemp)
-          trap 'rm -f "$PAGE_FILE"' EXIT
+        run: python3 .github/scripts/publish_bridgy.py
 
-          # Attende che l'hosting esponga i nuovi file caricati via FTP.
-          sleep 10
-
-          if [ ! -f "$FEED_FILE" ]; then
-            echo "Feed non trovato in $FEED_FILE"
-            exit 1
-          fi
-
-          # Hugo ordina il feed dal più recente al più vecchio: elaboriamo in ordine cronologico.
-          URLS=$(python3 -c '
-          import sys
-          import xml.etree.ElementTree as ET
-          items = ET.parse(sys.argv[1]).findall(".//item/link")
-          for item in reversed(items):
-              if item.text:
-                  print(item.text.strip())
-          ' "$FEED_FILE")
-
-          NEW_POSTS=0
-          POST_TITLES=()
-
-          while IFS= read -r URL; do
-            [ -n "$URL" ] || continue
-
-            if grep -Fxq -- "$URL" "$SENT_FILE"; then
-              continue
-            fi
-
-            echo "Nuovo post rilevato: $URL"
-
-            if ! HTTP_CODE=$(curl --silent --show-error --output "$PAGE_FILE" --write-out "%{http_code}" --max-time 30 "$URL"); then
-              echo "Pagina non raggiungibile, riproverò al prossimo run."
-              continue
-            fi
-            if [ "$HTTP_CODE" != "200" ]; then
-              echo "Pagina non ancora raggiungibile (HTTP $HTTP_CODE), riproverò al prossimo run."
-              continue
-            fi
-
-            PAGE_METADATA=$(python3 - "$PAGE_FILE" <<'PY'
-          import base64
-          import sys
-          from html.parser import HTMLParser
-
-          class PageMetadata(HTMLParser):
-              def __init__(self):
-                  super().__init__()
-                  self.title = ""
-                  self.description = ""
-                  self.image = ""
-
-              def handle_starttag(self, tag, attrs):
-                  if tag.lower() != "meta":
-                      return
-                  attrs = dict(attrs)
-                  if attrs.get("property", "").lower() == "og:title":
-                      self.title = attrs.get("content", "").strip()
-                  elif attrs.get("name", "").lower() == "description":
-                      self.description = attrs.get("content", "").strip()
-                  elif attrs.get("property", "").lower() == "og:image":
-                      self.image = attrs.get("content", "").strip()
-
-          parser = PageMetadata()
-          with open(sys.argv[1], encoding="utf-8") as page:
-              parser.feed(page.read())
-
-          values = (parser.title, parser.description, parser.image)
-          print("\t".join(base64.b64encode(value.encode()).decode() for value in values))
-          PY
-            )
-            IFS=$'\t' read -r TITLE_BASE64 DESCRIPTION_BASE64 IMAGE_BASE64 <<< "$PAGE_METADATA"
-            TITLE=$(printf '%s' "$TITLE_BASE64" | base64 --decode)
-            DESCRIPTION=$(printf '%s' "$DESCRIPTION_BASE64" | base64 --decode)
-            FEATURED_IMAGE_URL=$(printf '%s' "$IMAGE_BASE64" | base64 --decode)
-
-            if [ -z "$TITLE" ]; then
-              echo "Titolo del post non trovato nella pagina: $URL"
-              exit 1
-            fi
-            if [ -z "$DESCRIPTION" ]; then
-              echo "Descrizione del post non trovata nella pagina: $URL"
-              exit 1
-            fi
-            if [ -z "$FEATURED_IMAGE_URL" ]; then
-              echo "Immagine di copertina non trovata nella pagina: $URL"
-              exit 1
-            fi
-
-            if ! IMAGE_HTTP_CODE=$(curl --silent --show-error --output /dev/null --write-out "%{http_code}" --max-time 30 "$FEATURED_IMAGE_URL"); then
-              echo "Immagine di copertina non raggiungibile, riproverò al prossimo run."
-              continue
-            fi
-            if [ "$IMAGE_HTTP_CODE" != "200" ]; then
-              echo "Immagine di copertina non ancora raggiungibile (HTTP $IMAGE_HTTP_CODE), riproverò al prossimo run."
-              continue
-            fi
-
-            if [ -z "$BRIDGY_TOKEN" ]; then
-              echo "Secret BRIDGY_MICROPUB_TOKEN non configurato."
-              exit 1
-            fi
-
-            POST_CONTENT="${DESCRIPTION}:"
-            POST_CONTENT+=$'\n'
-            POST_CONTENT+="$URL"
-
-            if BRIDGY_RESPONSE=$(curl --fail-with-body --silent --show-error --location --request POST "https://brid.gy/micropub" \
-              --header "Authorization: Bearer ${BRIDGY_TOKEN}" \
-              --header "Content-Type: application/x-www-form-urlencoded" \
-              --data-urlencode "d=h-entry" \
-              --data-urlencode "content=${POST_CONTENT}" \
-              --data-urlencode "photo=${FEATURED_IMAGE_URL}"); then
-              :
-            else
-              echo "Bridgy ha rifiutato la pubblicazione di $URL:"
-              printf '%s\n' "$BRIDGY_RESPONSE"
-              exit 1
-            fi
-
-            echo "$URL" >> "$SENT_FILE"
-            POST_TITLES+=("$TITLE")
-            NEW_POSTS=$((NEW_POSTS + 1))
-            sleep 3
-          done <<< "$URLS"
-
-          if [ "$NEW_POSTS" -gt 0 ]; then
-            COMMIT_TITLES=$(printf '%s; ' "${POST_TITLES[@]}")
-            COMMIT_TITLES=${COMMIT_TITLES%; }
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add "$SENT_FILE"
-            git commit -m "chore: syndicate via Bridgy: ${COMMIT_TITLES} [skip ci]"
-            git push origin "HEAD:${GITHUB_REF_NAME}"
-          else
-            echo "Nessun nuovo post da inviare a Bridgy."
-          fi
-      # Prepara i metadati dal feed e dalle pagine create da Hugo, senza richieste al sito pubblico.
-      - name: Prepare posts for Bluesky
-        id: prepare-bluesky
-        run: |
-          set -euo pipefail
-          python3 - <<'PY'
-          import json
-          import os
-          import shutil
-          import uuid
-          from pathlib import Path
-          from urllib.parse import unquote, urlparse
-          import xml.etree.ElementTree as ET
-          from html.parser import HTMLParser
-
-          # Il feed è ordinato dal più recente: l'elaborazione procede dal più vecchio.
-          feed = ET.parse("public/index.xml")
-
-          # L'assenza del file equivale a un log vuoto; in questo repository è già inizializzato.
-          try:
-              with open(".bluesky-sent.txt", encoding="utf-8") as sent_file:
-                  sent_urls = {line.strip() for line in sent_file if line.strip()}
-          except FileNotFoundError:
-              sent_urls = set()
-
-          # Ricava la copertina Open Graph e le categorie dai metadati HTML della pagina.
-          class PostMetadata(HTMLParser):
-              def __init__(self):
-                  super().__init__()
-                  self.image = ""
-                  self.categories = []
-
-              def handle_starttag(self, tag, attrs):
-                  attrs = dict(attrs)
-                  if tag.lower() == "meta" and attrs.get("property", "").lower() == "og:image":
-                      self.image = attrs.get("content", "").strip()
-                  elif tag.lower() == "a" and "p-category" in attrs.get("class", "").split():
-                      self._reading_category = True
-                      self._category = []
-
-              def handle_data(self, data):
-                  if getattr(self, "_reading_category", False):
-                      self._category.append(data)
-
-              def handle_endtag(self, tag):
-                  if tag.lower() == "a" and getattr(self, "_reading_category", False):
-                      category = "".join(self._category).strip()
-                      if category:
-                          self.categories.append(category)
-                      self._reading_category = False
-
-          # Per ogni URL non presente nel log crea i dati richiesti dall'action Bluesky.
-          items = list(reversed(feed.findall(".//item")))
-          posts = []
-          site_path = "/blog/"
-          for item in items:
-              url = (item.findtext("link") or "").strip()
-              title = (item.findtext("title") or "").strip()
-              if not url or url in sent_urls:
-                  continue
-
-              url_path = unquote(urlparse(url).path)
-              if not url_path.startswith(site_path):
-                  raise RuntimeError(f"URL del post fuori dal percorso del sito: {url}")
-              page_path = Path("public") / url_path[len(site_path):].strip("/") / "index.html"
-              if not page_path.is_file():
-                  raise RuntimeError(f"Pagina generata da Hugo non trovata: {page_path}")
-
-              parser = PostMetadata()
-              parser.feed(page_path.read_text(encoding="utf-8"))
-
-              if not parser.image:
-                  raise RuntimeError(f"Immagine di copertina non trovata nella pagina: {url}")
-              if not parser.categories:
-                  raise RuntimeError(f"Categorie non trovate nella pagina: {url}")
-
-              image_path = unquote(urlparse(parser.image).path)
-              if not image_path.startswith(site_path):
-                  raise RuntimeError(f"URL dell'immagine fuori dal percorso del sito: {parser.image}")
-              image_file = Path("public") / image_path[len(site_path):].lstrip("/")
-              if not image_file.is_file():
-                  raise RuntimeError(f"Copertina generata da Hugo non trovata: {image_file}")
-              if image_file.suffix.lower() not in {".jpg", ".jpeg", ".png", ".gif", ".webp"}:
-                  raise RuntimeError(f"Formato copertina non supportato: {image_file.suffix}")
-
-              cover_name = f"cover-{len(posts)}{image_file.suffix.lower()}"
-              cover_directory = Path("bluesky-covers")
-              cover_directory.mkdir(exist_ok=True)
-              shutil.copyfile(image_file, cover_directory / cover_name)
-
-              posts.append({
-                  "url": url,
-                  "title": title,
-                  "text": f"{title}\n{url}",
-                  "tags": ",".join(parser.categories),
-                  "image": cover_name,
-              })
-
-          # L'output alimenta la matrice del job successivo; [] significa che non c'è nulla da inviare.
-          delimiter = f"POSTS_{uuid.uuid4().hex}"
-          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
-              output.write(f"posts<<{delimiter}\n{json.dumps(posts, ensure_ascii=False)}\n{delimiter}\n")
-          print(f"Post nuovi da pubblicare su Bluesky: {len(posts)}")
-          PY
-      # Trasferisce solo le copertine necessarie al job Bluesky, senza scaricarle dal sito online.
-      - name: Upload Bluesky cover images
-        if: steps.prepare-bluesky.outputs.posts != '[]'
-        uses: actions/upload-artifact@v4
+  # Legge il feed dell'artifact di build e crea una matrice JSON di post nuovi.
+  prepare-bluesky:
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    outputs:
+      posts: ${{ steps.prepare.outputs.posts }}
+      covers_artifact: ${{ steps.artifact-name.outputs.name }}
+    steps:
+      - uses: actions/checkout@v4
         with:
-          name: bluesky-covers
-          path: bluesky-covers/*
+          fetch-depth: 0
+      - uses: ./.github/actions/check-current
+      - uses: actions/download-artifact@v4
+        with:
+          name: ${{ needs.build.outputs.site_artifact }}
+          path: public
+      - name: Prepare posts and covers
+        id: prepare
+        run: |
+          # Il log viene letto da origin/main, non dal runner, perché viene modificato dai job.
+          git show origin/main:.bluesky-sent.txt > "$RUNNER_TEMP/bluesky-sent.txt"
+          python3 .github/scripts/prepare_bluesky.py "$RUNNER_TEMP/bluesky-sent.txt"
+      # Artifact distinto perché ogni job della matrice serve solo una copertina, ma la
+      # download action può recuperare tutte le copertine senza stato persistente sul runner.
+      - id: artifact-name
+        if: steps.prepare.outputs.posts != '[]'
+        run: echo "name=bluesky-covers-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        if: steps.prepare.outputs.posts != '[]'
+        with:
+          name: ${{ steps.artifact-name.outputs.name }}
+          path: bluesky-covers/
           if-no-files-found: error
-          retention-days: 1
-  # Pubblica i post preparati nel job di deploy; ogni URL si registra solo dopo il successo.
+          retention-days: 30
+
+  # Ogni elemento della matrice è un job separato: il re-run parziale di GitHub può
+  # selezionare uno solo. max-parallel=1 mantiene il seriale, fail-fast=false isola gli errori.
   publish-bluesky:
-    needs: deploy
-    # Una matrice vuota non genera un job e non richiede credenziali Bluesky.
-    if: needs.deploy.outputs.bluesky_posts != '[]'
+    needs: prepare-bluesky
+    if: needs.prepare-bluesky.outputs.posts != '[]'
     runs-on: ubuntu-latest
     permissions:
       contents: write
     strategy:
+      fail-fast: false
       max-parallel: 1
       matrix:
-        post: ${{ fromJson(needs.deploy.outputs.bluesky_posts) }}
+        post: ${{ fromJSON(needs.prepare-bluesky.outputs.posts) }}
     steps:
-      # Serve la working directory per salvare la copertina e aggiornare il log.
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      # Recupera l'artifact creato durante il build per fornire all'action la copertina locale.
-      - name: Download Bluesky cover images
-        uses: actions/download-artifact@v4
+      - uses: ./.github/actions/check-current
+      - uses: actions/download-artifact@v4
         with:
-          name: bluesky-covers
+          name: ${{ needs.prepare-bluesky.outputs.covers_artifact }}
           path: bluesky-covers
-      # Il testo contiene titolo e URL cliccabile; gli altri campi aggiungono categorie e copertina.
-      # L'action dà priorità alla copertina e non mostra insieme anche la card del link.
-      - name: Publish post to Bluesky
-        uses: myConsciousness/bluesky-post@v6
+      - name: Check Bluesky credentials
+        env:
+          BLUESKY_IDENTIFIER: ${{ secrets.BLUESKY_IDENTIFIER }}
+          BLUESKY_PASSWORD: ${{ secrets.BLUESKY_PASSWORD }}
+        run: |
+          if [ -z "$BLUESKY_IDENTIFIER" ] || [ -z "$BLUESKY_PASSWORD" ]; then
+            echo "::error::Credenziali Bluesky non configurate."
+            exit 1
+          fi
+      - name: Reserve post
+        id: reserve
+        env:
+          POST_URL: ${{ matrix.post.url }}
+        run: python3 .github/scripts/syndication_state.py reserve bluesky "$POST_URL"
+      # Questo step gira solo se reserve ha scritto publish=true nel GITHUB_OUTPUT.
+      # retry-count=0 evita retry automatici dopo un fallo ambiguo dell'invio social.
+      - name: Publish to Bluesky
+        if: steps.reserve.outputs.publish == 'true'
+        uses: myConsciousness/bluesky-post@2d132869a6a51dea18183a26984a09f67744417e # v6
         with:
           identifier: ${{ secrets.BLUESKY_IDENTIFIER }}
           password: ${{ secrets.BLUESKY_PASSWORD }}
@@ -335,19 +176,9 @@ jobs:
           tags: ${{ matrix.post.tags }}
           media: ./bluesky-covers/${{ matrix.post.image }}
           link-preview-url: ${{ matrix.post.url }}
-      # Aggiorna il log solo se la pubblicazione precedente è riuscita; il rebase include
-      # eventuali commit al branch fatti dal job Bridgy o da un post precedente della matrice.
-      - name: Update sent post log
+          retry-count: '0'
+      - name: Record published post
+        if: steps.reserve.outputs.publish == 'true'
         env:
           POST_URL: ${{ matrix.post.url }}
-          POST_TITLE: ${{ matrix.post.title }}
-        run: |
-          set -euo pipefail
-          git fetch origin "$GITHUB_REF_NAME"
-          git rebase "origin/$GITHUB_REF_NAME"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          echo "$POST_URL" >> .bluesky-sent.txt
-          git add .bluesky-sent.txt
-          git commit -m "chore: syndicate via Bluesky: ${POST_TITLE} [skip ci]"
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+        run: python3 .github/scripts/syndication_state.py complete bluesky "$POST_URL"

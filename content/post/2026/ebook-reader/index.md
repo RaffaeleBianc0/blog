@@ -6,6 +6,14 @@ lastmod: 2026-12-23
 categories: 
   - "tecnologia"
 image: "images/cover-ebook-reader.jpeg"
+syndication:
+  - "https://mastodon.uno/@raffaelebianco/117836648493805354"
+  - "https://bsky.app/profile/raffaelebianco.bsky.social/post/3n5dzlecmc72v"
+  - "https://www.threads.com/@raffaelebianc0/post/DhTIOaTltp8"
+  - "https://www.tumblr.com/raffaelebianco/836811556553654272/"
+  - "https://x.com/RaffaeleBianco/status/2135784538999505010"
+#   - "https://www.facebook.com/raffaelebianco/posts/?"
+#   - "https://www.instagram.com/p/?"
 # draft: true
 ---
 
@@ -21,9 +29,9 @@ Tre domande chiave per decidere quale acquistare, e qualche modello interessante
 
 A metà 2026 mi sono [reso leggermente più scomodo l'accesso ai social]({{< ref "digital-detox.md" >}}) e [ho migliorato un bel po' il mio vecchio Kindle]({{< ref "kindle.md" >}}). 
  
-Così mi è tornata la voglia di leggere, e mi è venuta anche voglia di cambiare dispositivo.  
+Così mi è tornata la voglia di leggere, e mi è venuta anche **voglia di cambiare dispositivo**.  
 
-Mi sono informato come faccio sempre quando sono in "campagna acquisti", raccogliendo marche modelli e criteri di scelta, e invece di tenermi gli appunti da parte li pubblico qui: poca fatica in più, e magari servono anche a qualcun altro per guardare oltre ai soliti noti (i Kindle di Amazon), perché ci sono altre scelte, e per quanto mi riguarda sono praticamente sempre migliori.
+Mi sono informato come faccio sempre quando sono in "campagna acquisti", raccogliendo marche modelli e criteri di scelta, e invece di tenermi gli appunti da parte li pubblico qui: poca fatica in più, e magari servono anche a qualcun altro per guardare oltre ai soliti noti (i Kindle di Amazon), perché ci sono **altre scelte, sempre migliori** per quanto mi riguarda.
 
 Poi devo anche aggiungere che, mentre questo post era in bozza, per i miei [50 anni]({{< ref "cinquanta1di5" >}}) il mio desiderio viene esaudito, e ricevo in regalo un Onyx Boox Go 7 Color (Gen II): quindi ho qualcosa da aggiungere anche per esperienza diretta!
 
@@ -98,7 +106,7 @@ Per questi motivi:
 
 
 ## 2. Dimensione: 6" o 7"?
-E' una questione di gusti: vai in un Mediaworld/Unieuro/simile, prova a impugnare esemplari di queste due dimensioni, e leggi qualche riga su ciascuno, così ti rendi conto di persona.
+E' sostanzialmente una **questione di gusti**: vai in un Mediaworld/Unieuro/simile, prova a impugnare esemplari di queste due dimensioni, e leggi qualche riga su ciascuno, così ti rendi conto di persona.
 
 I 6" sono compatti, ottimi per trasportarli, e si leggono senza problemi. Fino a qualche anno fa, c'erano praticamente solo i 6".  
 I 7" oltre alla dimensione un po' più grande spesso hanno qualche feature aggiuntiva, ad esempio i tasti fisici per voltare pagina, oppure il pennino per scrivere ed evidenziare.
@@ -121,7 +129,7 @@ I display e-ink B/N sono al contrario ben contrastati, lo sfondo bianco è più 
 
 Quindi devi risponderti con la massima onestà: ti **servono** i colori?  
 A parte le copertine dei libri, che vedi solo nei pochi secondi prima di proseguire la lettura e come screensaver del dispositivo spento (che comunque non vedrai mai perché _devi_ usare una cover "a libro", i display e-ink sono molto delicati), c'è altro per cui i colori ti serviranno? Leggerai spesso fumetti, riviste, web magazine pieni di foto?  
-Se leggerai solo libri, migliaia di pagine di testo, allora io mi sento di consigliare un dispositivo in bianco e nero; anche per la navigazione web su dispositivi dotati di browser, rinunciare ai colori non cambia granché l'esperienza di lettura.
+Se leggerai solo libri, migliaia di pagine di testo, allora io **mi sento di consigliare un dispositivo in bianco e nero**; anche per la navigazione web su dispositivi dotati di browser, rinunciare ai colori non cambia granché l'esperienza di lettura.
 
 Non si tratta di una scelta legata al budget: nota infatti come i prezzi dello stesso modello a colori e in B/N siano spesso allineati.  
 Si tratta proprio di una scelta legata allo scopo di utilizzo previsto.
@@ -134,13 +142,13 @@ Anche su questo parametro, consiglio il giretto al centro commerciale per guarda
 I marchi che credo siano i più interessanti oggi per il mio scopo sono questi:
 
 **Senza Android:**
-- Kobo (forse i più noti dopo i Kindle, riparabili, ampio store, supporto al sideloading degli EPUB e a KOReader)
-- Pocketbook (ottimi per sideloading dei file EPUB, e supporto nativo a KOReader)
-- Kindle (hardware ok tranne il modello base, ma l'installazione di KOReader richiede una procedura che invalida la garanzia e non totalmente priva di rischi, e c'è il problemone del _vendor lock-in_ naturalmente)
+- **Kobo** (forse i più noti dopo i Kindle, riparabili, ampio store, supporto al sideloading degli EPUB e a KOReader)
+- **Pocketbook** (ottimi per sideloading dei file EPUB, e supporto nativo a KOReader)
+- **Amazon** (i Kindle sono ok tranne il modello base, ma l'installazione di KOReader richiede una procedura non totalmente priva di rischi, e c'è il problemone del _vendor lock-in_ naturalmente)
 
 **Con Android:**
-- Onyx Boox serie Go (ottimo compromesso)
-- BigMe B6 e B7 (più costosi ma più dotati)
+- **Onyx** Boox serie Go (ottimo compromesso)
+- **BigMe** B6 e B7 (più costosi ma più dotati)
 
 
 

@@ -1,0 +1,22 @@
+name: Check current production source
+description: Prevent an old workflow run from publishing over newer source.
+# Action composita locale: raggruppa il controllo ripetuto da deploy e dai due rami social.
+# Non usa script esterni, perché questa logica è breve e dipende solo da Git.
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: |
+        # fallisce subito su un comando Git o diff inatteso.
+        set -euo pipefail
+        # Aggiorna il riferimento locale a main anche in job dove il checkout era ritenuto obsoleto.
+        git fetch origin +refs/heads/main:refs/remotes/origin/main
+        # Controlla sia discendenza sia modifiche ai file sorgente.
+        # I tre file esclusi sono registri di stato, quindi un loro commit non invalida il deploy.
+        if ! git merge-base --is-ancestor "$GITHUB_SHA" origin/main ||
+           ! git diff --quiet "$GITHUB_SHA" origin/main -- . \
+             ':(exclude).bridgy-sent.txt' ':(exclude).bluesky-sent.txt' \
+             ':(exclude).syndication-pending.json'; then
+          echo "::error::La sorgente su main è cambiata: eseguire il workflow sul commit più recente."
+          exit 1
+        fi

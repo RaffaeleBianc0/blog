@@ -195,35 +195,39 @@ Il repository genera il feed RSS della homepage a:
 https://www.RaffaeleBianco.it/blog/index.xml
 ```
 
-Il workflow GitHub Actions pubblica il sito dopo un push su `main`, ma **al momento non pubblica direttamente sui social**. Per automatizzare la condivisione senza inserire credenziali nel repository, si può usare un servizio RSS-to-social come Zapier. Zapier offre un trigger [RSS](https://zapier.com/apps/rss/integrations) e le azioni [Bluesky](https://zapier.com/apps/bluesky/integrations) “Create Post” e [Mastodon / Fediverse by Unshape](https://zapier.com/apps/mastodon-fediverse-by-unshape-ca/integrations) “Create Post”.  
-La disponibilità delle azioni e le condizioni del piano possono cambiare: controllare i dettagli nel proprio account prima di attivare l'automazione.
+Il workflow `.github/workflows/deploy.yml` parte con un push su `main` o manualmente su `main`. Compila Hugo, pubblica via FTP e condivide i nuovi post su Mastodon tramite Bridgy e su Bluesky:
 
+```text
+build -> deploy -> publish-bridgy
+                -> prepare-bluesky -> publish-bluesky (matrice: un job per post)
+```
 
+I due rami social sono indipendenti dopo il deploy. La matrice Bluesky esegue un job alla volta, ma GitHub non garantisce l'ordine dei job; `fail-fast: false` evita che un post fallito cancelli gli altri. Una matrice conviene perché i post sono variabili e rilanciabili singolarmente; FTP e Bridgy restano job espliciti perché hanno funzioni e dipendenze diverse.
 
-#### Configurazione
+#### Dati e rilanci
 
-1. Crea un'automazione (Zap) con trigger **RSS by Zapier → New Item in Feed** e inserisci l'URL del feed qui sopra.
-2. Collega l'account Bluesky e aggiungi l'azione **Bluesky → Create Post**.
-3. Aggiungi una seconda automazione con lo stesso trigger RSS e l'azione del connettore Mastodon/Fediverse, oppure aggiungi una seconda azione allo stesso Zap se il piano lo consente.
-4. Per il testo, usa una formula semplice, ad esempio:
+- `build` trasferisce `public/` come artifact `hugo-site-<run_id>-<attempt>`; `prepare-bluesky` trasferisce le copertine come `bluesky-covers-<run_id>-<attempt>` e passa la matrice come output. Retention richiesta: 30 giorni, soggetta al limite del repository. Non servono cache o disco condiviso.
+- Un rilancio usa lo stesso commit originale. GitHub rilancia anche i job dipendenti, mantenendo gli output dei job non rilanciati: così i consumer usano il nome dell'artifact prodotto dal tentativo corretto. Se l'artifact è scaduto o cancellato occorre rilanciare il produttore, se il run è ancora rilanciabile, oppure avviare un nuovo workflow.
+- Un controllo confronta il commit originale con `main`, ignorando solo i registri di syndication: se la sorgente è cambiata o la storia è stata riscritta, il vecchio run fallisce invece di sovrascrivere il sito più recente. Un push durante un deploy già avviato non può interrompere atomicamente FTP: il run successivo deve completare l'aggiornamento.
+- I run condividono un gruppo di concurrency e non interrompono quello in corso. Per impostazione GitHub resta in attesa al massimo un run: un nuovo run può sostituire quello già in coda. La sincronizzazione FTP conserva il proprio stato sul server; dopo un errore verificare il sito e rilanciare `deploy`. Non viene usata l'opzione distruttiva `dangerous-clean-slate`.
+- Non vengono creati release o tag. Hugo usa ancora `latest`, quindi rilanciare **build** può produrre risultati diversi; un rilancio del solo consumer usa invece lo stesso artifact.
 
-   ```text
-   {{title}}
-   {{link}}
-   ```
+#### Idempotenza social e intervento manuale
 
-   In alternativa, aggiungi un estratto breve (`description` del feed) e il link permanente al post. Mantieni il testo entro i limiti della piattaforma e dell'istanza Mastodon; Bluesky consente post fino a 300 grapheme (caratteri percepiti). Non pubblicare l'intero contenuto dell'RSS senza averne prima verificato lunghezza e formattazione.
-5. Testa ogni automazione con un post pubblicato, controlla il testo risultante sui due profili e poi abilitala.
+Prima dell'invio, il job registra su `main` una prenotazione in `.syndication-pending.json`; dopo il successo aggiunge l'URL al rispettivo `.bridgy-sent.txt` o `.bluesky-sent.txt` e rimuove la prenotazione. Gli aggiornamenti usano fetch e retry in caso di push concorrenti. Un URL già registrato non viene ripubblicato.
 
-Il trigger parte quando il feed pubblico viene aggiornato: perciò la sequenza è **pubblicazione del sito → aggiornamento RSS → rilevamento del nuovo elemento → post social**. Gli elementi già pubblicati possono essere riletti durante la configurazione iniziale; usa l'opzione di deduplicazione del trigger e verifica il comportamento prima di abilitare l'automazione, per evitare di ripubblicare articoli vecchi. Non inserire bozze nel feed e non inviare post social da una build locale.
+Non esiste una transazione atomica fra Git e i servizi social: un timeout, un errore del servizio, un job interrotto o un push fallito dopo l'invio lasciano una prenotazione dall'esito incerto. I retry automatici dell'action Bluesky sono disabilitati per non ripetere una richiesta dall'esito incerto. Il rilancio si blocca per evitare duplicati, anche se la richiesta potrebbe non essere mai partita. Per recuperare:
 
+1. Attendere la fine di tutti i run e controllare sul social se l'URL indicato è stato effettivamente pubblicato.
+2. Aggiornare `main`: se pubblicato, aggiungere l'URL una sola volta al relativo file `*-sent.txt`; se non pubblicato, non aggiungerlo. In entrambi i casi rimuovere **solo** l'oggetto corrispondente da `.syndication-pending.json`, lasciando JSON valido (ad esempio `[]`).
+3. Eseguire il commit con `[skip ci]`, fare push e rilanciare il job fallito. Se la sorgente è cambiata nel frattempo, avviare invece un nuovo run su `main`.
 
+#### Checklist prima del commit
 
-#### Accesso e sicurezza
-
-- Collega gli account tramite l'autorizzazione fornita dal connettore. Se viene richiesto un token o una password applicativa, usa credenziali dedicate/revocabili e non la password principale dell'account.
-- Non inserire token Mastodon o password applicative Bluesky in `hugo.toml`, nel front matter o in file versionati. Il servizio di automazione deve conservarli nel proprio archivio sicuro.
-- Ricorda che il servizio scelto riceverà l'URL e i dati pubblici degli articoli e avrà il permesso di pubblicare sugli account collegati. Revoca l'accesso dal social se smetti di usare l'automazione.
+- Configurare i secret `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD`, `BRIDGY_MICROPUB_TOKEN`, `BLUESKY_IDENTIFIER` e `BLUESKY_PASSWORD`; usare credenziali dedicate. Non salvarle nei file.
+- Consentire al `GITHUB_TOKEN` di scrivere su `main` anche in presenza di branch protection/ruleset. Solo i job social richiedono `contents: write`; gli altri usano `contents: read`. Se il push è rifiutato, nessun nuovo invio viene tentato dopo una prenotazione fallita.
+- Controllare i registri esistenti, gli eventuali post pendenti e l'accessibilità delle copertine; provare il recupero prima di inviare post reali. L'invio Bridgy fallisce se pagina o immagine non sono raggiungibili, così può essere rilanciato.
+- Verificare quota e retention degli artifact, minuti runner e tempo aggiuntivo per i job separati. La matrice supporta al massimo 256 post per run. Eseguire `python -m unittest discover -s .github/scripts -p 'test_*.py' -v` e una build Hugo.
 
 
 
