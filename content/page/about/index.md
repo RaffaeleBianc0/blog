@@ -1,12 +1,11 @@
 ---
 title: "/about"
 description: Cosa c'è in questo blog
-date: "2024-02-04"
-lastmod: "2026-12-10"
+date: 2024-02-04
+lastmod: 2026-12-24
 slug: "about"
 aliases:
   - about-me
-  - contact
   - info
 menu:
   main: 
@@ -42,9 +41,13 @@ E da fine 2026 ho aggiunto un po' di [slash pages]({{< ref "/page/slashes" >}}),
 
 [Grazie]({{< ref "/page/support" >}}) per essere qui a leggere.
 
-Qualche statistica così giusto per:
+![](images/rb4.jpg) ![](images/rb5.jpg) ![](images/rb6.jpg) ![](images/avatar-colori.png) 
+
+# Statistiche sui contenuti
 {{< stats >}}
 
+# Statistiche sulle visite
+([qui](https://cloud.umami.is/analytics/eu/share/P5gDq0TgOtGZGkA1) la versione più dettagliata)  
 <iframe
   src="https://cloud.umami.is/share/DE3Q3fjbU9EguU5n"
   style="width: 100%; height: calc(100dvh - 2rem); max-height: 830px; border: none;"
@@ -52,5 +55,3 @@ Qualche statistica così giusto per:
   loading="lazy"
   title="Analytics"
 ></iframe>
-
-![](images/rb4.jpg) ![](images/rb5.jpg) ![](images/rb6.jpg) ![](images/avatar-colori.png) 
