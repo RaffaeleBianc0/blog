@@ -611,6 +611,28 @@ input[type="reset"],
     margin-bottom: 0;
 }
 
+/* Riduci l'indentazione dei livelli nella ToC */
+.toc-nav {
+    & > ul {
+        padding: 0 10px;
+    }
+
+    li {
+        margin: 8px 0 8px 10px;
+        padding: 5px;
+
+        & > ol,
+        & > ul {
+            padding-left: 5px;
+        }
+    }
+
+    li.active-class > a {
+        margin-left: 0;
+        padding-left: calc(5px - var(--heading-border-size));
+    }
+}
+
 
 
 /* Footer should use theme colors with reduced opacity */
