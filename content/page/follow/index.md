@@ -1,6 +1,6 @@
 ---
 title: "/follow"
-description: "Ricevi un avviso quando pubblico qualcosa"
+description: "Segui questo blog"
 date: 2026-12-06
 lastmod: 2026-12-18
 slug: "follow"
@@ -25,16 +25,14 @@ draft: false
 
 # Follow.it
 
-**Follow.it** è un servizio che ti avvisa quando pubblico qualcosa.  
-Scegli l'avviso che preferisci, email (default), Telegram, Slack, o altro:  
-  
-{{< bottone-img image="images/follow-this-blog.png" link="https://follow.it/mica-scrivo-granche?pub" alt="Follow.it: attiva le notifiche dei nuovi articoli" target="_blank" >}}
+Clicca questo bottone per ricevere una email quando pubblico qualcosa:  
+{{< bottone-img image="images/follow-it-button.png" link="https://follow.it/mica-scrivo-granche-il-blog-di-raffaelebianco-it?leanpub" alt="Follow.it: attiva le notifiche dei nuovi articoli" target="_blank" >}} 
 
 
 
 # RSS
 
-Questo blog espone anche i seguenti feed [RSS](https://it.wikipedia.org/wiki/RSS).  
+Questo blog espone alcuni [feed RSS](https://it.wikipedia.org/wiki/RSS).  
 
 ## Feed generale (tutti i post)
 {{< rss-feed-generale >}}
