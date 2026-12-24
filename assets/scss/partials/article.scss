@@ -132,7 +132,8 @@
     gap: 10px;
     flex-wrap: wrap;
 
-    a {
+    a,
+    .p-category {
         border: 1px solid var(--card-separator-color);
         border-left-width: 6px;
         background: var(--card-background);

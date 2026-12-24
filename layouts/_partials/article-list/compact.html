@@ -1,6 +1,17 @@
 <article class="h-entry">
     <a class="u-url" href="{{ .RelPermalink }}">
         <div class="article-details">
+            {{ if .Params.categories }}
+            <header class="article-category">
+                {{ range (.GetTerms "categories") }}
+                    {{ $borderColor := .Params.style.background }}
+                    <span class="p-category" title="{{ .Description | plainify }}" style="border-left-color: {{ $borderColor | safeCSS }}; filter:saturate(1.7);">
+                        {{ .LinkTitle }}
+                    </span>
+                {{ end }}
+            </header>
+            {{ end }}
+
             <h2 class="article-title p-name">{{ .Title }}</h2>
 
             {{- $description := .Description -}}
@@ -8,21 +19,38 @@
             {{- if $IsTerm -}}
                 {{- $description = $description | default (T "list.page" (len .Pages)) -}}
             {{- end -}}
-            {{- if or $description (not .Date.IsZero) }}
+            {{- $showReadingTime := .Params.readingTime | default (.Site.Params.article.readingTime) -}}
+            {{- $showDate := not .Date.IsZero -}}
+            {{- $showLastmod := and (not .Lastmod.IsZero) (ne .Lastmod .Date) -}}
+            {{- if or $description (or $showDate (or $showLastmod $showReadingTime)) }}
                 <footer class="article-meta">
-                    {{- if or $IsTerm .Date.IsZero }}
-                        <span class="article-description p-summary">{{ $description }}</span>
-                    {{- else }}
-                        <span class="article-description p-summary">{{ $description | default (.Summary | plainify | truncate 240) }}</span>
-                        <time class="dt-published" datetime="{{ .Date.Format "2006-01-02T15:04:05-07:00" | safeHTMLAttr }}">
-                            {{- .Date | time.Format .Site.Params.dateFormat.published -}}
-                        </time>
-                        {{- if ne .Lastmod .Date }}
-                            <time class="dt-updated" datetime="{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" | safeHTMLAttr }}" title="Ultima modifica" aria-label="Ultima modifica">
-                                {{- .Lastmod | time.Format .Site.Params.dateFormat.published -}}
-                            </time>
-                        {{- end }}
+                    {{- if or $description (not .Date.IsZero) }}
+                        <span class="article-description p-summary">{{ $description | default (.Summary | plainify) }}</span>
                     {{- end }}
+                    <div class="inline-meta article-post-meta">
+                        {{- if $showDate -}}
+                            <span class="article-post-meta__item">
+                                {{ partial "helper/icon" "date" }}
+                                <time class="article-time--published dt-published" datetime="{{ .Date.Format "2006-01-02T15:04:05-07:00" | safeHTMLAttr }}">
+                                    {{- .Date | time.Format .Site.Params.dateFormat.published -}}
+                                </time>
+                            </span>
+                        {{- end -}}
+                        {{- if $showLastmod -}}
+                            <span class="article-post-meta__item article-post-meta__item--lastmod">
+                                {{ partial "helper/icon" "refresh" }}
+                                <time class="article-time--lastmod" datetime="{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" | safeHTMLAttr }}" title="Ultima modifica" aria-label="Ultima modifica">
+                                    {{- .Lastmod | time.Format .Site.Params.dateFormat.published -}}
+                                </time>
+                            </span>
+                        {{- end -}}
+                        {{- if $showReadingTime -}}
+                            <span class="article-post-meta__item article-post-meta__item--reading">
+                                {{ partial "helper/icon" "clock" }}
+                                <time class="article-time--reading">{{ T "article.readingTime" .ReadingTime }}</time>
+                            </span>
+                        {{- end -}}
+                    </div>
                 </footer>
             {{- end }}
         </div>

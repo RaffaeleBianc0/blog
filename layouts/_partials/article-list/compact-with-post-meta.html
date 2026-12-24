@@ -1,6 +1,17 @@
 <article class="h-entry{{ if .Draft }} article--draft{{ end }}">
     <a class="u-url" href="{{ .RelPermalink }}">
         <div class="article-details">
+            {{ if .Params.categories }}
+            <header class="article-category">
+                {{ range (.GetTerms "categories") }}
+                    {{ $borderColor := .Params.style.background }}
+                    <span class="p-category" title="{{ .Description | plainify }}" style="border-left-color: {{ $borderColor | safeCSS }}; filter:saturate(1.7);">
+                        {{ .LinkTitle }}
+                    </span>
+                {{ end }}
+            </header>
+            {{ end }}
+
             <h2 class="article-title p-name">
                 {{- .Title -}}
             </h2>
@@ -8,10 +19,10 @@
             {{- $description := .Description -}}
             {{- $showReadingTime := .Params.readingTime | default (.Site.Params.article.readingTime) -}}
             {{- $showDate := not .Date.IsZero -}}
-            {{- $showLastmod := not .Lastmod.IsZero -}}
+            {{- $showLastmod := and (not .Lastmod.IsZero) (ne .Lastmod .Date) -}}
             {{- $showTime := or $showDate (or $showLastmod $showReadingTime) -}}
             <footer class="article-meta">
-                <span class="article-description p-summary">{{- $description | default (.Summary | plainify | truncate 240) -}}</span>
+                <span class="article-description p-summary">{{- $description | default (.Summary | plainify) -}}</span>
                 {{- if $showTime -}}
                     <div class="inline-meta article-post-meta">
                         {{- if $showDate -}}
@@ -34,7 +45,7 @@
                             <span class="article-post-meta__item article-post-meta__item--reading">
                                 {{ partial "helper/icon" "clock" }}
                                 <time class="article-time--reading">
-                                    {{ .ReadingTime }} min
+                                    {{ T "article.readingTime" .ReadingTime }}
                                 </time>
                             </span>
                         {{- end -}}
