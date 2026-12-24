@@ -2,7 +2,7 @@
 title: "/now"
 description: "Cosa sto facendo in questo periodo"
 date: 2026-11-25
-lastmod: 2026-12-08
+lastmod: 2026-12-24
 slug: "now"
 image: "cover.jpeg"
 comments: true
@@ -28,8 +28,8 @@ draft: false
 
 # Indieweb
 A fine novembre 2026 ho scoperto il movimento di pensiero dell'[IndieWeb](https://indieweb.org/), e le sue relazioni strette con il [fediverso](https://fediverso.info/) che invece già conoscevo da qualche anno ma che ho sempre snobbato "perché non lo usa nessuno".  
-E salta fuori che lo spirito che caratterizza molte mie scelte tecnologiche recenti, compresa la forma di questo mio sito web, è molto molto vicino a questi temi.  
-Sto ancora studiando e applicando le modifiche tecniche in modo che queste pagine aderiscano ai principi dell'IndieWeb nel modo più efficace possibile.  Probabilmente ci scriverò un post dettagliato.  
+E salta fuori che lo spirito che caratterizza molte mie scelte tecnologiche recenti, compresa la forma di questo mio sito web, è molto vicino a questi temi.  
+Sto ancora studiando e applicando le modifiche tecniche in modo che queste pagine aderiscano ai principi dell'IndieWeb nel modo più efficace possibile, sono quasi alla fine. Probabilmente ci scriverò un post dettagliato.  
 Sembra di tornare a quel feeling di "nuovo e libero" che si respirava nel web di fine anni '90, mi piace molto anche se mi sembra una cosa di nicchia e riservata a noi geek per ora.
 
 
@@ -40,14 +40,9 @@ Sembra di tornare a quel feeling di "nuovo e libero" che si respirava nel web di
 
 
 
-# Podcast
-Ascolto di solito 7-8 ore di podcast alla settimana, quasi il 100% del tempo nel quale sono da solo in auto.  
-Quello che ascolto è in [/podroll]({{< ref "podroll.md" >}}).
-
-
-
-# Scrivo
-Sto continuando a scrivere in questo blog, non spesso come vorrei, perché in questo periodo sto dedicando molta cura alla parte tecnica più che ai contenuti.  
+# Blog
+Sto continuando a scrivere in questo blog.  
+E anche a farci modifiche su modifiche, per renderlo più bello da vedere (immagini di copertina, font, stili) e più navigabile (menu, criteri di ricerca).  
 
 
 
@@ -56,5 +51,11 @@ Ho completato e sto usando un piccolo foglio di calcolo per calcolare automatica
 
 
 
+# Podcast
+Ascolto di solito 7-8 ore di podcast alla settimana, quasi il 100% del tempo nel quale sono da solo in auto.  
+Quello che ascolto è in [/podroll]({{< ref "podroll.md" >}}).
+
+
+
 # Film e serie TV
-Dovrei tenere aggiornato [il mio profilo su Trakt](https://app.trakt.tv/profile/raffaelebianco), ma non sono granché metodico.
+[Il mio profilo su Trakt](https://app.trakt.tv/profile/raffaelebianco) non è perfettamente aggiornato alla puntata, ma i titoli sono quelli.

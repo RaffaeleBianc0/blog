@@ -2,7 +2,7 @@
 title: "/support"
 description: "Value-for-value, potente quasi quanto lo Sforzo"
 date: 2026-08-28
-lastmod: 2026-12-22
+lastmod: 2026-12-24
 slug: "support"
 aliases:
   - coffee
@@ -13,6 +13,12 @@ aliases:
   - thankyou
   - tip
   - tipjar
+  - v4v
+  - V4V
+  - value-4-value
+  - value4value
+  - value-for-value
+  - valueforvalue
 image: "images/cover-support.jpeg"
 comments: true
 menu:
@@ -35,10 +41,9 @@ V4V è una semplice forma di scambio libero e volontario:
 
 * Se vuoi, puoi ricambiare:
   * con un **commento** sotto la pagina che ti è piaciuta;
-  * **condividendo** il post dove preferisci;
+  * **condividendo** il post dove preferisci <a href="https://mastodon.uno/@raffaelebianco"><span role="img" aria-label="Mastodon" style="display: inline-block; height: 1em; width: 1em; vertical-align: -0.125em; background-color: currentColor; -webkit-mask: url('https://cdn.simpleicons.org/mastodon') center / contain no-repeat; mask: url('https://cdn.simpleicons.org/mastodon') center / contain no-repeat;"></span></a> <a href="https://bsky.app/profile/raffaelebianco.bsky.social"><span role="img" aria-label="Bluesky" style="display: inline-block; height: 1em; width: 1em; vertical-align: -0.125em; background-color: currentColor; -webkit-mask: url('https://cdn.simpleicons.org/bluesky') center / contain no-repeat; mask: url('https://cdn.simpleicons.org/bluesky') center / contain no-repeat;"></span></a> <a href="https://threads.com/@raffaelebianc0"><span role="img" aria-label="Threads" style="display: inline-block; height: 1em; width: 1em; vertical-align: -0.125em; background-color: currentColor; -webkit-mask: url('https://cdn.simpleicons.org/threads') center / contain no-repeat; mask: url('https://cdn.simpleicons.org/threads') center / contain no-repeat;"></span></a> <a href="https://x.com/raffaelebianco"><span role="img" aria-label="X" style="display: inline-block; height: 1em; width: 1em; vertical-align: -0.125em; background-color: currentColor; -webkit-mask: url('https://cdn.simpleicons.org/x') center / contain no-repeat; mask: url('https://cdn.simpleicons.org/x') center / contain no-repeat;"></span></a> <a href="https://facebook.com/raffaelebianco/"><span role="img" aria-label="Facebook" style="display: inline-block; height: 1em; width: 1em; vertical-align: -0.125em; background-color: currentColor; -webkit-mask: url('https://cdn.simpleicons.org/facebook') center / contain no-repeat; mask: url('https://cdn.simpleicons.org/facebook') center / contain no-repeat;"></span></a> <a href="https://instagram.com/raffaelebianc0"><span role="img" aria-label="Instagram" style="display: inline-block; height: 1em; width: 1em; vertical-align: -0.125em; background-color: currentColor; -webkit-mask: url('https://cdn.simpleicons.org/instagram') center / contain no-repeat; mask: url('https://cdn.simpleicons.org/instagram') center / contain no-repeat;"></span></a>
   * segnalandomi **errori o miglioramenti** che potrei applicare;
-  * offrendomi un **caffè** con uno dei bottoni qui sotto.
+  * offrendomi un **caffè** quando ci vediamo, oppure cliccando uno di questi:  
+    {{< bottoni-donazioni >}}
 
-Questo modello così elementare e limpido mi sembra un buon sistema per far circolare valore senza l'intermediazione malata di pubblicità e algoritmi.
-
-{{< bottoni-donazioni >}}
+Elementare e limpido, per uno scambio di valore senza l'intermediazione malata di pubblicità e algoritmi.

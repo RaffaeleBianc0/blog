@@ -2,7 +2,7 @@
 title: "/follow"
 description: "Segui questo blog"
 date: 2026-12-06
-lastmod: 2026-12-18
+lastmod: 2026-12-24
 slug: "follow"
 image: "images/cover-follow.webp"
 aliases:

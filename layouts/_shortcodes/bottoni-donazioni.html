@@ -1,4 +1,5 @@
 <div class="donation-container">
+  {{ $satispay := resources.Get "img/satispay.png" }}
   <a href="https://ko-fi.com/I3I5MBHBZ" target="_blank" rel="noopener noreferrer" class="donation-btn kofi-btn">
     <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
       <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
@@ -11,5 +12,9 @@
       <path d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944 3.72a.77.77 0 0 1 .76-.642h6.915c2.533 0 4.542.613 5.483 1.706 1.01 1.173 1.16 2.76.417 5.105-1.013 3.197-3.34 4.881-6.914 4.881H9.12l-1.042 6.572a.64.64 0 0 1-.63.535z"/>
     </svg>
     PayPal.me
+  </a>
+
+  <a href="https://web.satispay.com/download/qrcode/S6Y-CON--814DC6C4-260D-410C-A320-6A11E97464B4" target="_blank" rel="noopener noreferrer" class="donation-btn satispay-btn">
+    <img src="{{ $satispay.RelPermalink }}" alt="Dona con Satispay" width="120" height="44">
   </a>
 </div>

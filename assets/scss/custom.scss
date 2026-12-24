@@ -655,6 +655,31 @@ input[type="reset"],
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.14);
 }
 
+.donation-container .satispay-btn,
+.satispay-btn.donation-btn {
+    background-color: #f94c43 !important;
+    color: #ffffff !important;
+}
+
+.satispay-btn img {
+    transition: filter 180ms ease;
+}
+
+.donation-container .satispay-btn:hover,
+.donation-container .satispay-btn:focus-visible,
+.satispay-btn.donation-btn:hover,
+.satispay-btn.donation-btn:focus-visible {
+    background-color: #e0443c !important;
+    color: #ffffff !important;
+    border-radius: 3px !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.14);
+}
+
+.satispay-btn:hover img,
+.satispay-btn:focus-visible img {
+    filter: brightness(0.9);
+}
+
 #back-to-top button,
 .toc-btn button,
 .mermaid-toolbar button,
