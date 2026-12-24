@@ -1,6 +1,7 @@
 ---
 title: "Samsung Galaxy S2: Accessori + App"
-date: "2013-05-18"
+date: 2013-05-18
+lastmod: 2013-05-18
 categories: 
   - "tecnologia"
   - "amarcord"

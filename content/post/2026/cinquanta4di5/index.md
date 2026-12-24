@@ -1,8 +1,8 @@
 ---
 title: "Cinquanta (2007-2016)"
 description: "Cose successe durante i miei primi 50 anni (parte 4/5)"
-date: "2026-12-22"
-lastmod: "2026-12-23"
+date: 2026-12-22
+lastmod: 2026-12-23
 categories: 
   - "amarcord"
   - "tecnologia"
@@ -30,15 +30,24 @@ Quarto post della serie "Cinquanta", che ho iniziato a scrivere appena diventato
 
 # 2007
 
-L'inizio della **crisi dei mutui subprime** negli Stati Uniti mette a nudo la fragilità di un sistema finanziario gonfiato da derivati complessi e prestiti ad alto rischio, preparando il terreno al crollo globale dell'anno successivo.
+La **crisi dei mutui subprime** negli USA prepara il terreno al crollo finanziario globale dell'anno successivo.  
+In Francia viene eletto presidente **Nicolas Sarkozy**.  
 
-In Francia viene eletto presidente **Nicolas Sarkozy**, mentre sul piano tecnologico Microsoft rilascia per il pubblico domestico **Windows Vista**, un sistema operativo appesantito da richieste hardware esose, problemi di compatibilità e notifiche di sicurezza invadenti che spinsero molti utenti a restare su XP.
+Microsoft rilascia per il pubblico domestico **Windows Vista**.  
+Per gli appassionati di PC è diventato quasi il simbolo del fallimento, peggio ancora dell'antenato WinME: un disastro, pesante e pieno di problemi, tanto che in molti siamo rimasti su WinXP più a lungo possibile.
 
-Apple lancia il primo **iPhone**, ridefinendo completamente il concetto di smartphone grazie all'interfaccia capacitiva multi-touch e al browser web completo in tasca.
+Google presenta **Android**, destinato a diventare il sistema operativo mobile più diffuso al mondo.  
+Il mio primo smartphone fu, qualche anno dopo, il [Samsung Galaxy S2](https://it.wikipedia.org/wiki/Samsung_Galaxy_S_II) fornitomi dall'azienda, un telefono iconico, apprezzato per molto tempo dal mercato e dalle community di modder, che ci hanno costruito un sacco di ROM custom, prolungandone la vita ben oltre il termine del supporto ufficiale Samsung. Ci scrissi [uno dei miei primi post]({{< ref "samsung-galaxy-s2-accessori-app" >}}).  
+Prima dell'S2 già avevo posseduto almeno altri 4 smartphone: un [Nokia 7650](https://it.wikipedia.org/wiki/Nokia_7650), un pessimo [Motorola Accompli 008](https://www.mobilephonemuseum.com/phone-detail/motorola-accompli-a008), un [HTC Vox](https://en.wikipedia.org/wiki/HTC_S710) che adoravo, e un [Blackberry 9700](https://en.wikipedia.org/wiki/BlackBerry_Bold_9700). L'unico che funzionava male era quello con touchscreen, che prendeva male la maggior parte dei tocchi, mentre il mio preferito aveva DUE tastiere... quanta diffidenza potevo aver maturato verso i touchscreen?
 
-Nello stesso anno Amazon lancia il primo **Kindle**, sdoganando la lettura digitale grazie allo schermo e-ink riposante per gli occhi
+# TODO ----------
+Apple lancia il primo **iPhone**.  
+Non avevo mai fatto caso che fosse lo stesso anno dell'annuncio di Android. Un prodotto che, come spesso accade nel mondo Apple, innova poco, ma perfeziona molte caratteristiche dei dispositivi già esistenti tanto da renderle utilizzabili anche dai bambini, fa una bella confezione e la presenta al mondo con grande sfarzo.
 
-Google guida la nascita dell'**Open Handset Alliance** presentando ufficialmente **Android**, destinato a diventare il sistema operativo mobile più diffuso al mondo; sul fronte dei trasporti e delle infrastrutture, in Europa entra in vigore il Trattato di Lisbona (firmato proprio in quell'anno).
+Amazon lancia il primo **Kindle**, sdoganando la lettura digitale grazie allo schermo e-ink riposante per gli occhi.  
+Sono un fan di questi dispositivi, ne ho scritto abbondantemente [qui]({{< ref "kindle" >}}), [qui]({{< ref "pimpmykindle" >}}) e [qui]({{< ref "ebook-reader" >}}).
+
+
 
 # 2008
 

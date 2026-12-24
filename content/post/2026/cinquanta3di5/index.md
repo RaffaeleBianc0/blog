@@ -2,7 +2,7 @@
 title: "Cinquanta (1997-2006)"
 description: "Cose successe durante i miei primi 50 anni (parte 3/5)"
 date: 2026-12-22
-lastmod: 2026-12-22
+lastmod: 2026-12-24
 categories: 
   - "amarcord"
   - "tecnologia"
@@ -185,8 +185,8 @@ Mi ha sempre impressionato come il progresso ci abbia portato a dialogare oggi c
 
 Mark Zuckerberg lancia **Facebook**.  
 Quasi tutti ne diventiamo utenti, chi prima chi dopo, io nel 2007 quando MySpace era all'apice del proprio successo. All'inizio non lo uso nemmeno, avevo già MySpace, perché dovrei dedicare tempo ad un secondo posto simile. Cambierò presto opinione, e ci sprecherò sopra centinaia di ore.  
-Nel corso del tempo FB acquisisce nuove funzionalità, e finisce che puoi pubblicarci di tutto: testi lunghi (come i blog), testi brevi (come Twitter/X), foto (come Instagram), video brevi (come TikTok), video lunghi (come YouTube), link (come Digg una volta), ci sono i gruppi (come i forum), ci sono i giochini (come sullo smartphone), insomma è una sandbox che per molti diventa quasi tutto l'internet che utilizzano.  
-Tecnicamente è un lavoro fantastico, ma _s'ha da fattura'_, quindi col passare del tempo l'invasione della profilazione e dell'advertising lenta e progressiva, da sindrome della rana bollita, porta la piattaforma ad essere oggi uno scempio della versione di 20 anni fa, metà di quello che vediamo sono pubblicità o contenuti che non ci interessano, un eterno annaspare alla ricerca della nostra attenzione, di farci seguire un account in più, di farci stare un minuto in più a scrollare, _retention-at-all-costs_ per poterci spingere addosso quelle due pubblicità in più e portarsi a casa lo spicciolo in più. E noi intanto smettiamo di usarlo, passiamo su altre piattaforme o proprio su nessuna, perché il trend no-social sembra in lenta ma costante crescita, e probabilmente è solo un bene per tutti.
+Nel corso del tempo FB acquisisce nuove funzionalità, e finisce che puoi pubblicarci di tutto: testi lunghi (come i blog), testi brevi (come Twitter/X), foto (come Instagram), video brevi (come TikTok), video lunghi (come YouTube), link (come Digg una volta), ci sono i gruppi (come i forum), ci sono i giochini (come sullo smartphone)... insomma diventa una specie di _sandbox all-inclusive_ che per molti diventa quasi tutto l'internet che utilizzano.  
+Tecnicamente è un lavorone, ma tutte queste funzioni e questi contenuti così eterogenei sono un carico cognitivo troppo elevato per l'utente medio appassionato di _brain-rot_. E poi, soprattutto, _s'ha da fattura'_ quindi col passare del tempo l'invasione della profilazione e dell'advertising lenta e progressiva, da sindrome della rana bollita, porta la piattaforma ad essere oggi uno scempio della vecchia gloria che fu: metà di quello che vediamo sono pubblicità o "contenuti suggeriti" che non ci interessano, un eterno annaspare alla ricerca della nostra attenzione, di farci fare ancora un paio di scroll, _retention-at-all-costs_ per poterci spingere addosso quelle due pubblicità in più e portarsi a casa lo spicciolo dagli inserzionisti. E noi intanto, una persona alla volta, smettiamo di usarlo, passiamo su altre piattaforme o proprio su nessuna: il trend no-social sembra in lenta ma costante crescita, e probabilmente è solo un bene per tutti, anche se per me è un peccato aver visto corrompersi lentamente l'idea di "trovarsi tutti online nello stesso posto".
 
 Google presenta **Gmail**.  
 E' probabilmente la migliore mailbox ancora oggi a distanza di 20+ anni, se uno ignora l'aspetto privacy, cioè la scansione completa dei tuoi messaggi applicata per anni così da ottenere una profilazione perfetta e poterti spammare la pubblicità con precisione chirurgica.  
