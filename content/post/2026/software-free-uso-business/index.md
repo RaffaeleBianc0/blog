@@ -1,8 +1,8 @@
 ---
 title: "Software free che uso (anche) sul PC aziendale"
 description: "... rispettando licenze d'uso e privilegi utente limitati"
-date: "2026-08-20"
-lastmod: "2026-12-08"
+date: 2026-08-20
+lastmod: 2026-12-08
 categories: 
   - "tecnologia"
 image: "images/software.jpg"
@@ -115,13 +115,14 @@ Stesso discorso per le possibilità di modifica delle immagini, nettamente super
 
 
 ## restic
-**Sostituisce:** qualsiasi software/metodo di backup locale  
+**Sostituisce:** qualsiasi software/metodo di backup  
 **Website:** https://restic.net  
 **scoop:** `scoop install restic`
 
-Tool opensource a linea di comando che ha tutte le caratteristiche necessarie a supportare un buon piano di backup locale:  
+Tool opensource a linea di comando che ha tutte le caratteristiche necessarie a supportare un buon piano di backup:  
 * **versioning**, perché se ti becchi un ransomware e il nuovo backup sovrascrive quello precedente hai perso tutto
 * **cifratura**, perché se ti rubano il backup almeno non riescono ad accedere ai dati
 * **deduplicazione**, per occupare meno spazio sul supporto
 * **performance**, è davvero velocissimo ad analizzare interi dischi e backuppare solo le cose cambiate
-* è **scriptabile**, così da controllarne l'esecuzione in modo preciso (es. percorsi, schedulazione, log, report a schermo)
+* **local+cloud**, può scrivere il backup su molte destinazioni
+* è **scriptabile** (ovviamente, essendo CLI), così posso controllarne l'esecuzione in modo preciso (es. percorsi, schedulazione, log, report a schermo)

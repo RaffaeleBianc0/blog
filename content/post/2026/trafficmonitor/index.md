@@ -19,7 +19,7 @@ Excursus amarcord su come visualizzo in realtime l'uso di risorse mentre lavoro 
 # L'abitudine
 È da una vita che tengo visualizzato a schermo qualche indicatore sull'utilizzo real-time delle risorse hardware, come cpu, ram, rete.  
 
-Il motivo non è strettamente pratico, perché un colpetto di {{< tasto "Ctrl" >}}+{{< tasto "⬆️Shift" >}}+{{< tasto "Esc" >}} mostra le stesse informazioni nel Task Manager di Windows, senza bisogno di installare nulla:  
+Il motivo non è strettamente pratico, perché un colpetto di <kbd>Ctrl</kbd>+<kbd>⬆️Shift</kbd>+<kbd>Esc</kbd> mostra le stesse informazioni nel Task Manager di Windows, senza bisogno di installare nulla:  
 ![](images/taskmgr.png)
 
 Credo che si tratti solo del gusto di avere le cose sempre sott'occhio, magari in forma grafica (lancette, barre, istogrammi).

@@ -127,7 +127,7 @@ Dopo poco tempo però scopro il metodo che sto usando adesso, che aggiunge a tut
 1. Con l'integrazione [GitHub](https://github.com/RaffaeleBianc0) installata in VS Code, con un click faccio l'**upload dei file nuovi e modificati nel mio repository "blog" su GitHub**, che significa ottenere in automatico questi vantaggi:
     * **backup** online di tutti i file sorgente del blog
     * **versionamento** di ogni file (posso tornare indietro nella storia se qualcosa non mi piace o si rompe)
-    * **editor VS Code online** per modificare i miei file da qualunque dispositivo e aggiornare così il blog anche quando non ho il mio PC: basta accedere al repo GitHub, premere il punto {{< tasto "." >}} sulla tastiera, e succede la magia! Si apre nel browser lo stesso ambiente VSCode che ho sul PC di casa, che punta direttamente alla stessa struttura di cartelle e che ha già le mie impostazioni abituali perché sono sincronizzate... è la perfezione! Poi quando torno al mio PC basta letteralmente 1 click nell'estensione GitHub di VSCode per fare il _pull_ di tutte le cose modificate online e allineare tutto.
+    * **editor VS Code online** per modificare i miei file da qualunque dispositivo e aggiornare così il blog anche quando non ho il mio PC: basta accedere al repo GitHub, premere il punto <kbd>.</kbd> sulla tastiera, e succede la magia! Si apre nel browser lo stesso ambiente VSCode che ho sul PC di casa, che punta direttamente alla stessa struttura di cartelle e che ha già le mie impostazioni abituali perché sono sincronizzate... è la perfezione! Poi quando torno al mio PC basta letteralmente 1 click nell'estensione GitHub di VSCode per fare il _pull_ di tutte le cose modificate online e allineare tutto.
 
 1. [Questa](https://github.com/RaffaeleBianc0/blog/blob/main/.github/workflows/deploy.yml) [**GitHub Action**](https://github.com/features/actions) fa un'altra magia ogni volta che il mio repository "sente" una modifica, perché succedono automaticamente queste cose in background:
     * installa l'ultima versione di Hugo in una VM di GitHub
@@ -155,7 +155,7 @@ Ecco l'elenco di quelle che ricordo di aver fatto, dalla più importante in giù
 * Modifica all'ordine di caricamento dei componenti della pagina, in modo che il main menu venga caricato presto, e le immagini per ultime.
 * Aggiunta delle syndication e delle Webmention in coda ai post, con stile aderente a quello della pagina.
 * Tooltip su alcuni elementi dell'interfaccia, quando ci passi sopra col mouse.
-* Generazione di nuovi shortcodes Hugo (es. per creare un pulsante partendo da una immagine, o per rappresentare un {{< tasto "tasto" >}} della tastiera).
+* Generazione di nuovi shortcodes Hugo (es. per creare un pulsante partendo da una immagine, o per rappresentare un <kbd>tasto</kbd> della tastiera).
 * Popup di ricerca creato da zero, con stile aderente a quello della pagina.
 * Generazione di nuove icone SVG per il main menu, semplicemente chiedendo "genera icone appropriate per ciascuna voce del menu".
 * Modifiche minori sparse ovunque (font, dimensioni, bordi, colori, margini, davvero un po' di tutto).

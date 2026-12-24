@@ -25,15 +25,12 @@ menu:
 
 
 
-# Schieramenti contrapposti
-Sull'utilizzo delle AI per la creazione di contenuti, in alcune discussioni sembra che il web sia spaccato in due: da una parte gli **entusiasti** che pensano sia il superpotere che risolve qualunque problema, e dall'altra gli **oppositori** che appena annusano la possibilità anche remota che quanto hanno appena letto/visto sia stato creato anche con un minimo aiuto di una AI, subito lo schifano, lo insultano, e lo rifiutano integralmente.  
+# Schieramenti
+Sull'utilizzo delle AI per la creazione di contenuti, in alcune discussioni sembra che il web sia spaccato in due: da una parte gli **entusiasti** che pensano sia il superpotere che risolve qualunque problema, e dall'altra gli **oppositori** che appena annusano la possibilità che quanto hanno appena letto/visto sia stato creato anche con un minimo aiuto di una AI, subito lo schifano, lo insultano, e lo rifiutano integralmente.  
 
 Esiste addirittura un protocollo ([human.json](https://codeberg.org/robida/human.json)) per dichiarare formalmente l'umanità dell'autore di contenuti, e per garantire quella di altri siti di cui ci si fida, creando un network virtuoso di fiducia. L'idea mi sembra interessante.
 
-
-
-# La mia posizione
-Sono pragmatico, il luddismo è poetico ma poco praticabile, quindi uso gli strumenti AI quando ritengo sensato farlo, e questa valutazione include il tipo di contenuto da generare, il suo significato per me, il costo, e il tempo risparmiato.
+Per quanto mi riguarda, cerco come sempre di essere molto pragmatico: il luddismo è poetico ma poco praticabile, mentre l'efficacia degli strumenti AI (opportunamente governati) è oggettivamente strabiliante, quindi li uso in base a quello che devo farci - una valutazione considera il tipo di contenuto da generare, il suo significato per me, il costo, e il tempo risparmiato.
 
 
 
@@ -41,39 +38,41 @@ Sono pragmatico, il luddismo è poetico ma poco praticabile, quindi uso gli stru
 
 ## Preparazione: 50% AI
 
-Per documentarmi su quello di cui voglio scrivere, spesso faccio la prima sgrezzatura con l'AI, e poi un secondo round di approfondimento con una normale ricerca su quanto ho ottenuto dalla AI, sia per scongiurare allucinazioni, sia per trovare informazioni alla fonte, invece che rimasticate da un software.  
+Per **documentarmi** su quello di cui voglio scrivere, spesso faccio la prima sgrezzatura con l'AI, e poi un secondo round di approfondimento con una normale ricerca su quanto ho ottenuto dalla AI, sia per scongiurare allucinazioni, sia per trovare informazioni alla fonte, invece che rimasticate da un software.  
 
-La struttura dei post, è quasi sempre costruita a mano; solo in pochi casi ho chiesto una idea ad una AI sulle sezioni da sviluppare, per avere una base di partenza immediata e iniziare a scrivere.
-
-
-
-## Testi: 100% hand-made  
-
-Uno dei motivi per cui ho fatto questo blog è la scrittura stessa, intesa come canale per esprimermi, e per lasciare una traccia di me.  
-Quindi **tutto il testo che leggi qui è stato scritto rigorosamente da me**, non ci sono copia-e-incolla di frasi generate da AI.
+La **struttura dei post** è quasi sempre costruita a mano; solo in pochi casi ho chiesto una idea ad una AI sulle sezioni da sviluppare, per avere una base di partenza immediata e iniziare a scrivere immediatamente.  
+Faccio molto spesso modifiche a questa struttura iniziale man mano che lavoro su un post, capita anche dopo averlo pubblicato: aggiungo capitoli, li raggruppo sotto ad un nuovo capitolo "padre", eccetera, ogni post è un organismo vivente in evoluzione.
 
 
 
-## Verifica finale: 100% AI
+## Testi: 0% AI
+
+Uno dei motivi principali per cui ho fatto questo blog è la scrittura stessa, come canale per esprimermi e per lasciare qualcosa di me.  
+Quindi **tutto il testo che leggi qui è stato scritto rigorosamente da me**, _100% hand-made_, e non ci sono copia-e-incolla di paragrafi generati da AI "tanto per fare volume".  
+
+
+
+## Check finale: 50% AI
 
 Quando ho concluso un testo, copio-e-incollo tutto dentro una AI, e termino il prompt chiedendo: "è tutto corretto?".  
-Se dalla risposta emerge qualcosa su cui lavorare, procedo, seguendo sempre lo stesso iter della fase "Ricerca" di cui scrivevo sopra: voglio sempre convergere verso un contenuto che sia mio.
+Se dalla risposta emerge qualcosa su cui lavorare, procedo, seguendo sempre lo stesso iter della fase "Preparazione" di cui scrivevo sopra perché voglio sempre convergere verso un contenuto che sia mio, ma privo di errori, che il web è già farcito di disinformazione e non voglio contribuire a rovinarlo ulteriormente.
 
 
 
-## Copertine: 100% AI
+## Copertine: 75% AI
 
-Non ritengo le copertine degli articoli un contenuto importante in questo blog, sono solo una decorazione.  
+In questo blog, fatto soprattutto di testo, le copertine degli articoli sono solo una decorazione.  
 E non sono mai state farina del mio sacco nemmeno prima delle AI, quando andavo a rubacchiare immagini online.  
 
 Oggi preferisco generarle da zero incollando nel prompt l'intero post, dopo averlo scritto tutto o almeno abbozzato.  
-Così ottengo una immagine inedita, e con un po' di elementi contestuali al testo, che resta il protagonista nel mio blog.
+Così ottengo una immagine inedita e con un po' di elementi contestuali al testo, a sforzo zero, e con un risultato estetico che mi piace molto.
 
+L'unica eccezione sono alcune copertine di script o webapp che ho realizzato, e che mi piace catturare in GIF animate con [ShareX]({{< ref "software-free-uso-business#sharex" >}}), così ottengo una copertina animata che dà un po' di movimento al blog.
 
 
 ## Struttura/presentazione: 90% AI
 
-Per apportare modifiche ai file "sorgente" di questo blog (cioè override del tema, partials, CSS/SCSS, JS, font, icone, file di configurazione, e tutto il resto), che vengono compilati da Hugo per ottenere queste pagine, ho usato _pesantemente_ le AI.  
+Per apportare modifiche ai file "sorgente" di questo blog (cioè override del tema, partials, shortcodes, CSS/SCSS, JS, font, icone, file di configurazione, e tutto il resto), che vengono compilati da Hugo per ottenere queste pagine, ho usato _pesantemente_ le AI.  
 
 La cosa è iniziata come esperimento nel 2025 con risultati interessanti, ed è esplosa nel 2026 con risultati strabilianti, direi il 90% delle mie richieste soddisfatte alla prima iterazione, e letteralmente molte decine di ore di lavoro risparmiate per me.  
 
@@ -85,25 +84,26 @@ La mia conoscenza rudimentale di HTML/CSS/JS, su cui in passato ho fatto molto e
 
 Mentre scrivo (fine 2026) non ho ancora acquistato un piano a pagamento: tutti i nomi che faccio di seguito quindi si riferiscono al rispettivo piano free.  
 
-Spesso raggiungo il limite di utilizzo e sono costretto a fermarmi fino al successivo ripristino dei token free, ma non essendo questo un lavoro non ho alcun problema ad aspettare qualche giorno/settimana prima di proseguire; e durante questa attesa preparo i prossimi prompt in una nota di Google Keep, sulla quale lavoro meticolosamente ogni volta che mi metto al PC a casa e ho token disponibili.
+Spesso raggiungo il limite di utilizzo e sono costretto a fermarmi fino al successivo ripristino dei token free, ma non avendo scadenze da rispettare non ho alcun problema ad aspettare qualche giorno/settimana prima di proseguire; e durante questa attesa preparo i prossimi prompt in una nota di Google Keep.
 
-**GitHub Copilot** integrato in VS Code: di gran lunga quello che ho usato di più per tutta la parte di **struttura**. E' uno strumento portentoso, e con un limite di utilizzo piuttosto generoso anche se si resetta solo a inizio mese, a differenza di altri LLM che hanno slot di utilizzo free molto più ridotti ma con reset dopo qualche ora.
+**GitHub Copilot** integrato in VS Code: di gran lunga lo strumento AI che ho usato di più per tutta la parte di **struttura**, perché ad ogni richiesta analizza la cartella sorgente Hugo, interviene autonomamente su più file, e quando serve si fa da solo i test aprendo un browser dentro a VS Code e simulando vari layout e i click dell'utente... portentoso!  
+Ha pure un limite di utilizzo piuttosto generoso e con reset a inizio mese, a differenza di altri LLM che hanno slot di utilizzo free molto più ridotti ma con reset dopo qualche ora.
 
-**Gemini**: è quello che uso per la generazione di **immagini di copertina** (e in generale in tutte le cose quotidiane, al di là di questo sito).
+**Gemini**: è quello che uso per la generazione di **immagini di copertina**, e anche per **generare i prompt da usare dentro a Copilot** (e in generale in tutte le cose quotidiane, al di là di questo sito).
 
-**Claude**: usato brevemente prima di scoprire Copilot dentro a VS Code, per chiedergli come fare le modifiche e poi farmele a mano... è chiaro che avere l'agente Copilot che modifica direttamente i file del progetto aumenta l'efficacia di ordini di grandezza.
+**Claude**: usato brevemente prima di scoprire Copilot in VS Code, per chiedergli come fare le modifiche e poi farmele a mano... è chiaro che avere l'agente Copilot che modifica direttamente i file del progetto e si fa da solo i test aumenta l'efficacia di ordini di grandezza, quindi per ora Claude è parcheggiato.
 
-**Qwen2.5-Coder-7B**, modello **eseguito localmente** integrato in VS Code tramite estensioni "Continue" e "Cline" (in momenti diversi): ci ho fatto qualche esperimento ma non sono riuscito ad ottenere risposte utili.  
+**Qwen2.5-Coder-7B**, modello **eseguito localmente** integrato in VS Code tramite le estensioni "Continue" e "Cline": ci ho fatto qualche esperimento ma non sono riuscito ad ottenere risposte utili.  
 Credo si sia trattato di un problema di configurazione su cui non ho messo sufficiente attenzione, e ho lasciato perdere presto; oppure può essere che modelli così piccoli non riescano a gestire la complessità dei prompt che sottoponevo.  
-Comunque è un tema su cui voglio tornare senz'altro, l'uso di modelli locali va approfondito.
+Comunque è un tema su cui voglio tornare senz'altro, l'uso di modelli locali va approfondito, magari per i task più semplici visto che non dispongo di una GPU granché potente.
 
 
 
 # Prompt che ho utilizzato
 Quelli che seguono sono un piccolo sottoinsieme dei prompt che ho utilizzato, che rispondono a queste caratteristiche:
-- sono successivi alla data di creazione di questa pagina, momento in cui ho scoperto che esiste [la slash page "/ai"](https://slashpages.net/#ai)
-- mi sono ricordato di appuntarli qui dentro, magari durante l'attesa del risultato
-- sono significativi, cioè un minimo articolati e diversi da quelli già presenti
+- sono successivi alla data di creazione di questa pagina, che è il giorno in cui ho scoperto che esiste [la slash page "/ai"](https://slashpages.net/#ai) e ho deciso di averne una qui;
+- mi sono ricordato di appuntarli qui dentro, magari durante l'attesa del risultato;
+- sono significativi, cioè un minimo articolati e diversi da quelli già presenti, e credo interessanti come esempi per capire come ho pilotato le AI per migliorare questo sito.
 
 
 

@@ -1,8 +1,8 @@
 ---
 title: "Ebook reader"
-description: "Come sceglierei un dispositivo per leggere ebook oggi"
+description: "Come sceglierei un dispositivo per leggere"
 date: 2026-12-23
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 categories: 
   - "tecnologia"
 image: "images/cover-ebook-reader.jpeg"
@@ -118,21 +118,22 @@ Ci sono anche misure più grandi, come 8" 10" 13", quasi tutte pensate per chi h
 ## 3. Colori: sì o no?
 Non è affatto scontato preferire le varianti a colori.  
 
-La tecnologia attuale di e-ink a colori più diffusa è [(Kaleido 3)](https://www.eink.com/brand/detail/Kaleido3).  
+Per un e-ink a colori, la tecnologia attuale più diffusa si chiama "[Kaleido 3](https://www.eink.com/brand/detail/Kaleido3)".  
 Per rendere i colori, sfrutta uno strato aggiuntivo sovrapposto allo strato del nero, e questo strato aggiuntivo si vede anche quando viene lasciato "trasparente", cioè quando non ci sono colori da mostrare, rende tutta la schermata leggermente più scura rispetto ai display e-ink B/N.  
 Conseguenze:
 - **sfondo grigio chiaro**, mai bianco;
 - **testo leggermente sfocato**, anche quello nero su sfondo bianco;
 - devi alzare l'illuminazione integrata per vedere lo sfondo chiaro, e quindi **consumi un po' più di batteria** mediamente.
 
-I display e-ink B/N sono al contrario ben contrastati, lo sfondo bianco è più chiaro, e il testo è più nitido: è la perfezione per le normali pagine di testo dei libri.
+Per un e-ink B/N, la tecnologia attuale migliore disponibile si chiama "[Carta 1300](https://goodereader.com/blog/electronic-readers/everything-you-need-to-know-about-e-ink-carta-1300/)".  
+I display e-ink B/N sono ben contrastati, lo sfondo bianco è più chiaro, e il testo è più nitido: è **la perfezione per le normali pagine di testo**.
 
 Quindi devi risponderti con la massima onestà: ti **servono** i colori?  
-A parte le copertine dei libri, che vedi solo nei pochi secondi prima di proseguire la lettura e come screensaver del dispositivo spento (che comunque non vedrai mai perché _devi_ usare una cover "a libro", i display e-ink sono molto delicati), c'è altro per cui i colori ti serviranno? Leggerai spesso fumetti, riviste, web magazine pieni di foto?  
-Se leggerai solo libri, migliaia di pagine di testo, allora io **mi sento di consigliare un dispositivo in bianco e nero**; anche per la navigazione web su dispositivi dotati di browser, rinunciare ai colori non cambia granché l'esperienza di lettura.
+Intendo: a parte le copertine dei libri, che vedrai nei pochi secondi prima di proseguire la lettura (e invece NON vedrai come screensaver del dispositivo spento perché _devi_ usare una cover "a libro", i display e-ink sono molto delicati), c'è altro per cui i colori ti serviranno? Leggerai cioè spesso fumetti, riviste, web magazine pieni di foto?  
+Se leggerai solo libri, migliaia di pagine di testo, allora io **mi sento di consigliare un dispositivo in bianco e nero**; anche per la navigazione web su dispositivi dotati di browser, rinunciare ai colori non cambia granché l'esperienza di _lettura_ (che, ricordo, è l'obiettivo finale di questa pagina).
 
-Non si tratta di una scelta legata al budget: nota infatti come i prezzi dello stesso modello a colori e in B/N siano spesso allineati.  
-Si tratta proprio di una scelta legata allo scopo di utilizzo previsto.
+Non si tratta di una scelta legata al budget: nota infatti come i prezzi dello stesso modello a colori e in B/N sono spesso allineati.  
+Si tratta proprio di una scelta legata allo scopo di utilizzo.
 
 Anche su questo parametro, consiglio il giretto al centro commerciale per guardare con i tuoi occhi due modelli affiancati e sperimentare con luminosità diverse: anche se probabilmente l'illuminazione ambientale sarà talmente alta da impedire un confronto sensato, avvicinati molto allo schermo e guarda bene il normale testo nero su bianco, dovresti notare subito la differenza in nitidezza e contrasto.
 
@@ -142,20 +143,22 @@ Anche su questo parametro, consiglio il giretto al centro commerciale per guarda
 I marchi che credo siano i più interessanti oggi per il mio scopo sono questi:
 
 **Senza Android:**
-- **Kobo** (forse i più noti dopo i Kindle, riparabili, ampio store, supporto al sideloading degli EPUB e a KOReader)
-- **Pocketbook** (ottimi per sideloading dei file EPUB, e supporto nativo a KOReader)
+- **Pocketbook** (ottimi per sideloading dei file EPUB, e supporto nativo a KOReader, la cui installazione è elementare)
+- **Kobo** (i più noti dopo i Kindle, riparabili, ampio store, ma soprattutto supportano senza frizioni il sideloading degli EPUB e l'installazione di KOReader è meno rischiosa rispetto ai Kindle)
 - **Amazon** (i Kindle sono ok tranne il modello base, ma l'installazione di KOReader richiede una procedura non totalmente priva di rischi, e c'è il problemone del _vendor lock-in_ naturalmente)
 
 **Con Android:**
 - **Onyx** Boox serie Go (ottimo compromesso)
-- **BigMe** B6 e B7 (più costosi ma più dotati)
+- **BigMe** B6 e B7 (più costosi, hardware più avanzato)
 
 
 
 # Modelli
-Una volta deciso se vuoi un dispositivo Android o no, quasi ogni marchio citato fornisce le 4 combinazioni di polliciaggio e colori:
+Una volta deciso se vuoi un dispositivo Android o no, quasi ogni marchio citato fornisce le 4 combinazioni di polliciaggio e colori.  
 
-|Marca e modello|Android|Pollici|Colori|Prezzo|Note
+Mentre scrivo (fine 2026) i candidati sono questi:
+
+|Marca e modello|Android|Pollici|Colori|Prezzo|Note personali
 |-|-|-|-|-|-|
 |BigMe B7 Pro|Android|7"|Colori|400|Migliore dotazione HW/SW (colori)
 |Onyx Boox Go 7 Color (Gen II)|Android|7"|Colori|290|Miglior compromesso Android (colori)
@@ -165,15 +168,14 @@ Una volta deciso se vuoi un dispositivo Android o no, quasi ogni marchio citato 
 |BigMe B6 BW|Android|6"|BW|180
 |Onyx Boox Go 6 (Gen II)|Android|6"|BW|200
 |Kobo Libra Colour|NO Android|7"|Colori|260
-|Pocketbook Era Color|NO Android|7"|Colori|260
-|Pocketbook Era Lite|NO Android|7"|BW|220
+|Pocketbook Era Color|NO Android|7"|Colori|260|Migliore no-Android (colori)
+|Pocketbook Era Lite|NO Android|7"|BW|220|Migliore no-Android (BW)
 |Kobo Clara Colour|NO Android|6"|Colori|190
-|Pocketbook Verta Color|NO Android|6"|Colori|230
+|Pocketbook Verta Color|NO Android|6"|Colori|180
 |Kobo Clara BW|NO Android|6"|BW|170
-|Pocketbook Verta|NO Android|6"|BW|220
-|Pocketbook Verse|NO Android|6"|BW|120|Migliore scelta low-budget
+|Pocketbook Verta|NO Android|6"|BW|180
 
 
 
 # Risorse online
-[Comparisontabl.es](https://comparisontabl.es/e-readers/) è la risorsa migliore che ho trovato per confrontare marche e modelli in base a tutti i parametri possibili; ne consiglio l'uso da PC, perché la forma tabellare dei dati si consulta meglio con uno schermo grande.
+[Comparisontabl.es](https://comparisontabl.es/e-readers/) è la risorsa migliore che ho trovato per confrontare marche e modelli in base a tutti i parametri possibili, con tutti i dati aggiornati; ne consiglio l'uso da PC, perché la forma tabellare dei dati si consulta meglio con uno schermo grande.
