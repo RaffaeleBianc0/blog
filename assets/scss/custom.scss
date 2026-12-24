@@ -83,8 +83,31 @@ h6 {
             }
         }
 
-        details[open] > .submenu-toggle svg {
+        details[open] > .submenu-toggle .submenu-chevron svg {
             transform: rotate(90deg);
+        }
+
+        .submenu-chevron {
+            display: flex;
+            flex: 0 0 auto;
+        }
+
+        &.menu-item--toggle-row .submenu-toggle {
+            position: relative;
+            width: 100%;
+            justify-content: flex-start;
+            gap: var(--menu-icon-separation);
+            padding: 4px 6px;
+
+            > svg {
+                width: 20px;
+                height: 20px;
+            }
+
+            .submenu-chevron {
+                justify-content: center;
+                width: 38px;
+            }
         }
 
         .submenu-row {
@@ -95,7 +118,8 @@ h6 {
             }
         }
 
-        &.current > .submenu-row > a {
+        &.current > .submenu-row > a,
+        &.current.menu-item--toggle-row .submenu-toggle {
             color: var(--accent-color);
             font-weight: bold;
             background-color: color-mix(in srgb, var(--accent-color) 16%, transparent);
@@ -615,6 +639,14 @@ input[type="reset"],
     li.active-class > a {
         margin-left: 0;
         padding-left: calc(5px - var(--heading-border-size));
+        display: block;
+        color: var(--menu-item-hover-color);
+        background-color: var(--menu-item-hover-bg);
+        border-radius: 3px;
+        box-shadow:
+            0 0 0.55rem color-mix(in srgb, var(--accent-color) 45%, transparent),
+            0 0 1rem color-mix(in srgb, var(--accent-color) 20%, transparent);
+        font-weight: bold;
     }
 }
 

@@ -265,16 +265,18 @@ Non esiste una transazione atomica fra Git e i servizi social: un timeout, un er
 
 ## Aprire il mainmenu tramite URL
 
+La voce `blog` contiene automaticamente le categorie in ordine alfabetico. Quando lo spazio verticale lo consente, il sottomenu `/slashes` ha la precedenza nell'apertura automatica; i sottomenu restano comunque apribili manualmente. Aprendo un sottomenu, gli altri si chiudono.
+
 Per condividere un link che, una volta aperto su mobile, mostri subito il menu principale, aggiungere `?menu=open` all'URL della pagina:
 
 ```text
 https://www.RaffaeleBianco.it/blog/uses/?menu=open
 ```
 
-Per aprire anche una voce con sottovoci, aggiungere `expand` con l'identificatore della voce configurato in `hugo.toml`. Per esempio, `/slashes` ha `identifier = "slashes"`:
+Per aprire anche una voce con sottovoci, aggiungere `expand` con il suo identificatore. Per esempio, `/slashes` ha `identifier = "slashes"`:
 
 ```text
 https://www.RaffaeleBianco.it/blog/uses/?menu=open&expand=slashes
 ```
 
-`expand=slashes` da solo apre comunque il menu su mobile. Per espandere un'altra voce, sostituire `slashes` con il suo identificatore. Su desktop il menu è già visibile: il parametro espande la voce richiesta senza attivare il comportamento di apertura mobile.
+`expand=slashes` da solo apre comunque il menu su mobile. Per espandere il blog usare `expand=blog`; per un'altra voce, sostituire `slashes` con il suo identificatore. Su desktop il menu è già visibile: il parametro espande la voce richiesta senza attivare il comportamento di apertura mobile.

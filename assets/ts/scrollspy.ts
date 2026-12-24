@@ -46,7 +46,12 @@ function buildIdToNavigationElementMap(navigation: NodeListOf<Element>): IdToEle
 
 function computeOffsets(headers: NodeListOf<Element>) {
     let sectionsOffsets = [];
-    headers.forEach((header: HTMLElement) => { sectionsOffsets.push({ id: header.id, offset: header.offsetTop }) });
+    headers.forEach((header: HTMLElement) => {
+        sectionsOffsets.push({
+            id: header.id,
+            offset: header.getBoundingClientRect().top + (window.scrollY || window.pageYOffset)
+        });
+    });
     sectionsOffsets.sort((a, b) => a.offset - b.offset);
     return sectionsOffsets;
 }
@@ -58,13 +63,12 @@ function setupScrollspyForToC(tocContainer: HTMLElement) {
         return;
     }
 
-    let scrollableNavigation = tocContainer.querySelector("#TableOfContents") as HTMLElement | undefined;
-    if (!scrollableNavigation) {
-        console.warn("No #TableOfContents found in", tocContainer);
-        return;
-    }
+    let scrollableNavigation =
+        (tocContainer.querySelector("#TableOfContents") as HTMLElement | null) ??
+        (tocContainer.querySelector(".toc-nav") as HTMLElement | null) ??
+        tocContainer;
 
-    let navigation = tocContainer.querySelectorAll("#TableOfContents li");
+    let navigation = tocContainer.querySelectorAll("#TableOfContents li, .toc-nav li");
     if (!navigation || navigation.length === 0) {
         console.warn("No navigation items found in ToC");
         return;
@@ -121,6 +125,7 @@ function setupScrollspyForToC(tocContainer: HTMLElement) {
     }
 
     window.addEventListener("scroll", debounced(scrollHandler));
+    scrollHandler();
     
     // Resizing may cause the offset values to change: recompute them.
     function resizeHandler() {

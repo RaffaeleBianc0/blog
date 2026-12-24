@@ -14,6 +14,7 @@
         let lastScrollY = window.scrollY;
         let lastShowY = window.scrollY;
         let sidebarOverflowFrame = 0;
+        let initialSubmenuLayout = true;
 
         const coverHeightObserver = new ResizeObserver(entries => {
             entries.forEach(entry => {
@@ -71,13 +72,29 @@
             }
 
             submenus.forEach(submenu => {
+                submenu.open = false;
+            });
+            const slashesSubmenu = mainMenu.querySelector('[data-menu-id="slashes"] > details');
+            const candidates = slashesSubmenu
+                ? [slashesSubmenu, ...submenus.filter(submenu => submenu !== slashesSubmenu)]
+                : submenus;
+            for (const submenu of candidates) {
                 submenu.open = true;
-            });
-            const fitsViewport = mainMenu.scrollHeight <= mainMenu.clientHeight + 1;
-
-            submenus.forEach(submenu => {
-                submenu.open = fitsViewport;
-            });
+                if (mainMenu.scrollHeight <= mainMenu.clientHeight + 1) {
+                    break;
+                }
+                submenu.open = false;
+            }
+            if (initialSubmenuLayout) {
+                const expandId = new URLSearchParams(window.location.search).get("expand");
+                const requestedItem = Array.from(mainMenu.querySelectorAll("[data-menu-id]"))
+                    .find(item => item.dataset.menuId === expandId);
+                const requestedSubmenu = requestedItem?.querySelector("details");
+                if (requestedSubmenu) {
+                    requestedSubmenu.open = true;
+                }
+                initialSubmenuLayout = false;
+            }
             if (!desktopSidebar.matches && !wasShown) {
                 mainMenu.classList.remove("show");
             }
@@ -96,7 +113,18 @@
         window.addEventListener("resize", scheduleSubmenuExpansionUpdate);
         desktopSidebar.addEventListener("change", scheduleSidebarOverflowUpdate);
         desktopSidebar.addEventListener("change", scheduleSubmenuExpansionUpdate);
-        mainMenu?.addEventListener("toggle", scheduleSidebarOverflowUpdate, true);
+        mainMenu?.addEventListener("toggle", event => {
+            const submenu = event.target;
+            if (submenu instanceof HTMLDetailsElement && submenu.open &&
+                submenu.matches(".menu-item--submenu > details")) {
+                mainMenu.querySelectorAll(".menu-item--submenu > details").forEach(other => {
+                    if (other !== submenu) {
+                        other.open = false;
+                    }
+                });
+            }
+            scheduleSidebarOverflowUpdate();
+        }, true);
 
         function closeMainMenu() {
             if (!document.body.classList.contains("show-menu")) {

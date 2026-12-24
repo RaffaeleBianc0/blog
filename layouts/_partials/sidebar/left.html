@@ -55,17 +55,22 @@
 
     <ol class="menu" id="main-menu">
         {{ $currentPage := . }}
+        {{ $categories := slice }}
+        {{ with .Site.GetPage "/categories" }}{{ $categories = .Pages.ByTitle }}{{ end }}
         {{ range .Site.Menus.main }}
         {{ $active := or (eq $currentPage.RelPermalink .URL) (or ($currentPage.HasMenuCurrent "main" .)
         ($currentPage.IsMenuCurrent "main" .)) }}
-        {{ if .HasChildren }}
+        {{ $isBlog := eq .Identifier "blog" }}
+        {{ $isSlashes := eq .Identifier "slashes" }}
+        {{ if or .HasChildren (and $isBlog (gt (len $categories) 0)) }}
         {{ $parentActive := or (eq $currentPage.RelPermalink .URL) ($currentPage.IsMenuCurrent "main" .) }}
         {{ $expanded := $parentActive }}
         {{ range .Children }}
         {{ $childActive := or (eq $currentPage.RelPermalink .URL) ($currentPage.IsMenuCurrent "main" .) }}
         {{ if $childActive }}{{ $expanded = true }}{{ end }}
         {{ end }}
-        <li class="menu-item menu-item--submenu{{ if $parentActive }} current{{ end }}" data-menu-id="{{ .Identifier }}">
+        <li class="menu-item menu-item--submenu{{ if $isSlashes }} menu-item--toggle-row{{ end }}{{ if $parentActive }} current{{ end }}" data-menu-id="{{ .Identifier }}">
+            {{ if not $isSlashes }}
             <div class="submenu-row">
                 <a href="{{ .URL }}" {{ if eq .Params.newTab true }}target="_blank" {{ end }}>
                     {{ $icon := default .Pre .Params.Icon }}
@@ -78,11 +83,27 @@
                     <span>{{- .Name -}}</span>
                 </a>
             </div>
-            <details{{ if $expanded }} open{{ end }}>
+            {{ end }}
+            <details name="main-menu-submenus"{{ if $expanded }} open{{ end }}>
                 <summary class="submenu-toggle" aria-label="{{ printf "Espandi o comprimi %s" .Name }}">
+                    {{ if $isSlashes }}
+                    {{ with (default .Pre .Params.Icon) }}{{ partial "helper/icon" . }}{{ end }}
+                    <span>{{ .Name }}</span>
+                    {{ end }}
+                    <span class="submenu-chevron">
                     {{ partial "helper/icon" "chevron-right" }}
+                    </span>
                 </summary>
                 <ol class="submenu">
+                    {{ if $isBlog }}
+                    {{ range $categories }}
+                    <li{{ if eq $currentPage.RelPermalink .RelPermalink }} class="current"{{ end }}>
+                        <a href="{{ .RelPermalink }}"{{ if eq $currentPage.RelPermalink .RelPermalink }} aria-current="page"{{ end }}>
+                            <span>{{ .LinkTitle }}</span>
+                        </a>
+                    </li>
+                    {{ end }}
+                    {{ else }}
                     {{ range .Children }}
                     {{ $childActive := or (eq $currentPage.RelPermalink .URL) ($currentPage.IsMenuCurrent "main" .) }}
                     <li{{ if $childActive }} class="current" {{ end }}>
@@ -94,6 +115,7 @@
                             <span>{{- .Name -}}</span>
                         </a>
                     </li>
+                    {{ end }}
                     {{ end }}
                 </ol>
             </details>
