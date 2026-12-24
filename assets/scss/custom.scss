@@ -910,6 +910,17 @@ footer.site-footer {
   color: var(--body-text-color);
 }
 
+.article-list .p-summary,
+.homepage .article-list .p-summary {
+  color: var(--card-text-color-secondary);
+}
+
+.article-list article > .p-summary {
+  margin: 0;
+  padding: 0 var(--card-padding) var(--card-padding);
+  line-height: 1.5;
+}
+
 .homepage .article-meta svg {
   stroke: var(--body-text-color);
   width: 20px;
