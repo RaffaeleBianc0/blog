@@ -153,6 +153,30 @@ La data viene mostrata solo se diversa dalla data di pubblicazione.
 
 
 
+#### Esempio completo di front matter
+
+Un esempio di risposta con una copia pubblicata anche su un altro servizio:
+
+```yaml
+---
+title: "Una risposta"
+date: "2026-12-05"
+lastmod: "2026-12-05"
+categories:
+  - "tecnologia"
+description: "Un breve riepilogo mostrato nella card."
+in_reply_to: "https://example.org/post-a-cui-rispondo/"
+syndication:
+  - "https://social.example/mio-post"
+---
+
+Testo della risposta. Inserire nel contenuto un link al post a cui si risponde.
+```
+
+I campi di esempio vanno adattati al post effettivo; non è necessario inserire `in_reply_to` o `syndication` se non sono pertinenti.
+
+
+
 ### Uso delle Webmention
 
 #### Ricevere menzioni
@@ -237,29 +261,6 @@ Non esiste una transazione atomica fra Git e i servizi social: un timeout, un er
 - Controllare i registri esistenti, gli eventuali post pendenti e l'accessibilità delle copertine; provare il recupero prima di inviare post reali. L'invio Mastodon/Bridgy fallisce se pagina o immagine non sono raggiungibili, così può essere rilanciato.
 - Verificare quota e retention degli artifact, minuti runner e tempo aggiuntivo per i job separati. La matrice supporta al massimo 256 post per run. Eseguire `python -m unittest discover -s .github/scripts -p 'test_*.py' -v` e una build Hugo.
 
-
-
-### Esempio completo di front matter
-
-Un esempio di risposta con una copia pubblicata anche su un altro servizio:
-
-```yaml
----
-title: "Una risposta"
-date: "2026-12-05"
-lastmod: "2026-12-05"
-categories:
-  - "tecnologia"
-description: "Un breve riepilogo mostrato nella card."
-in_reply_to: "https://example.org/post-a-cui-rispondo/"
-syndication:
-  - "https://social.example/mio-post"
----
-
-Testo della risposta. Inserire nel contenuto un link al post a cui si risponde.
-```
-
-I campi di esempio vanno adattati al post effettivo; non è necessario inserire `in_reply_to` o `syndication` se non sono pertinenti.
 
 
 ## Aprire il mainmenu tramite URL
