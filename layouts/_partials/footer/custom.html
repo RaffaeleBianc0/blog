@@ -14,7 +14,6 @@
         let lastScrollY = window.scrollY;
         let lastShowY = window.scrollY;
         let sidebarOverflowFrame = 0;
-        let initialSubmenuLayout = true;
 
         const coverHeightObserver = new ResizeObserver(entries => {
             entries.forEach(entry => {
@@ -71,29 +70,26 @@
                 mainMenu.classList.add("show");
             }
 
-            submenus.forEach(submenu => {
-                submenu.open = false;
-            });
-            const slashesSubmenu = mainMenu.querySelector('[data-menu-id="slashes"] > details');
-            const candidates = slashesSubmenu
-                ? [slashesSubmenu, ...submenus.filter(submenu => submenu !== slashesSubmenu)]
-                : submenus;
-            for (const submenu of candidates) {
-                submenu.open = true;
-                if (mainMenu.scrollHeight <= mainMenu.clientHeight + 1) {
-                    break;
+            const expandId = new URLSearchParams(window.location.search).get("expand");
+            const requestedItem = Array.from(mainMenu.querySelectorAll("[data-menu-id]"))
+                .find(item => item.dataset.menuId === expandId);
+            const requestedSubmenu = requestedItem?.querySelector(":scope > details");
+            const activeSubmenu = submenus.find(submenu => submenu.open);
+
+            if (requestedSubmenu || activeSubmenu) {
+                (requestedSubmenu || activeSubmenu).open = true;
+            } else {
+                const slashesSubmenu = mainMenu.querySelector('[data-menu-id="slashes"] > details');
+                const candidates = slashesSubmenu
+                    ? [slashesSubmenu, ...submenus.filter(submenu => submenu !== slashesSubmenu)]
+                    : submenus;
+                for (const submenu of candidates) {
+                    submenu.open = true;
+                    if (mainMenu.scrollHeight <= mainMenu.clientHeight + 1) {
+                        break;
+                    }
+                    submenu.open = false;
                 }
-                submenu.open = false;
-            }
-            if (initialSubmenuLayout) {
-                const expandId = new URLSearchParams(window.location.search).get("expand");
-                const requestedItem = Array.from(mainMenu.querySelectorAll("[data-menu-id]"))
-                    .find(item => item.dataset.menuId === expandId);
-                const requestedSubmenu = requestedItem?.querySelector("details");
-                if (requestedSubmenu) {
-                    requestedSubmenu.open = true;
-                }
-                initialSubmenuLayout = false;
             }
             if (!desktopSidebar.matches && !wasShown) {
                 mainMenu.classList.remove("show");
@@ -110,9 +106,31 @@
         scheduleSidebarOverflowUpdate();
         scheduleSubmenuExpansionUpdate();
         window.addEventListener("resize", scheduleSidebarOverflowUpdate);
-        window.addEventListener("resize", scheduleSubmenuExpansionUpdate);
         desktopSidebar.addEventListener("change", scheduleSidebarOverflowUpdate);
-        desktopSidebar.addEventListener("change", scheduleSubmenuExpansionUpdate);
+        mainMenu?.addEventListener("click", event => {
+            if (!(event.target instanceof Element)) {
+                return;
+            }
+
+            const parentLink = event.target.closest(".submenu-row > a");
+            if (!parentLink) {
+                return;
+            }
+
+            const menuItem = parentLink.closest(".menu-item--submenu");
+            const submenu = menuItem?.querySelector(":scope > details");
+            if (!(submenu instanceof HTMLDetailsElement)) {
+                return;
+            }
+
+            submenu.open = true;
+            mainMenu.querySelectorAll(".menu-item--submenu > details").forEach(other => {
+                if (other !== submenu) {
+                    other.open = false;
+                }
+            });
+            scheduleSidebarOverflowUpdate();
+        });
         mainMenu?.addEventListener("toggle", event => {
             const submenu = event.target;
             if (submenu instanceof HTMLDetailsElement && submenu.open &&

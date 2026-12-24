@@ -92,24 +92,6 @@ h6 {
             flex: 0 0 auto;
         }
 
-        &.menu-item--toggle-row .submenu-toggle {
-            position: relative;
-            width: 100%;
-            justify-content: flex-start;
-            gap: var(--menu-icon-separation);
-            padding: 4px 6px;
-
-            > svg {
-                width: 20px;
-                height: 20px;
-            }
-
-            .submenu-chevron {
-                justify-content: center;
-                width: 38px;
-            }
-        }
-
         .submenu-row {
             min-height: 44px;
 
@@ -118,8 +100,7 @@ h6 {
             }
         }
 
-        &.current > .submenu-row > a,
-        &.current.menu-item--toggle-row .submenu-toggle {
+        &.current > .submenu-row > a {
             color: var(--accent-color);
             font-weight: bold;
             background-color: color-mix(in srgb, var(--accent-color) 16%, transparent);
@@ -181,6 +162,10 @@ h6 {
             li.current > a {
                 font-weight: bold;
             }
+        }
+
+        &[data-menu-id="slashes"] .submenu li > a {
+            font-weight: normal;
         }
     }
 }

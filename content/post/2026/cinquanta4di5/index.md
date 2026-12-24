@@ -6,7 +6,7 @@ lastmod: "2026-12-23"
 categories: 
   - "amarcord"
   - "tecnologia"
-image: "images/cover.jpeg"
+image: "images/cover-cinquanta4di5.jpeg"
 syndication:
   # - "https://mastodon.uno/@raffaelebianco/?"
   # - "https://bsky.app/profile/raffaelebianco.bsky.social/post/?"
