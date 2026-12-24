@@ -141,6 +141,22 @@ h6 {
                 width: 100%;
             }
 
+            li.category-menu-item > a::before {
+                content: "";
+                flex: 0 0 auto;
+                width: 10px;
+                height: 10px;
+                border: 1px solid var(--category-color, var(--accent-color));
+                border-radius: 50%;
+                background: transparent;
+                box-sizing: border-box;
+            }
+
+            li.category-menu-item > a,
+            li.category-menu-item.current > a {
+                font-weight: normal;
+            }
+
             a {
                 width: 100%;
                 min-height: 32px;

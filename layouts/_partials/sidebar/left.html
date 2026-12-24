@@ -97,7 +97,8 @@
                 <ol class="submenu">
                     {{ if $isBlog }}
                     {{ range $categories }}
-                    <li{{ if eq $currentPage.RelPermalink .RelPermalink }} class="current"{{ end }}>
+                    {{ $categoryColor := default "var(--accent-color)" .Params.style.background }}
+                    <li class="category-menu-item{{ if eq $currentPage.RelPermalink .RelPermalink }} current{{ end }}" style="--category-color: {{ $categoryColor | safeCSS }}">
                         <a href="{{ .RelPermalink }}"{{ if eq $currentPage.RelPermalink .RelPermalink }} aria-current="page"{{ end }}>
                             <span>{{ .LinkTitle }}</span>
                         </a>
