@@ -6,13 +6,15 @@
     {{- $image := .Resources.GetMatch "categoria.*" -}}
     <div class="h-feed">
     <header>
-        <h3 class="section-title">
-            {{ if eq .Parent (.GetPage "/") }}
-                {{ T "list.section" }}
-            {{ else }}
-                {{ .Parent.Title }}
-            {{ end }}
-        </h3>
+        {{- if not $isCategory -}}
+            <h3 class="section-title">
+                {{ if eq .Parent (.GetPage "/") }}
+                    {{ T "list.section" }}
+                {{ else }}
+                    {{ .Parent.Title }}
+                {{ end }}
+            </h3>
+        {{- end -}}
 
         <div class="section-card{{ if and $isCategory $image }} section-card--category{{ end }}"{{ if and $isCategory $image }} style="--category-image: url('{{ $image.RelPermalink }}')"{{ end }}>
             <div class="section-details">

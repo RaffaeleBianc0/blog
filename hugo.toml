@@ -195,7 +195,6 @@ type = "categories"
 [[params.widgets.homepage]]
 type = "archives"
 
-
 [[params.widgets.page]]
 type = "toc"
 
