@@ -14,6 +14,7 @@
         let lastScrollY = window.scrollY;
         let lastShowY = window.scrollY;
         let sidebarOverflowFrame = 0;
+        let submenuResizeFrame = 0;
 
         const coverHeightObserver = new ResizeObserver(entries => {
             entries.forEach(entry => {
@@ -103,10 +104,35 @@
             });
         }
 
+        function scheduleSubmenuCollapseOnResize() {
+            cancelAnimationFrame(submenuResizeFrame);
+            submenuResizeFrame = requestAnimationFrame(() => {
+                if (!mainMenu || !leftSidebar) {
+                    return;
+                }
+
+                leftSidebar.classList.remove("menu-overflow", "sidebar-scrollable");
+                const wasShown = mainMenu.classList.contains("show");
+                if (!desktopSidebar.matches && !wasShown) {
+                    mainMenu.classList.add("show");
+                }
+
+                if (mainMenu.scrollHeight > mainMenu.clientHeight + 1) {
+                    mainMenu.querySelectorAll(".menu-item--submenu > details[open]").forEach(submenu => {
+                        submenu.open = false;
+                    });
+                }
+
+                if (!desktopSidebar.matches && !wasShown) {
+                    mainMenu.classList.remove("show");
+                }
+                scheduleSidebarOverflowUpdate();
+            });
+        }
+
         scheduleSidebarOverflowUpdate();
         scheduleSubmenuExpansionUpdate();
-        window.addEventListener("resize", scheduleSidebarOverflowUpdate);
-        desktopSidebar.addEventListener("change", scheduleSidebarOverflowUpdate);
+        window.addEventListener("resize", scheduleSubmenuCollapseOnResize);
         mainMenu?.addEventListener("click", event => {
             if (!(event.target instanceof Element)) {
                 return;
