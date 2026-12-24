@@ -45,4 +45,12 @@ E da fine 2026 ho aggiunto un po' di [slash pages]({{< ref "/page/slashes" >}}),
 Qualche statistica così giusto per:
 {{< stats >}}
 
+<iframe
+  src="https://cloud.umami.is/share/DE3Q3fjbU9EguU5n"
+  style="width: 100%; height: calc(100dvh - 2rem); max-height: 830px; border: none;"
+  scrolling="no"
+  loading="lazy"
+  title="Analytics"
+></iframe>
+
 ![](images/rb4.jpg) ![](images/rb5.jpg) ![](images/rb6.jpg) ![](images/avatar-colori.png) 
