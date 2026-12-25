@@ -64,15 +64,15 @@ Questo esclude immediatamente i tablet dalla valutazione.
 
 La ragione per cui gli ebook reader esistono è infatti proprio questo tipo di display, perché _non emette_ luce, bensì la _riflette_: è così che la lettura di un e-ink diventa praticamente uguale alla lettura della carta stampata.  
 
-Gli schermi LCD invece emettono luce diretta, con uno spettro di emissione sbilanciato verso il blu, e soggetta a micro-flickering: queste caratteristiche tecnologiche tendono ad affaticare la vista, e dopo 8 ore di lavoro al PC e altre 2 ore sullo smartphone nei vari ritagli di tempo, fissare ancora un display "normale" anche per leggere sarebbe masochismo.  
+Gli schermi LCD invece emettono luce diretta, con uno spettro di emissione sbilanciato verso il blu, e soggetta a micro-flickering: queste caratteristiche tecnologiche accompagnano una resa eccellente dei colori, ma tendono ad affaticare la vista, e dopo 8 ore di lavoro al PC e altre 2 ore sullo smartphone nei vari ritagli di tempo, fissare ancora un display "normale" anche per leggere sarebbe masochismo.  
 
 Gli svantaggi principali degli e-ink sono:
 - **Refresh-rate** molto basso: quello che si muove sul display si muove a scatti, quindi scrolling, animazioni e video vanno dal poco gradevole all'inutilizzabile. Su questo tema ci sono alcune considerazioni che attenuano il disagio:
   - Le pagine di un libro stanno lì ferme fino a quando devi girarle, quindi questo svantaggio tecnologico è totalmente irrilevante per questo caso d'uso.
   - Gli ebook reader Android più recenti includono modalità di refresh che consentono la visualizzazione anche dei video, certo non al livello di un LCD, ma sufficiente per poterlo guardare senza pretese di qualità.
-- **Ghosting**: dopo alcuni cambi di pagina o scroll, resta come una "scia" di quanto c'era prima sul display. C'è sempre un comando che rinfresca l'intera pagina e fa sparire questo noioso effetto, ma comunque è sempre presente e tende ad accumularsi tra un refresh e il successivo sui contenuti sottoposti a scrolling e animazioni in genere.
+- **Ghosting**: dopo alcuni cambi di pagina o scroll, resta come una "scia" di quanto c'era prima sul display. C'è sempre un comando che rinfresca l'intera pagina e fa sparire questo noioso effetto, ma comunque è sempre presente e tende ad accumularsi fino al refresh successivo sui contenuti sottoposti a scrolling e animazioni in genere.
 
-C'è un aspetto comportamentale che secondo me è fondamentale, nella valutazione di questi che sembrano solo difetti degli e-ink: scrolling animazioni e video sono gli ingredienti di base dei social e di tutto ciò che fa leva sul [_dopamine loop_](https://en.wikipedia.org/wiki/Compulsion_loop), cose che rubano tempo prezioso alla lettura.  
+C'è un aspetto comportamentale secondo me fondamentale per pesare questi limiti degli e-ink: scrolling animazioni e video sono gli ingredienti di base dei social e di tutto ciò che fa leva sul [_dopamine loop_](https://en.wikipedia.org/wiki/Compulsion_loop), cose che rubano tempo prezioso alla lettura.  
 In quest'ottica, il fatto che scrollare un feed social sia "poco gradevole" lo vedo come un _pregio_, perché mi tiene distante dall'utilizzarli.
 
 
