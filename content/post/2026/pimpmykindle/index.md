@@ -1,8 +1,8 @@
 ---
 title: "Pimp my Kindle"
 description: "Elaborazioni di un ebook reader manco fosse un Ciao"
-date: "2026-09-15"
-lastmod: "2026-11-13"
+date: 2026-09-15
+lastmod: 2026-11-13
 categories: 
   - "tecnologia"
 image: "images/cover.jpg"
@@ -10,12 +10,13 @@ draft: false
 ---
 
 # TL;DR
-Come KOReader migliora gli ebook reader, come si installa, quali plugin sto usando, come gestisco libri e metadati anche sul PC.
+Ho installato KOReader nel mio vecchio Kindle, ed è una bomba.  
+Ti racconto come perché e come si installa, quali plugin sto usando, come gestisco libri e metadati anche sul PC.
 
 
 
 # KOReader
-Nel 2026 scopro per caso che sul [mio vecchio Kindle]({{< ref "kindle.md" >}}), ancora perfettamente funzionante, posso installare [KOReader](https://koreader.rocks).
+Nel 2026 scopro per caso che sul [mio Kindle]({{< ref "kindle.md" >}}), ancora perfettamente funzionante, posso installare [KOReader](https://koreader.rocks).
 
 KOReader è un software opensource per leggere ebook che si può installare in quasi tutti i dispositivi Kindle, Kobo, PocketBook e Android, e offre una tonnellata di possibilità in più rispetto al software originale Amazon.  
 Le più interessanti per me sono:

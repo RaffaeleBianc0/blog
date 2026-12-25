@@ -27,7 +27,7 @@ Tre domande chiave per decidere quale acquistare, e qualche modello interessante
 
 # Introduzione
 
-A metà 2026 mi sono [reso leggermente più scomodo l'accesso ai social]({{< ref "digital-detox.md" >}}) e [ho migliorato un bel po' il mio vecchio Kindle]({{< ref "kindle.md" >}}). 
+A metà 2026 mi sono [reso leggermente più scomodo l'accesso ai social]({{< ref "digital-detox.md" >}}) e [ho migliorato un bel po' il mio vecchio Kindle]({{< ref "pimpmykindle.md" >}}). 
  
 Così mi è tornata la voglia di leggere, e mi è venuta anche **voglia di cambiare dispositivo**.  
 
