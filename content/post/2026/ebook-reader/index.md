@@ -45,41 +45,30 @@ I miei motivi preferiti sono questi, dal più importante:
 - Un dispositivo da due etti può contenere **decine di migliaia di libri**. Ottimo per viaggi e traslochi, certo, ma anche per leggere mallopponi da 1200 pagine steso a letto senza slogarti un polso, e per portare avanti la lettura di 2-3-4 libri contemporaneamente senza dover spostare 2 chili di carta ogni volta che leggi in un posto diverso.
 - Puoi **leggere anche quando c'è poca luce**, o al buio, senza disturbare chi ti dorme accanto.
 - Puoi ottenere libri gratuitamente, sia legalmente (per esempio ci sono un po' di risorse [qui](https://libreriamo.it/libri/siti-dove-scaricare-libri-gratis-legalmente/)) sia da gigantesche _shadow libraries_ come [Anna's Archive](https://it.wikipedia.org/wiki/Anna%27s_Archive), [LibGen](https://it.wikipedia.org/wiki/Library_Genesis), [Z-Library](https://it.wikipedia.org/wiki/Z-Library) e altri - non entro nel merito di etica e legalità di questa scelta, per quanto mi riguarda acquisto sempre i libri che mi piacciono.
-- Puoi sottolineare, annotare, tradurre, cercare su vocabolario, condividere, riassumere con l'AI fino al punto dove eri arrivato, conversare con l'AI sui temi principali del libro, insomma puoi **fare tante cose con il testo**, oltre a leggerlo, e senza doverti procurare dizionari, bloc notes, matita, evidenziatore.
+- Puoi sottolineare, annotare, tradurre, cercare su vocabolario, condividere, riassumere con l'AI fino al punto dove eri arrivato, conversare con l'AI sui temi principali del libro, insomma puoi **fare tante cose con il testo** oltre a leggerlo, e senza doverti portare dietro dizionari, bloc notes, matita, evidenziatore.
 - Puoi **cambiare l'impaginazione**: caratteri più grandi, font diverso, margini più stretti eccetera, per motivi estetici ma soprattutto ergonomici - l'età avanza, alle 23.00 la vista è affaticata, e una font un po' più grande fa molto comodo.
 - Puoi accedere ai tuoi libri da più dispositivi (compresi smartphone tablet PC) e proseguire la lettura saltando da uno all'altro senza doverti preoccupare di "dove eri arrivato": diventa possibile **leggere sempre/ovunque**, non solo quando ti sei portato dietro il libro.
 - Hai interessanti **statistiche sulla tua lettura**: quanto tempo ti manca per finire il capitolo e il libro, quanto leggi ogni mese, quali generi o quali autori hai letto di più, eccetera.  
 
 
 
-# Perimetro
-Taglio subito a fette grosse il discorso, così lo semplifico e mi concentro solo su quello che per me ha senso per il mio obiettivo di **leggere libri**.
-
-
-
-## Tecnologia
+# Tecnologia
 Il display deve essere rigorosamente [e-ink ("inchiostro elettronico")](https://it.wikipedia.org/wiki/Carta_elettronica).  
 
 Questo esclude immediatamente i tablet dalla valutazione.
 
 La ragione per cui gli ebook reader esistono è infatti proprio questo tipo di display, perché _non emette_ luce, bensì la _riflette_: è così che la lettura di un e-ink diventa praticamente uguale alla lettura della carta stampata.  
 
-Gli schermi LCD invece emettono luce diretta, con uno spettro di emissione sbilanciato verso il blu, e soggetta a micro-flickering: queste caratteristiche tecnologiche tendono ad affaticare la vista, e dopo 8 ore di lavoro al PC e altre 2 ore sullo smartphone nei vari ritagli di tempo, fissare ancora un display "normale" anche per leggere sarebbe masochismo.  
+Gli schermi LCD invece emettono luce diretta, con uno spettro di emissione sbilanciato verso il blu, e soggetta a micro-flickering: queste caratteristiche tecnologiche accompagnano una resa eccellente dei colori, ma tendono ad affaticare la vista, e dopo 8 ore di lavoro al PC e altre 2 ore sullo smartphone nei vari ritagli di tempo, fissare ancora un display "normale" anche per leggere sarebbe masochismo.  
 
 Gli svantaggi principali degli e-ink sono:
 - **Refresh-rate** molto basso: quello che si muove sul display si muove a scatti, quindi scrolling, animazioni e video vanno dal poco gradevole all'inutilizzabile. Su questo tema ci sono alcune considerazioni che attenuano il disagio:
   - Le pagine di un libro stanno lì ferme fino a quando devi girarle, quindi questo svantaggio tecnologico è totalmente irrilevante per questo caso d'uso.
   - Gli ebook reader Android più recenti includono modalità di refresh che consentono la visualizzazione anche dei video, certo non al livello di un LCD, ma sufficiente per poterlo guardare senza pretese di qualità.
-- **Ghosting**: dopo alcuni cambi di pagina o scroll, resta come una "scia" di quanto c'era prima sul display. C'è sempre un comando che rinfresca l'intera pagina e fa sparire questo noioso effetto, ma comunque è sempre presente e tende ad accumularsi tra un refresh e il successivo sui contenuti sottoposti a scrolling e animazioni in genere.
+- **Ghosting**: dopo alcuni cambi di pagina o scroll, resta come una "scia" di quanto c'era prima sul display. C'è sempre un comando che rinfresca l'intera pagina e fa sparire questo noioso effetto, ma comunque è sempre presente e tende ad accumularsi fino al refresh successivo sui contenuti sottoposti a scrolling e animazioni in genere.
 
-C'è un aspetto comportamentale che secondo me è fondamentale, nella valutazione di questi che sembrano solo difetti degli e-ink: scrolling animazioni e video sono gli ingredienti di base dei social e di tutto ciò che fa leva sul [_dopamine loop_](https://en.wikipedia.org/wiki/Compulsion_loop), cose che rubano tempo prezioso alla lettura.  
+C'è un aspetto comportamentale secondo me fondamentale per pesare questi limiti degli e-ink: scrolling animazioni e video sono gli ingredienti di base dei social e di tutto ciò che fa leva sul [_dopamine loop_](https://en.wikipedia.org/wiki/Compulsion_loop), cose che rubano tempo prezioso alla lettura.  
 In quest'ottica, il fatto che scrollare un feed social sia "poco gradevole" lo vedo come un _pregio_, perché mi tiene distante dall'utilizzarli.
-
-
-
-## Dimensione
-Per il mio caso d'uso (lettura di libri), la dimensione del display che cerco è quella "da libro tascabile", quindi 6" o 7".  
-Niente cose piccole come uno smartphone o ancora più piccole, che mentre scrivo sono diventate molto trendy, e niente display giganti per leggere riviste o prendere appunti col pennino.
 
 
 
@@ -106,12 +95,15 @@ Per questi motivi:
 
 
 ## 2. Dimensione: 6" o 7"?
-E' sostanzialmente una **questione di gusti**: vai in un Mediaworld/Unieuro/simile, prova a impugnare esemplari di queste due dimensioni, e leggi qualche riga su ciascuno, così ti rendi conto di persona.
+E' solo una **questione di gusti**: vai in un Mediaworld/Unieuro/simile, prova a impugnare esemplari di queste due dimensioni, e leggi qualche riga su ciascuno, così ti rendi conto di persona.
+
+Per il mio caso d'uso (lettura di libri), la dimensione del display che cerco è quella "da libro tascabile", quindi 6" o 7".  
+Niente cose piccole come uno smartphone o ancora più piccole, che mentre scrivo sono diventate molto trendy, e niente formati grandi che diventano costosi e ingombranti per il mio scopo di **leggere libri**.
 
 I 6" sono compatti, ottimi per trasportarli, e si leggono senza problemi. Fino a qualche anno fa, c'erano praticamente solo i 6".  
 I 7" oltre alla dimensione un po' più grande spesso hanno qualche feature aggiuntiva, ad esempio i tasti fisici per voltare pagina, oppure il pennino per scrivere ed evidenziare.
 
-Ci sono anche misure più grandi, come 8" 10" 13", quasi tutte pensate per chi ha bisogno di prendere appunti, con costi più alti (300€ - 800€ indicativamente), guarda le proposte di Onyx, reMarkable, Viwoods per esempio - ma è un caso d'uso che al momento non mi interessa, io voglio solo leggere libri.
+Le misure più grandi, come 8" 10" 13", sono quasi sempre pensate per chi ha bisogno di prendere appunti, e hanno costi più alti (300€ - 800€ indicativamente), guarda le proposte di Onyx, reMarkable, Viwoods per esempio - ma è un caso d'uso che al momento non mi interessa, io voglio solo leggere libri.
 
 
 
@@ -119,20 +111,20 @@ Ci sono anche misure più grandi, come 8" 10" 13", quasi tutte pensate per chi h
 Non è affatto scontato preferire le varianti a colori.  
 
 Per un e-ink a colori, la tecnologia attuale più diffusa si chiama "[Kaleido 3](https://www.eink.com/brand/detail/Kaleido3)".  
-Per rendere i colori, sfrutta uno strato aggiuntivo sovrapposto allo strato del nero, e questo strato aggiuntivo si vede anche quando viene lasciato "trasparente", cioè quando non ci sono colori da mostrare, rende tutta la schermata leggermente più scura rispetto ai display e-ink B/N.  
+Per rendere i colori, sfrutta uno strato aggiuntivo sovrapposto allo strato del nero, e questo strato aggiuntivo si vede anche quando viene lasciato "trasparente", cioè quando non ci sono colori da mostrare.  
 Conseguenze:
 - **sfondo grigio chiaro**, mai bianco;
 - **testo leggermente sfocato**, anche quello nero su sfondo bianco;
-- devi alzare l'illuminazione integrata per vedere lo sfondo chiaro, e quindi **consumi un po' più di batteria** mediamente.
+- devi alzare l'illuminazione integrata per vedere lo sfondo chiaro, e quindi **consumi più batteria** mediamente.
 
 Per un e-ink B/N, la tecnologia attuale migliore disponibile si chiama "[Carta 1300](https://goodereader.com/blog/electronic-readers/everything-you-need-to-know-about-e-ink-carta-1300/)".  
 I display e-ink B/N sono ben contrastati, lo sfondo bianco è più chiaro, e il testo è più nitido: è **la perfezione per le normali pagine di testo**.
 
 Quindi devi risponderti con la massima onestà: ti **servono** i colori?  
-Intendo: a parte le copertine dei libri, che vedrai nei pochi secondi prima di proseguire la lettura (e invece NON vedrai come screensaver del dispositivo spento perché _devi_ usare una cover "a libro", i display e-ink sono molto delicati), c'è altro per cui i colori ti serviranno? Leggerai cioè spesso fumetti, riviste, web magazine pieni di foto?  
-Se leggerai solo libri, migliaia di pagine di testo, allora io **mi sento di consigliare un dispositivo in bianco e nero**; anche per la navigazione web su dispositivi dotati di browser, rinunciare ai colori non cambia granché l'esperienza di _lettura_ (che, ricordo, è l'obiettivo finale di questa pagina).
+Intendo: a parte le copertine dei libri, che vedrai nei pochi secondi prima di proseguire la lettura (e invece NON vedrai come screensaver del dispositivo spento perché _devi_ usare una cover "a libro", i display e-ink sono molto delicati), c'è altro per cui i colori ti serviranno? Leggerai cioè spesso fumetti a colori, riviste, web magazine pieni di foto?  
+Se leggerai solo libri, migliaia di pagine di testo, allora io **mi sento di consigliare un dispositivo in bianco e nero**; anche per la navigazione web su dispositivi dotati di browser, rinunciare ai colori non cambia granché l'esperienza di _lettura_ (che resta il mio obiettivo finale).
 
-Non si tratta di una scelta legata al budget: nota infatti come i prezzi dello stesso modello a colori e in B/N sono spesso allineati.  
+Non si tratta di una scelta legata al budget: i prezzi dello stesso modello a colori e in B/N sono spesso allineati.  
 Si tratta proprio di una scelta legata allo scopo di utilizzo.
 
 Anche su questo parametro, consiglio il giretto al centro commerciale per guardare con i tuoi occhi due modelli affiancati e sperimentare con luminosità diverse: anche se probabilmente l'illuminazione ambientale sarà talmente alta da impedire un confronto sensato, avvicinati molto allo schermo e guarda bene il normale testo nero su bianco, dovresti notare subito la differenza in nitidezza e contrasto.
@@ -140,7 +132,7 @@ Anche su questo parametro, consiglio il giretto al centro commerciale per guarda
 
 
 # Marchi
-I marchi che credo siano i più interessanti oggi per il mio scopo sono questi:
+I marchi che credo siano i più interessanti oggi (2026) per il mio scopo sono questi:
 
 **Senza Android:**
 - **Pocketbook** (ottimi per sideloading dei file EPUB, e supporto nativo a KOReader, la cui installazione è elementare)
