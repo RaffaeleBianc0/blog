@@ -1,8 +1,8 @@
 ---
 title: "Storia di questo blog"
 description: "Quasi un diario dei miei esperimenti con il web dal 1996 ad oggi"
-lastmod: "2025-12-29"
-date: "2025-11-15"
+lastmod: 2026-12-25
+date: 2025-11-15
 categories: 
   - "tecnologia"
   - "amarcord"
