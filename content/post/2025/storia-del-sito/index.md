@@ -1,8 +1,8 @@
 ---
 title: "Storia di questo blog"
 description: "Quasi un diario dei miei esperimenti con il web dal 1996 ad oggi"
-lastmod: "2025-12-29"
-date: "2025-11-15"
+lastmod: 2026-12-25
+date: 2025-11-15
 categories: 
   - "tecnologia"
   - "amarcord"
@@ -107,7 +107,7 @@ Una delle tante piattaforme Web 2.0 dove mi sono fatto l'account è Blogger, il 
 Ci ho trasportato un po' di cose che avevo scritto già ai tempi di e107, per provare l'esperienza di un vero blog.  
 E ci ho scritto qualcosa di nuovo.
 
-[E' tutto ancora online](https://raffaelebianco.blogspot.com/), anche se abbandonato dal 2013.
+[E' tutto ancora online](https://raffaelebianco.blogspot.com/), rimasto inutilizzato dal 2013 al 2026, e ora ci faccio arrivare un link ad ogni nuovo post con un automatismo di IFTTT, giusto perché si può, non che mi serva davvero.
 
 
 
