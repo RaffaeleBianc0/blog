@@ -142,10 +142,28 @@ Ho letto un libro su Snowden, e per un po' di anni sono rimasto indeciso se rite
 
 
 # 2014
+
+**Samantha Cristoforetti** diventa la prima donna italiana a andare in orbita.  
+Esplode l'**Ice Bucket Challenge** per la ricerca sulla SLA: tutti a versarsi secchi di ghiaccio addosso.  
+**"La grande bellezza"** di Paolo Sorrentino vince un Oscar.  
+La Germania vince i **mondiali di calcio** in Brasile.  
+Nasce il **governo Renzi**.  
+Nasce **FCA**: Fiat completa l'acquisizione del 100% di Chrysler.  
+**Satya Nadella** succede a Steve Ballmer nella posizione di CEO di Microsoft.
+Scoppia **Heartbleed**, una falla critica in OpenSSL che espone la memoria di milioni di server nel mondo.
+Apple lancia **iPhone 6** e 6 Plus, Apple Pay, e annuncia il primo **Apple Watch**.
+
+Arriva lo standard **USB Type-C**.  
 # TODO: 
+
+
+Amazon presenta Echo con Alexa, dando il via al mercato degli smart speaker.
+
+Esplode il fenomeno globale di **Flappy Bird**.
+
 Viene rilasciato **Docker 1.0**, che rende i *container* uno standard pratico e universale per lo sviluppo e il rilascio di applicazioni moderne, mentre 
 
-Facebook acquisisce **WhatsApp** e **Oculus VR**.
+Facebook acquisisce **Oculus VR**, che si occupava di visori per la realtà virtuale, e **WhatsApp**.
 
 
 

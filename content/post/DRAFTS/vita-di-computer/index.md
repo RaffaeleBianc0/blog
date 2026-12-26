@@ -6,7 +6,7 @@ lastmod: 2026-11-30
 categories: 
   - "tecnologia"
   - "amarcord"
-image: "images/cover.png"
+image: "images/cover-vita-di-computer.jpeg"
 draft: true
 ---
 
