@@ -1,7 +1,8 @@
 ---
 title: "ThinkPad ricondizionati"
 description: "Guida ragionata su come acquistare un notebook ricondizionato di qualità spendendo il giusto"
-date: "2023-10-17"
+date: 2023-10-17
+lastmod: 2023-10-17
 categories: 
   - "tecnologia"
 image: "images/x280-flat.jpg"

@@ -1,8 +1,8 @@
 ---
 title: "pfpeek"
-description: "Il mio script che uso per visualizzare l'andamento degli investimenti da bravo nerd"
-date: "2026-08-01"
-lastmod: "2026-08-14"
+description: "Il mio script per il portfolio tracking"
+date: 2026-08-01
+lastmod: 2026-08-14
 categories: 
   - "finanza personale"
   - "script"

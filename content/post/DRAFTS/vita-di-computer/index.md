@@ -1,8 +1,8 @@
 ---
 title: "Una vita di computer"
 description: "TODO"
-date: "2026-11-30"
-lastmod: "2026-11-30"
+date: 2026-11-30
+lastmod: 2026-11-30
 categories: 
   - "tecnologia"
   - "amarcord"

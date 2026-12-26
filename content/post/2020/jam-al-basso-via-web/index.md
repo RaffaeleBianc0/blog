@@ -1,7 +1,8 @@
 ---
 title: "Jam al basso via web"
 description: "Jam session via web, registrate in pochissimo tempo, per fronteggiare al meglio l'isolamento da lockdown"
-date: "2020-04-25"
+date: 2020-04-25
+lastmod: 2020-04-25
 categories: 
   - "basso"
   - "musica"

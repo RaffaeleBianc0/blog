@@ -1,8 +1,8 @@
 ---
 title: "Igiene digitale"
 description: "Come mi prendo cura dei miei dati, e perché dovremmo farlo tutti"
-date: "2026-09-12"
-lastmod: '2026-12-17'
+date: 2026-09-12
+lastmod: 2026-12-17
 categories: 
   - "tecnologia"
 image: "images/cover.jpg"

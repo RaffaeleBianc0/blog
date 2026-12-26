@@ -1,6 +1,7 @@
 ---
 title: "ImgBurn"
-date: "2010-01-02"
+date: 2010-01-02
+lastmod: 2010-01-02
 categories: 
   - "tecnologia"
   - "amarcord"

@@ -1,8 +1,8 @@
 ---
 title: "\"iosonodinamite\" (Il Dallas)"
 description: "Secondo album de Il Dallas, pubblicato nel 2022. Ci suono la batteria"
-date: "2022-05-23"
-lastmod: '2026-10-12'
+date: 2022-05-23
+lastmod: 2022-05-23
 categories: 
   - "musica"
   - "batteria"

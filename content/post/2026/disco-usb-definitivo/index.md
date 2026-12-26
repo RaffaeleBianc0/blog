@@ -1,8 +1,8 @@
 ---
 title: "Il disco USB definitivo"
 description: "ISO avviabili multiple, Windows To Go, rescue-disk, PortableApps, Linux live superleggeri, storage veloce e criptato... serve altro?"
-date: "2026-08-19"
-lastmod: '2026-10-04'
+date: 2026-08-19
+lastmod: 2026-10-04
 categories: 
   - "tecnologia"
 image: "images/golden.jpg"

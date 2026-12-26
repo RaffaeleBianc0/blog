@@ -1,7 +1,8 @@
 ---
 title: "JFP"
 description: "Jazz/Funk Project"
-date: "2015-05-31"
+date: 2015-05-31
+lastmod: 2015-05-31
 categories: 
   - "batteria"
   - "musica"

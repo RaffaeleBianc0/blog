@@ -1,8 +1,8 @@
 ---
 title: "Digital detox"
 description: "Degustare la modernità senza abbuffarsi"
-date: "2026-09-10"
-lastmod: "2026-10-29"
+date: 2026-09-10
+lastmod: 2026-10-29
 categories: 
   - "tecnologia"
 image: "images/cover.jpg"

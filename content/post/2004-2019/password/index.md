@@ -1,7 +1,7 @@
 ---
 title: "Password!"
-date: "2016-01-30"
-lastmod: '2026-10-12'
+date: 2016-01-30
+lastmod: 2026-10-12
 categories: 
   - "tecnologia"
 image: "images/password.webp"

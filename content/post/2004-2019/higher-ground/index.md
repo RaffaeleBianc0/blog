@@ -1,7 +1,7 @@
 ---
 title: "\"Higher ground\" drum cover"
-date: "2015-06-24"
-lastmod: '2026-10-04'
+date: 2015-06-24
+lastmod: 2015-06-24
 categories: 
   - "batteria"
   - "musica"

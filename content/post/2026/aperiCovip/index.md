@@ -1,8 +1,8 @@
 ---
 title: "aperiCovip"
 description: "La mia webapp per confrontare i fondi pensione italiani in base ai dati ufficiali COVIP"
-date: '2026-08-18'
-lastmod: '2026-10-04'
+date: 2026-08-18
+lastmod: 2026-10-04
 categories: 
   - "finanza personale"
   - "script"

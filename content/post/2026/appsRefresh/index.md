@@ -1,8 +1,8 @@
 ---
 title: "appsRefresh"
 description: "Il mio script per installare e aggiornare tutti i software con un singolo comando"
-date: "2026-08-18"
-lastmod: '2026-10-04'
+date: 2026-08-18
+lastmod: 2026-10-04
 categories: 
   - "script"
   - "tecnologia"

@@ -1,7 +1,7 @@
 ---
 title: "\"Dean Town\" bass cover"
-date: "2018-04-29"
-lastmod: '2026-10-04'
+date: 2018-04-29
+lastmod: 2018-04-29
 categories: 
   - "basso"
   - "musica"

@@ -1,7 +1,7 @@
 ---
 title: "Mouse bluetooth"
-date: "2010-02-14"
-lastmod: '2026-10-12'
+date: 2010-02-14
+lastmod: 2025-12-31
 categories: 
   - "tecnologia"
   - "amarcord"

@@ -1,7 +1,8 @@
 ---
 title: "\"Heroes\" (Syzygy)"
 description: "Ho partecipato come guest al basso"
-date: "2020-05-05"
+date: 2020-05-05
+lastmod: 2020-05-05
 categories: 
   - "basso"
   - "musica"

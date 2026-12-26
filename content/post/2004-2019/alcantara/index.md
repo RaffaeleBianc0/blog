@@ -1,7 +1,7 @@
 ---
 title: "Alcântara"
-date: "2016-04-27"
-lastmod: '2026-10-04'
+date: 2016-04-27
+lastmod: 2026-10-04
 categories: 
   - "chitarra"
   - "musica"

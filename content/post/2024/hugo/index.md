@@ -1,8 +1,8 @@
 ---
 title: "Hugo"
 description: "No, non l'aperitivo altoatesino"
-date: "2024-02-09"
-lastmod: '2026-10-12'
+date: 2024-02-09
+lastmod: 2026-10-12
 categories: 
   - "tecnologia"
 image: "images/hugo-logo.png"

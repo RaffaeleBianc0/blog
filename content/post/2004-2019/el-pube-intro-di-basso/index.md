@@ -1,7 +1,7 @@
 ---
 title: "\"El Pube\" bass intro"
-date: "2016-05-18"
-lastmod: '2026-10-04'
+date: 2016-05-18
+lastmod: 2016-05-18
 categories: 
   - "basso"
   - "musica"

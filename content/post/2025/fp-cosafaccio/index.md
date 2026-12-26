@@ -1,8 +1,8 @@
 ---
 title: "Uno schema pratico per gestire i soldi"
 description: "Per gli indisciplinati come me, servono istruzioni facili da seguire"
-date: "2025-10-06"
-lastmod: '2026-08-10'
+date: 2025-10-06
+lastmod: 2026-08-10
 categories: 
   - "finanza personale"
 image: "images/cover.png"

@@ -1,8 +1,8 @@
 ---
 title: "directaCsvConverter"
 description: "La mia procedura per convertire i dati Directa nei formati per Yahoo Finance e Ticker"
-date: '2026-10-04'
-lastmod: '2026-10-04'
+date: 2026-10-04
+lastmod: 2026-10-04
 categories: 
   - "finanza personale"
   - "script"

@@ -1,6 +1,7 @@
 ---
 title: "GMail come backup di Outlook"
-date: "2010-01-22"
+date: 2010-01-22
+lastmod: 2010-01-22
 categories: 
   - "tecnologia"
   - "amarcord"

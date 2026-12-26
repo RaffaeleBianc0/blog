@@ -1,7 +1,8 @@
 ---
 title: "Medley batteria"
 description: "Assortimento grezzo di cose che ho suonato in sala prove"
-date: "2014-12-23"
+date: 2014-12-23
+lastmod: 2014-12-23
 categories: 
   - "batteria"
   - "musica"

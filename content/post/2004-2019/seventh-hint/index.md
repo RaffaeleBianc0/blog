@@ -1,7 +1,8 @@
 ---
 title: "Seventh hint"
 description: "Synth -> S(event)(h)ynt[h] -> Seventh hint, per forza in 7/4"
-date: "2004-10-08"
+date: 2004-10-08
+lastmod: 2004-10-08
 categories: 
   - "musica"
   - "produzione"

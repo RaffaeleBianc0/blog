@@ -1,8 +1,8 @@
 ---
 title: "Finanza personale"
 description: "I miei appunti sul tema che mi ha appassionato di più nel 2025"
-date: "2025-10-01"
-lastmod: '2025-12-06'
+date: 2025-10-01
+lastmod: 2025-12-06
 categories: 
   - "finanza personale"
 image: "images/finanza-personale.jpg"

@@ -1,7 +1,8 @@
 ---
 title: "PC maggiorenne"
 description: "Ti racconto come si può usare un computer vecchio di 18 anni, invece di buttarlo via"
-date: "2024-01-13"
+date: 2024-01-13
+lastmod: 2024-01-13
 categories: 
   - "tecnologia"
   - "amarcord"

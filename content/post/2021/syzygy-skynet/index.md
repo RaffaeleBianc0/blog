@@ -1,7 +1,8 @@
 ---
 title: "\"Skynet\" (Syzygy)"
 description: "Ho partecipato come guest alla batteria elettronica"
-date: "2021-03-20"
+date: 2021-03-20
+lastmod: 2021-03-20
 categories: 
   - "batteria"
   - "musica"

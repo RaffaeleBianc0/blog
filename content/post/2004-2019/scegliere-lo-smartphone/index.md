@@ -1,6 +1,7 @@
 ---
 title: "Scegliere lo smartphone: considerazioni ex-post"
-date: "2016-01-23"
+date: 2016-01-23
+lastmod: 2016-01-23
 categories: 
   - "tecnologia"
   - "amarcord"

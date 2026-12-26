@@ -1,7 +1,8 @@
 ---
 title: "\"Polisportiva Stradazza\" (Il Dallas)"
 description: "Il video del singolo del 2022, dove interpreto Furiano"
-date: "2022-04-10"
+date: 2022-04-10
+lastmod: 2022-04-10
 categories: 
   - "batteria"
   - "musica"

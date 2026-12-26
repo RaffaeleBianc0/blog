@@ -1,8 +1,8 @@
 ---
 title: "Risorse per la finanza personale"
 description: "Le fonti di informazione e gli strumenti online che ho trovato utili"
-date: "2025-10-05"
-lastmod: '2026-12-08'
+date: 2025-10-05
+lastmod: 2026-12-08
 categories: 
   - "finanza personale"
 image: "images/cover.png"

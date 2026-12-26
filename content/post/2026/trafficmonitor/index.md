@@ -1,12 +1,11 @@
 ---
 title: "TrafficMonitor"
 description: "Monitor risorse sobrio per la taskbar di Windows"
-date: "2026-10-24"
-lastmod: "2026-10-28"
+date: 2026-10-24
+lastmod: 2026-10-28
 categories: 
   - "tecnologia"
   - "amarcord"
-# image: "images/trafficmonitor.gif"
 image: "images/trafficmonitor-cover.png"
 draft: false
 ---

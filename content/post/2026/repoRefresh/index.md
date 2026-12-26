@@ -1,8 +1,8 @@
 ---
 title: "repoRefresh"
 description: "Il mio script per aggiornare il repository locale di installer alle ultime versioni"
-date: "2026-07-01"
-lastmod: '2026-08-19'
+date: 2026-07-01
+lastmod: 2026-08-19
 categories: 
   - "script"
   - "tecnologia"

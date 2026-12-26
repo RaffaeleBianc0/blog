@@ -1,7 +1,8 @@
 ---
 title: "foobar2000"
 description: "Forse il miglior software per ascoltare musica in Windows"
-date: "2010-01-15"
+date: 2010-01-15
+lastmod: 2010-01-15
 categories: 
   - "tecnologia"
 image: "images/main.png"

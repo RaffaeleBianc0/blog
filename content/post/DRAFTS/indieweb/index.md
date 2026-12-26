@@ -1,8 +1,8 @@
 ---
 title: "IndieWeb"
 description: "Il web deve servire a te, non a chi te lo vende"
-date: "2026-11-30"
-lastmod: "2026-11-30"
+date: 2026-11-30
+lastmod: 2026-11-30
 categories: 
   - "tecnologia"
 image: "images/cover.png"

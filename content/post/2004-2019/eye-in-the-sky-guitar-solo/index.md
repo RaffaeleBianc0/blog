@@ -1,7 +1,7 @@
 ---
 title: "\"Eye in the sky\" guitar solo"
-date: "2016-06-05"
-lastmod: '2026-10-04'
+date: 2016-06-05
+lastmod: 2016-06-05
 categories: 
   - "chitarra"
   - "musica"

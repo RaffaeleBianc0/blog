@@ -1,8 +1,8 @@
 ---
 title: "Gearshift"
 description: "Quando è il momento, bisogna cambiare marcia"
-date: "2012-10-27"
-lastmod: '2026-10-04'
+date: 2012-10-27
+lastmod: 2012-10-27
 categories: 
   - "musica"
   - "produzione"

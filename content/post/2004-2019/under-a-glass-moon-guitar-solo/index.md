@@ -1,7 +1,8 @@
 ---
 title: "\"Under a glass moon\" guitar solo"
 description: "Stavolta la ho sparata un po' altina"
-date: "2016-07-16"
+date: 2016-07-16
+lastmod: 2016-07-16
 categories: 
   - "chitarra"
   - "musica"

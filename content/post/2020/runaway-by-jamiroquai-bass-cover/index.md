@@ -1,7 +1,8 @@
 ---
 title: "\"Runaway\" bass cover"
 description: "Giri di basso sempre groovosissimi, che tengono su tutto il brano"
-date: "2020-05-01"
+date: 2020-05-01
+lastmod: 2020-05-01
 categories: 
   - "basso"
   - "musica"

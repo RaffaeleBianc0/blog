@@ -1,8 +1,8 @@
 ---
 title: "Cinquanta (2017-2026)"
 description: "Cose successe durante i miei primi 50 anni (parte 5/5)"
-date: "2026-12-15"
-lastmod: "2026-12-20"
+date: 2026-12-15
+lastmod: 2026-12-20
 categories: 
   - "amarcord"
   - "tecnologia"
