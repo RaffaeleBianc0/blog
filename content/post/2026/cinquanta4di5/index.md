@@ -34,104 +34,120 @@ La **crisi dei mutui subprime** negli USA prepara il terreno al crollo finanziar
 In Francia viene eletto presidente **Nicolas Sarkozy**.  
 
 Microsoft rilascia per il pubblico domestico **Windows Vista**.  
-Per gli appassionati di PC è diventato quasi il simbolo del fallimento, peggio ancora dell'antenato WinME: un disastro, pesante e pieno di problemi, tanto che in molti siamo rimasti su WinXP più a lungo possibile.
+Per gli appassionati di PC è presto diventato un simbolo di fallimento, peggio ancora dell'antenato WinME: un disastro, pesante, pieno di problemi, tanto che in molti siamo rimasti su WinXP più a lungo possibile.  
 
 Google presenta **Android**, destinato a diventare il sistema operativo mobile più diffuso al mondo.  
-Il mio primo smartphone fu, qualche anno dopo, il [Samsung Galaxy S2](https://it.wikipedia.org/wiki/Samsung_Galaxy_S_II) fornitomi dall'azienda, un telefono iconico, apprezzato per molto tempo dal mercato e dalle community di modder, che ci hanno costruito un sacco di ROM custom, prolungandone la vita ben oltre il termine del supporto ufficiale Samsung. Ci scrissi [uno dei miei primi post]({{< ref "samsung-galaxy-s2-accessori-app" >}}).  
-Prima dell'S2 già avevo posseduto almeno altri 4 smartphone: un [Nokia 7650](https://it.wikipedia.org/wiki/Nokia_7650), un pessimo [Motorola Accompli 008](https://www.mobilephonemuseum.com/phone-detail/motorola-accompli-a008), un [HTC Vox](https://en.wikipedia.org/wiki/HTC_S710) che adoravo, e un [Blackberry 9700](https://en.wikipedia.org/wiki/BlackBerry_Bold_9700). L'unico che funzionava male era quello con touchscreen, che prendeva male la maggior parte dei tocchi, mentre il mio preferito aveva DUE tastiere... quanta diffidenza potevo aver maturato verso i touchscreen?
+Il mio primo smartphone fu, qualche anno dopo, il [Samsung Galaxy S2](https://it.wikipedia.org/wiki/Samsung_Galaxy_S_II) fornitomi dall'azienda, un telefono iconico, apprezzato per molto tempo dal mercato e dalle community di modder, che ci hanno costruito un sacco di ROM custom, prolungandone la vita ben oltre il termine del supporto ufficiale Samsung. Ci scrissi [uno dei miei primi post]({{< ref "samsung-galaxy-s2-accessori-app" >}}), quando questo blog stava ancora su Blogspot.  
+Prima dell'S2 già avevo posseduto altri 4 smartphone: un [Nokia 7650](https://it.wikipedia.org/wiki/Nokia_7650), un pessimo [Motorola Accompli 008](https://www.mobilephonemuseum.com/phone-detail/motorola-accompli-a008), un [HTC Vox](https://en.wikipedia.org/wiki/HTC_S710) che adoravo, e un [Blackberry 9700](https://en.wikipedia.org/wiki/BlackBerry_Bold_9700). L'unico che funzionava male era quello con touchscreen, che prendeva male la maggior parte dei tocchi, mentre il mio preferito aveva DUE tastiere... quanta diffidenza potevo aver maturato verso i touchscreen?  
+E quanto amore invece per il feedback tattile dei tasti fisici? Mi fa piacere che negli ultimi anni i costruttori di automobili stiano riportando alcuni controlli dal touch ai bottoni, era davvero ovvio che dover guardare uno schermo per fare qualunque cosa mentre si guida fosse un rischio.
 
-# TODO ----------
 Apple lancia il primo **iPhone**.  
-Non avevo mai fatto caso che fosse lo stesso anno dell'annuncio di Android. Un prodotto che, come spesso accade nel mondo Apple, innova poco, ma perfeziona molte caratteristiche dei dispositivi già esistenti tanto da renderle utilizzabili anche dai bambini, fa una bella confezione e la presenta al mondo con grande sfarzo.
+Come spesso accade nel mondo Apple, l'integrazione e il perfezionamento di tecnologie già esistenti (smartphone, touchscreen, navigazione internet mobile, email mobile, lettore musicale portatile) porta ad un prodotto ottimo, promosso da un marketing esemplare.  
+Non avevo mai fatto caso che fosse lo stesso anno dell'annuncio di Android.
 
-Amazon lancia il primo **Kindle**, sdoganando la lettura digitale grazie allo schermo e-ink riposante per gli occhi.  
+Amazon lancia il primo **Kindle**, facendo conoscere alle masse la lettura digitale grazie allo schermo e-ink.  
 Sono un fan di questi dispositivi, ne ho scritto abbondantemente [qui]({{< ref "kindle" >}}), [qui]({{< ref "pimpmykindle" >}}) e [qui]({{< ref "ebook-reader" >}}).
 
 
 
 # 2008
 
-Il **fallimento di Lehman Brothers** innesca la più grave **crisi finanziaria globale** dalla Grande Depressione del 1929, travolgendo banche, mercati azionari ed economie reali su entrambe le sponde dell'Atlantico.
+Il fallimento di Lehman Brothers innesca la più grave **crisi finanziaria globale** dalla Grande Depressione del 1929, travolgendo banche, mercati azionari ed economie reali di tutto il mondo.  
+**Barack Obama** diventa il primo presidente USA afroamericano.
 
-Negli Stati Uniti **Barack Obama** viene eletto presidente, diventando il primo afroamericano a ricoprire la carica in un momento di profonda emergenza economica.
+Google lancia il browser **Chrome**, che conquisterà in pochi anni la fetta dominante del mercato sia su desktop che su mobile.  
+Lo adottai subito, la promessa era velocità, stabilità (tramite sandboxing dei processi, così se crasha una pagina non si trascina dietro tutti i tab aperti) e standardizzazione (erano ancora i tempi in cui Internet Explorer aveva un suo set di standard ai quali aderire, nella progettazione web... che abominio, il web deve essere agnostico rispetto alle tecnologie usate per navigarlo).  
+Oggi continuo ad usarlo per inerzia, ma sono sempre più sensibile al tema della profilazione e medito da tempo un _de-googling_ almeno parziale.
 
-Sotto lo pseudonimo di Satoshi Nakamoto viene pubblicato il **whitepaper di Bitcoin**, che propone una valuta digitale decentralizzata basata su una rete *peer-to-peer* e sulla blockchain (precisazione importante: il *blocco genesi* effettivo non nasce nel 2008, ma nei primissimi giorni del 2009).
+Nasce **GitHub**, piattaforma che ospita [i miei piccoli sviluppi]({{< ref "/categories/script" >}}) e il codice sorgente di queste pagine con gli automatismi che creano la versione navigabile che stai leggendo. Ho scritto i dettagli [qui]({{< ref "uses.md#questo-sito" >}}).
 
-Google lancia il browser **Chrome**, puntando su velocità, isolamento dei processi e standard web moderni fino a conquistare in pochi anni la fetta dominante del mercato.
 
-Apple inaugura l'**App Store** e Google l'**Android Market** (poi diventato Play Store), creando l'economia moderna delle applicazioni mobili; nello stesso anno al CERN di Ginevra viene acceso per la prima volta il **Large Hadron Collider (LHC)** e nasce **GitHub**.
 
 # 2009
 
-Si diffonde su scala globale la **pandemia di influenza A (H1N1)**, nota come "influenza suina", che spinge l'OMS a dichiarare lo stato di emergenza sanitaria mondiale pur rivelandosi meno letale delle previsioni peggiori.
+L'Italia è colpita dal devastante **terremoto dell'Aquila**.  
+Muore **Michael Jackson**.
 
-L'Italia è colpita dal devastante **terremoto dell'Aquila**, che distrugge il centro storico abruzzese e causa oltre trecento vittime, aprendo un lungo dibattito sulla prevenzione sismica e sulla gestione delle emergenze.
+Viene minato il **blocco genesi di Bitcoin**, dando ufficialmente vita alla rete decentralizzata e alla prima criptovaluta funzionante della storia.  
+Oggi si parla di Bitcoin solo per il trading, ma il tema tecnologico che ci sta sotto è interessante, anche se non mi sono ancora deciso ad approfondirlo. Per esempio trovo affascinante che tutta la potenza di calcolo dedicata al mining NON serve a calcolare qualcosa di utile, per la ricerca scientifica ad esempio, ma solo a certificare l'integrità della blockchain stessa, e il meccanismo DEVE essere fatto così altrimenti cadrebbero alcune proprietà del sistema stesso, che non avrebbe più senso.
 
-Viene minato il **blocco genesi di Bitcoin**, dando ufficialmente vita alla rete decentralizzata e alla prima criptovaluta funzionante della storia.
+Nasce **WhatsApp**.  
+Scopro mentre scrivo che inizialmente era una semplice app per mostrare lo stato dei contatti, proprio quello che sognavo anni prima con ICQ!  
+Portare la messaggistica istantanea nelle tasche di tutti fu un duro colpo per tutte le app desktop ancora vive, MSN Messenger su tutti. Rimpiango un po' quella fase della storia, in cui potevi anche non essere raggiungibile, e non vedevi l'ora di rimetterti al PC per vedere se c'erano nuovi messaggi degli amici in attesa di risposta.
 
-Nasce **WhatsApp**, inizialmente come semplice app per mostrare lo stato dei contatti, destinata poi a soppiantare quasi del tutto gli SMS grazie alla messaggistica istantanea via Internet.
+Microsoft pubblica **Windows 7**.  
+Tutt'altra cosa rispetto alla ciofeca di Windows Vista, e così molti al tempo saltarono a pié pari da WinXP a Win7.
 
-Nello stesso anno Microsoft pubblica **Windows 7** (che riscatta pienamente il passo falso di Vista), muore **Michael Jackson** e si svolge a Copenaghen una deludente conferenza sul clima che rinvia decisioni vincolanti sulla riduzione delle emissioni.
+
 
 # 2010
 
-Un violentissimo **terremoto devasta Haiti**, radendo al suolo gran parte della capitale Port-au-Prince e provocando una catastrofe umanitaria di proporzioni enormi.
+Un violentissimo **terremoto devasta Haiti**, provocando una catastrofe umanitaria di proporzioni enormi.  
+L'eruzione del vulcano islandese **Eyjafjallajökull** paralizza per giorni il traffico aereo europeo. I conduttori ai TG mostravano la mappa con l'area di cielo coperta dalla nube vulcanica, e sfidavano la sorte nel pronunciare quel nome.
 
-Apple presenta il primo **iPad**, creando una nuova categoria di mercato tra smartphone e portatili e spingendo l'intero settore verso i tablet.
+Apple presenta il primo **iPad**, creando la nuova categoria di mercato dei tablet.  
+Ho avuto 4 tablet in vita mia, per primo proprio un iPad mini (regalatomi perché ero curioso di provarne uno), e più recentemente 3 tablet Android a distanza di qualche mese/anno, in una specie di ostinazione nel trovarne un utilizzo: niente da fare, non mi servono mai a nulla e finiscono per restare in carica semipermanente sulla scrivania. Molto più comodo lo smartphone (leggero, più potente dei tablet, sempre in tasca, e dentro c'è tutto), oppure il notebook per guardare film e YouTube (lo appoggi e sta lì da solo, senza doverlo tenere con le mani), oppure l'ebook reader per i libri. Il tablet, col suo peso e il suo ingombro, per quanto mi riguarda non copre nessun caso d'uso che mi interessi. C'è chi lo usa invece del notebook, io non ci penso nemmeno: la comodità di avere una tastiera di qualità, sempre attaccata al display, e la padronanza e velocità di esecuzione acquisita su Windows in decenni di utilizzo, con decine di shortcut da tastiera e due linguaggi di scripting... ma chi me lo fa fare di mollare tutto e re-imparare da zero su iOS? A che pro?
 
-Nasce **Instagram**, inizialmente solo per iPhone, che trasforma la fotografia mobile quotidiana grazie a filtri rapidi e condivisione istantanea su feed sociali.
+Nasce **Instagram**, inizialmente solo per iPhone.  
+Nato come social autonomo, è stato poi acquistato dall'azienda di Zuckerberg, che nel tempo ci ha infilato funzioni clone delle Stories di Snapchat e dei Reel di TikTok, e ovviamente l'algoritmo.  
+Le persone si spostano da FB a IG e inizia a formarsi un nuovo vocabolario di disagio fatto di vetrinizzazione e influencer, la prima ondata di _enshittification_ dei social (la seconda la stiamo vivendo con l'AI slop).
 
-Viene scoperto **Stuxnet**, un sofisticatissimo worm informatico attribuito a un'operazione congiunta statunitense e israeliana, progettato specificamente per sabotare le centrifughe nucleari iraniane: segna l'ingresso ufficiale del *cyberwarfare* nelle infrastrutture fisiche reali.
 
-Sul piano ambientale il disastro della piattaforma petrolifera **Deepwater Horizon** provoca la peggior marea nera nella storia degli Stati Uniti nel Golfo del Messico, mentre in Nord Africa prendono avvio le prime rivolte della **Primavera araba** e l'eruzione del vulcano islandese **Eyjafjallajökull** paralizza per giorni il traffico aereo europeo.
 
 # 2011
 
-Le forze speciali statunitensi conducono il blitz in Pakistan che porta alla **morte di Osama bin Laden**, il fondatore di al-Qaida e mente degli attentati dell'11 settembre.
+Le forze speciali statunitensi accoppano **Osama bin Laden**, il fondatore di al-Qaida e mente degli attentati dell'11 settembre.  
+La **guerra civile in Libia** si conclude con la cattura e la **morte di Gheddafi**.  
+In Italia **si dimette Silvio Berlusconi**.  
+La popolazione mondiale raggiunge convenzionalmente i **sette miliardi di persone**.
+Muore **Steve Jobs**.  
 
-Un terribile terremoto e successivo tsunami colpiscono il Giappone provocando il **disastro nucleare di Fukushima**, che riaccende il dibattito globale sulla sicurezza dell'energia atomica e porta paesi come la Germania a decidere il graduale abbandono del nucleare.
+Un terribile terremoto e successivo tsunami provocano il **disastro nucleare di Fukushima**, che riaccende il dibattito globale sulla sicurezza dell'energia atomica e porta paesi come la Germania a decidere il graduale abbandono del nucleare, in favore anche di un massiccio ritorno alle centrali a carbone, nonostante questa tecnologia abbia causato circa _820 volte_ più morti del nucleare a parità di energia prodotta nell'intera storia dell'umanità (proporzione che diventa ancora più schiacciante in valore assoluto: decine di milioni contro poche migliaia, includendo stime epidemiologiche e inquinamento atmosferico).  
+Di questo evento catastrofico voglio anche ricordare il numero di morti dovuto alle radiazioni nucleari, uno, e l'aumento di patologie da radiazioni rilevate secondo i rapporti dell'ONU, nessuno. Il Giappone si riconferma così un ideale verso cui tendere, anche per la costruzione di centrali nucleari.  
+Io invece mi chiedo sempre come sia possibile che le scelte politiche su un tema così strategico, invece di basarsi esclusivamente sui dati, vengano pilotate per rastrellare voti facili sulla "pancia" delle persone, condannando il Paese a pagare un prezzo elevato in bolletta, impatto climatico e competitività.
 
-La **guerra civile in Libia**, sostenuta da un intervento militare NATO, si conclude con la cattura e la **morte di Mu'ammar Gheddafi**, aprendo nel Paese un lungo periodo di instabilità politica e frammentazione.
+Apple integra **Siri** nell'iPhone 4s, portando gli assistenti vocali al grande pubblico.  
+All'inizio era una novità benvenuta, ma non c'è stata una grande evoluzione, e oggi Siri non è una cosa di cui vadano molto fieri alla Apple: Google Assistant nei telefoni Android, specie dopo che è stato sostituito da Gemini, è davvero su un altro pianeta.  
+Ironia della sorte, Apple nel 2026 si è dovuta rivolgere proprio a Google per usare i modelli di Gemini come motore sotto il cofano della nuova Siri.
 
-In Italia, sotto la forte pressione della crisi del debito sovrano e dello spread ai massimi storici, arrivano le **dimissioni di Silvio Berlusconi** e la formazione del governo tecnico guidato da Mario Monti.
+Nasce **Snapchat**, che introduce i contenuti effimeri.  
+Lo ho usato in un paio di serate per giocare con gli effetti in realtime su quanto inquadrato dalla camera, ma per il resto credo avesse un target molto più giovane.
 
-Nel settore tech Apple integra **Siri** nell'iPhone 4s portando gli assistenti vocali al grande pubblico, il supercomputer IBM **Watson** sconfigge i campioni umani nel quiz televisivo **Jeopardy!** segnando un balzo nell'elaborazione del linguaggio naturale, nasce **Snapchat** (che introduce i contenuti effimeri) e nello stesso anno muore **Steve Jobs**, la popolazione mondiale raggiunge convenzionalmente i **sette miliardi di persone** e in Siria esplode la guerra civile.
+
 
 # 2012
 
-Il rover **Curiosity** della NASA atterra con successo su Marte grazie a una complessa manovra di discesa con "gru volante", iniziando a raccogliere prove sulla passata abitabilità del pianeta rosso.
+Al CERN di Ginevra i fisici annunciano ufficialmente la **scoperta del bosone di Higgs**, la particella teorizzata decenni prima e fondamentale per completare il Modello Standard della fisica.  
+Il rover **Curiosity** della NASA atterra con successo su Marte.  
+Si disputano i **Giochi olimpici di Londra**.  
+**Barack Obama viene rieletto** per un secondo mandato alla presidenza USA.  
+Naufraga la **Costa Concordia**.  
+Facebook si quota in Borsa e acquisisce Instagram.  
 
-Si disputano i **Giochi olimpici di Londra**, caratterizzati da una forte spinta tecnologica e mediatica, mentre negli Stati Uniti **Barack Obama viene rieletto** per un secondo mandato.
+Arriva sul mercato il primo **Raspberry Pi**, un minuscolo computer a scheda singola economico.  
+Ci sono molte distribuzioni di Linux pronte per installarle e rendere il Pi un piccolo server per la domotica, una consolle per il retro-gaming, un NAS per l'archiviazione, un media-server, una download-station, o tante altre cose, mantenendo il consumo davvero modesto rispetto all'uso di un qualunque PC.
+Ne ho avuto uno in prestito per un certo periodo, sul quale ho sperimentato alcune di queste soluzioni.  
 
-Al CERN di Ginevra i fisici annunciano ufficialmente la **scoperta del bosone di Higgs**, la particella teorizzata decenni prima e fondamentale per completare il Modello Standard della fisica.
 
-Nel campo dell'intelligenza artificiale la rete neurale **AlexNet** vince con enorme distacco la competizione *ImageNet* sfruttando il calcolo parallelo sulle GPU: è la vera **svolta del Deep Learning** moderno che apre la strada all'esplosione dell'AI degli anni successivi.
-
-Arriva sul mercato il primo **Raspberry Pi**, un minuscolo computer a scheda singola economico che rivoluziona la didattica informatica, la domotica e il mondo dei *maker*; nello stesso anno in Italia si verifica il naufragio della nave da crociera **Costa Concordia** e il terremoto in **Emilia**, mentre Facebook si quota in Borsa e acquisisce Instagram.
 
 # 2013
 
-Dopo la storica rinuncia al pontificato di Benedetto XVI, il conclave porta all'**elezione di Papa Francesco**, il primo pontefice proveniente dal continente americano.
+Muore **Nelson Mandela**.  
+Benedetto XVI rinuncia al pontificato, che passa a **Papa Francesco**.  
+Sony lancia la **PlayStation 4**, e Microsoft la **Xbox One**. Sono l'ottava generazione di console da salotto.  
 
-In Ucraina scoppiano le **proteste di Euromaidan** in seguito alla decisione del governo di sospendere l'accordo di associazione con l'Unione Europea, innescando una crisi politica e geopolitica che cambierà gli equilibri dell'Europa orientale.
+**Edward Snowden** divulga migliaia di documenti riservati che rivelano la portata globale dei programmi di **sorveglianza di massa della NSA** e di altre agenzie di intelligence.  
+Ho letto un libro su Snowden, e per un po' di anni sono rimasto indeciso se ritenere la privacy qualcosa su cui mantenere alta l'attenzione o invece su cui mollare le redini perché tanto non serve a nulla. Oggi penso che non sia un interruttore on/off, ma un rubinetto su cui possiamo dosare parzialmente la quantità di informazioni che facciamo passare, e penso anche che abbia senso farlo.
 
-L'ex collaboratore **Edward Snowden** divulga migliaia di documenti riservati che rivelano la portata globale dei programmi di **sorveglianza di massa della NSA** e di altre agenzie di intelligence.
 
-Muore **Nelson Mandela**, icona mondiale della lotta all'apartheid e simbolo di riconciliazione nazionale.
-
-Sony e Microsoft lanciano **PlayStation 4** e **Xbox One**, inaugurando l'ottava generazione di console da salotto con forte integrazione di servizi online e streaming, mentre Vitalik Buterin pubblica il **whitepaper di Ethereum**, proponendo una blockchain programmabile basata su *smart contract*.
 
 # 2014
+# TODO: 
+Viene rilasciato **Docker 1.0**, che rende i *container* uno standard pratico e universale per lo sviluppo e il rilascio di applicazioni moderne, mentre 
 
-La Russia procede all'**annessione della Crimea**, sottraendola all'Ucraina dopo un referendum non riconosciuto dalla comunità internazionale, mentre nell'est dell'Ucraina esplode il conflitto del Donbass e il mondo assiste ai **Giochi olimpici invernali di Soči**.
+Facebook acquisisce **WhatsApp** e **Oculus VR**.
 
-In Africa occidentale si diffonde la più grave **epidemia di Ebola** mai registrata, mettendo in allarme i sistemi sanitari globali.
 
-La **scomparsa del volo Malaysia Airlines MH370** nell'Oceano Indiano diventa uno dei più grandi e inquietanti misteri dell'aviazione moderna, seguito nello stesso anno dall'abbattimento del volo MH17 sopra l'Ucraina orientale.
-
-Nel mondo software viene rilasciato **Docker 1.0**, che rende i *container* uno standard pratico e universale per lo sviluppo e il rilascio di applicazioni moderne, mentre Apple presenta il linguaggio di programmazione **Swift** destinato a sostituire progressivamente Objective-C.
-
-Sul piano tecnologico Facebook acquisisce **WhatsApp** e **Oculus VR**, nasce la piattaforma di streaming musicale Apple/Beats e il lancio della sonda Rosetta porta per la prima volta un lander (*Philae*) sulla superficie di una cometa.
 
 # 2015
 

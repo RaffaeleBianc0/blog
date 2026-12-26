@@ -65,7 +65,7 @@ In questo blog, fatto soprattutto di testo, le copertine degli articoli sono sol
 E non sono mai state farina del mio sacco nemmeno prima delle AI, quando andavo a rubacchiare immagini online.  
 
 Oggi preferisco generarle da zero incollando nel prompt l'intero post, dopo averlo scritto tutto o almeno abbozzato.  
-Così ottengo una immagine inedita e con un po' di elementi contestuali al testo, a sforzo zero, e con un risultato estetico che mi piace molto.
+Quando vedo le immagini AI-generated in generale mi sembrano un po' tutte uguali, spesso le riconosci a prima vista, e non è che mi piaccia questa cosa; ma come sfondo sotto al titolo generato in 30 secondi, mi va benissimo ottenere una immagine pertinente e tutto sommato gradevole.  
 
 L'unica eccezione sono alcune copertine di script o webapp che ho realizzato, e che mi piace catturare in GIF animate con [ShareX]({{< ref "software-free-uso-business#sharex" >}}), così ottengo una copertina animata che dà un po' di movimento al blog.
 

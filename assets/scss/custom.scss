@@ -451,6 +451,10 @@ h6 {
 }
 
 @media (max-width: 767px) {
+  .article-title {
+    font-size: 3.75rem;
+  }
+
   .article-page .main-article {
     background: var(--card-background);
     border-radius: 0;
