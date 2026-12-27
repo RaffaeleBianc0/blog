@@ -1,0 +1,17 @@
+---
+title: "Insomma c'è questo social network in crescita, Tik Tok, anche alcune a"
+date: 2019-12-21T15:53:27+01:00
+draft: true
+tags: ["facebook-archive"]
+---
+
+Insomma c'è questo social network in crescita, Tik Tok, anche alcune aziende iniziano a metterci contenuti, ho sentito.
+
+Installato, registrato account, usato 5 minuti, dico due cose:
+
+[1] Pensavo che Instagram fosse sufficiente come veicolo di #FBSTIDIO, ma ehi ehi ehi Tik Tok mi sembra già il livello successivo! Video brevi, inutili, che trasudano un disagio nuovo, potente e diffuso. Sembra esserci una forza nascosta dentro, che trasforma persone di qualunque età in undicenni lobotomizzati.
+
+[2] Non capisco dove stia la novità nemmeno stavolta, cioè mi sembrano sempre le solite cose che si possono fare su Instagram, SnapChat, il defunto Vine... sono tutti sottoinsiemi diversi delle feature che ha già Facebook (foto, video, commenti, hashtag, amici, like, eccetera). Cioè prendi FB, togli alcune funzioni, cambi grafica, e ottieni più o meno tutti gli altri social.
+Perché accontentarsi di MENO funzioni? Forse lo si fa per seguire una moda? Oppure è semplice voglia di cambiare piattaforma, anche per fare le stesse cose di prima? Non so, mi sa che sono vecchio e non ci capisco un cazzo, ridatemi l'MS-DOS. 
+Chi è che mi spiega la ragione di esistere di tutte queste varianti per favore? 
+A che minchia serve Tik Tok? 😆

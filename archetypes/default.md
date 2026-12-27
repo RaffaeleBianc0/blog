@@ -31,6 +31,8 @@ toc: true
 #   - "https://www.instagram.com/p/?"
 #   - "https://raffaelebianco.tumblr.com/post/?"
 #   - "https://x.com/RaffaeleBianco/status/?"
+# syndicate: false # Esclude il post dai feed RSS e dalla pubblicazione automatica sui social
+syndicate: true
 draft: true
 ---
 

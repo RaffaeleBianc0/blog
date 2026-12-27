@@ -15,13 +15,16 @@ class PostMetadata(HTMLParser):
         self.image = ""
         self.categories = []
         self.description = ""
+        self.syndicate = True
         self.reading_category = False
         self.category = []
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         # Copertina locale pubblicata da Hugo.
-        if tag.lower() == "meta" and attrs.get("property", "").lower() == "og:image":
+        if tag.lower() == "meta" and attrs.get("name", "").lower() == "syndicate":
+            self.syndicate = attrs.get("content", "").strip().lower() != "false"
+        elif tag.lower() == "meta" and attrs.get("property", "").lower() == "og:image":
             self.image = attrs.get("content", "").strip()
         elif tag.lower() == "meta" and (
             attrs.get("name", "").lower() == "description"
@@ -74,6 +77,8 @@ def prepare(sent_file):
             continue
         metadata = PostMetadata()
         metadata.feed(local_file(url, page=True).read_text(encoding="utf-8"))
+        if not metadata.syndicate:
+            continue
         if not metadata.image or not metadata.description or not metadata.categories:
             raise RuntimeError(f"Copertina, descrizione o categorie non trovate per {url}")
         image = local_file(metadata.image)

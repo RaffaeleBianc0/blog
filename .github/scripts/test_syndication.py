@@ -164,6 +164,27 @@ class PrepareBlueskyTest(unittest.TestCase):
         Path("sent.txt").write_text(url + "\n", encoding="utf-8")
         self.assertEqual(prepare_bluesky.prepare("sent.txt"), [])
 
+    def test_excludes_posts_with_syndicate_false(self):
+        Path("public/p/private").mkdir(parents=True)
+        Path("public/p/private/index.html").write_text(
+            '<meta name="syndicate" content="false">'
+            '<meta property="og:image" content="https://example.invalid/blog/cover.jpg">'
+            '<meta name="description" content="Descrizione">'
+            '<a class="p-category">Musica</a>', encoding="utf-8"
+        )
+        Path("public/index.xml").write_text(
+            "<rss><channel>"
+            "<item><title>Privato</title>"
+            "<link>https://example.invalid/blog/p/private/</link></item>"
+            "<item><title>Pubblico</title>"
+            "<link>https://example.invalid/blog/p/example/</link></item>"
+            "</channel></rss>", encoding="utf-8"
+        )
+
+        posts = prepare_bluesky.prepare("sent.txt")
+
+        self.assertEqual([post["title"] for post in posts], ["Pubblico"])
+
     def test_rejects_path_outside_public(self):
         # Protegge da URL o metadati che tentano di uscire dalla cartella public/.
         with self.assertRaisesRegex(RuntimeError, "fuori dalla directory"):
@@ -229,6 +250,19 @@ class PublishMastodonTest(unittest.TestCase):
               self.assertRaises(TimeoutError)):
             publish_mastodon.main()
         update.assert_called_once_with("reserve", "mastodon", "https://example.invalid/post/")
+
+    def test_skips_posts_with_syndicate_false(self):
+        page = b'<meta name="syndicate" content="false">'
+        with (patch.dict(os.environ, {"BRIDGY_TOKEN": "test-token"}),
+              patch.object(publish_mastodon.subprocess, "run",
+                           return_value=SimpleNamespace(stdout="")),
+              patch.object(publish_mastodon.time, "sleep"),
+              patch.object(publish_mastodon, "fetch", return_value=page) as fetch,
+              patch.object(publish_mastodon, "update") as update):
+            publish_mastodon.main()
+
+        fetch.assert_called_once_with("https://example.invalid/post/")
+        update.assert_not_called()
 
 
 if __name__ == "__main__":

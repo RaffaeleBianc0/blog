@@ -147,6 +147,14 @@ syndication:
 Ogni URL viene pubblicato come link `u-syndication` con `rel="syndication"`.
 I link riconosciuti mostrano l'icona della piattaforma; per gli altri viene usata un'icona generica.
 
+Per escludere un post dai feed RSS e dalla syndication automatica su Mastodon e Bluesky tramite GitHub Actions, impostare:
+
+```yaml
+syndicate: false
+```
+
+Se il campo manca o è `true`, la pubblicazione automatica mantiene il comportamento predefinito.
+
 #### Data di ultima modifica
 
 Per specificare manualmente la data di modifica, ad esempio quando non si vuole affidare la data a Git o alla data del file:

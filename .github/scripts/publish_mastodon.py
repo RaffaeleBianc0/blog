@@ -17,12 +17,15 @@ class PageMetadata(HTMLParser):
         self.title = ""
         self.description = ""
         self.image = ""
+        self.syndicate = True
 
     def handle_starttag(self, tag, attrs):
         if tag.lower() != "meta":
             return
         attrs = dict(attrs)
-        if attrs.get("property", "").lower() == "og:title":
+        if attrs.get("name", "").lower() == "syndicate":
+            self.syndicate = attrs.get("content", "").strip().lower() != "false"
+        elif attrs.get("property", "").lower() == "og:title":
             self.title = attrs.get("content", "").strip()
         elif (
             attrs.get("name", "").lower() == "description"
@@ -66,6 +69,9 @@ def main():
     for url in urls:
         metadata = PageMetadata()
         metadata.feed(fetch(url).decode("utf-8"))
+        if not metadata.syndicate:
+            print(f"Post escluso dalla syndication: {url}")
+            continue
         if not metadata.title or not metadata.description or not metadata.image:
             raise RuntimeError(f"Titolo, descrizione o copertina mancanti per {url}")
         fetch(metadata.image)
