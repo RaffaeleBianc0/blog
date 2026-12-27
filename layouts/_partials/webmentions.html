@@ -99,7 +99,11 @@
                         const link = document.createElement("a");
                         link.className = "u-url p-name";
                         const author = mention.author || {};
-                        link.href = key === "like-of" && author.url ? author.url : mention["wm-source"];
+                        link.href = key === "like-of" && author.url
+                            ? author.url
+                            : key === "repost-of"
+                                ? mention.url || mention["wm-source"] || author.url || "#"
+                                : mention["wm-source"] || mention.url || author.url || "#";
                         const fallbackAvatar = () => {
                             const icon = makeIcon(platform);
                             icon.classList.add("webmentions-avatar");
