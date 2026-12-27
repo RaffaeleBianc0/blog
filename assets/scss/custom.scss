@@ -450,6 +450,20 @@ h6 {
     }
 }
 
+/* Mantiene invariato lo stile dei titoli delle card gia visitate.
+   Solo il bordo delle card con immagine diventa viola. */
+.homepage .article-list article .article-title a:visited,
+.article-list article .article-title a:visited {
+    color: inherit;
+    text-decoration: none;
+}
+
+.homepage .article-list article.has-image .article-title a:visited,
+.article-page .main-article.has-image .article-title a:visited {
+    -webkit-text-stroke: 4px #4c1d95;
+    paint-order: stroke fill;
+}
+
 .section-card .section-term {
     font-size: 5.0rem;
 }

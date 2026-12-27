@@ -77,7 +77,12 @@
             const requestedSubmenu = requestedItem?.querySelector(":scope > details");
             const activeSubmenu = submenus.find(submenu => submenu.open);
 
-            if (requestedSubmenu || activeSubmenu) {
+            if (document.body.dataset.isHome === "true") {
+                const homeSubmenu = mainMenu.querySelector('[data-menu-id="slashes"] > details');
+                submenus.forEach(submenu => {
+                    submenu.open = submenu === homeSubmenu;
+                });
+            } else if (requestedSubmenu || activeSubmenu) {
                 (requestedSubmenu || activeSubmenu).open = true;
             } else {
                 const slashesSubmenu = mainMenu.querySelector('[data-menu-id="slashes"] > details');

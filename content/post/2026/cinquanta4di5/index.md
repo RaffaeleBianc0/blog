@@ -8,8 +8,8 @@ categories:
   - "tecnologia"
 image: "images/cover-cinquanta4di5.jpeg"
 syndication:
-  # - "https://mastodon.uno/@raffaelebianco/?"
-  # - "https://bsky.app/profile/raffaelebianco.bsky.social/post/?"
+  - "https://mastodon.uno/@raffaelebianco/117859279016783189"
+  - "https://bsky.app/profile/raffaelebianco.bsky.social/post/3n5o36mde3b2o"
   # - "https://www.threads.com/@raffaelebianc0/post/?"
   # - "https://raffaelebianco.tumblr.com/post/?"
   # - "https://x.com/RaffaeleBianco/status/?"

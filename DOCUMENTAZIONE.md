@@ -266,7 +266,7 @@ Non esiste una transazione atomica fra Git e i servizi social: un timeout, un er
 
 ## Aprire il mainmenu tramite URL
 
-La voce `blog` contiene automaticamente le categorie in ordine alfabetico. Quando lo spazio verticale lo consente, il sottomenu `/slashes` ha la precedenza nell'apertura automatica; i sottomenu restano comunque apribili manualmente. Aprendo un sottomenu, gli altri si chiudono.
+La voce `blog` contiene automaticamente le categorie in ordine alfabetico. Sulla home, all'apertura è espanso solo il sottomenu `/slashes`. Nelle altre pagine, quando lo spazio verticale lo consente, `/slashes` ha la precedenza nell'apertura automatica. I sottomenu restano comunque apribili manualmente; aprendone uno, gli altri si chiudono.
 
 Per condividere un link che, una volta aperto su mobile, mostri subito il menu principale, aggiungere `?menu=open` all'URL della pagina:
 
