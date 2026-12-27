@@ -81,36 +81,53 @@
                 if (!group) continue;
                 const heading = document.createElement("h3");
                 heading.textContent = label;
-                const list = document.createElement("p");
-                list.className = "webmentions-list";
-                for (const [index, mention] of mentions.entries()) {
-                    if (index) list.append(document.createTextNode(", "));
-                    const item = document.createElement("span");
-                    item.className = "h-cite webmentions-entry";
-                    const link = document.createElement("a");
-                    link.className = "u-url p-name";
-                    link.href = mention["wm-source"];
-                    link.append(makeIcon(platformIcon(mention)));
-                    const author = mention.author || {};
-                    if (author.photo) {
-                        const avatar = document.createElement("img");
-                        avatar.className = "webmentions-avatar";
-                        avatar.src = author.photo;
-                        avatar.alt = "";
-                        avatar.loading = "lazy";
-                        link.append(avatar);
-                    }
-                    link.append(document.createTextNode(author.name || mention["wm-source"]));
-                    item.append(link);
-                    if (mention.content && mention.content.text) {
-                        const content = document.createElement("span");
-                        content.className = "p-content";
-                        content.textContent = ` — ${mention.content.text}`;
-                        item.append(content);
-                    }
-                    list.append(item);
+                const platforms = new Map();
+                for (const mention of mentions) {
+                    const platform = platformIcon(mention);
+                    if (!platforms.has(platform)) platforms.set(platform, []);
+                    platforms.get(platform).push(mention);
                 }
-                group.append(heading, list);
+                group.append(heading);
+                for (const [platform, platformMentions] of platforms) {
+                    const list = document.createElement("p");
+                    list.className = "webmentions-list";
+                    list.append(makeIcon(platform), document.createTextNode(": "));
+                    for (const [index, mention] of platformMentions.entries()) {
+                        if (index) list.append(document.createTextNode(", "));
+                        const item = document.createElement("span");
+                        item.className = "h-cite webmentions-entry";
+                        const link = document.createElement("a");
+                        link.className = "u-url p-name";
+                        const author = mention.author || {};
+                        link.href = key === "like-of" && author.url ? author.url : mention["wm-source"];
+                        const fallbackAvatar = () => {
+                            const icon = makeIcon(platform);
+                            icon.classList.add("webmentions-avatar");
+                            return icon;
+                        };
+                        if (author.photo) {
+                            const avatar = document.createElement("img");
+                            avatar.className = "webmentions-avatar";
+                            avatar.src = author.photo;
+                            avatar.alt = "";
+                            avatar.loading = "lazy";
+                            avatar.addEventListener("error", () => avatar.replaceWith(fallbackAvatar()), { once: true });
+                            link.append(avatar);
+                        } else {
+                            link.append(fallbackAvatar());
+                        }
+                        link.append(document.createTextNode(author.name || mention["wm-source"]));
+                        item.append(link);
+                        if (mention.content && mention.content.text) {
+                            const content = document.createElement("span");
+                            content.className = "p-content";
+                            content.textContent = ` — ${mention.content.text}`;
+                            item.append(content);
+                        }
+                        list.append(item);
+                    }
+                    group.append(list);
+                }
             }
         })
         .catch(error => console.error("Unable to load Webmentions:", error));

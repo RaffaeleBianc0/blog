@@ -33,7 +33,8 @@ I link social configurati nel menu del tema mantengono inoltre `rel="me"`.
 Ogni pagina articolo include automaticamente:
 
 - il caricamento lato browser delle menzioni ricevute per il permalink corrente, tramite l'API di webmention.io; le menzioni sono raggruppate per like, repost e risposte/menzioni;
-- per ogni menzione viene mostrata l'icona locale della piattaforma (o un globo come fallback), la foto profilo quando disponibile e il nome; le voci sono separate da virgole e non usano elenchi puntati;
+- all'interno di ogni gruppo le menzioni sono suddivise per piattaforma, una per riga: l'icona locale della piattaforma (o un globo per quelle non riconosciute) precede i due punti e le voci separate da virgole; per ogni autore sono mostrati la foto profilo e il nome, oppure l'icona della piattaforma se la foto manca o non viene caricata;
+- i «Mi piace» rimandano al profilo dell'autore, se disponibile, altrimenti alla sorgente della menzione; i repost rimandano alla sorgente del repost, mentre risposte e menzioni mantengono il link alla propria sorgente;
 - i link che dichiarano gli endpoint Webmention e Pingback, come descritto sopra.
 
 

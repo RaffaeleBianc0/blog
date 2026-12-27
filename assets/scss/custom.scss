@@ -360,9 +360,8 @@ h6 {
     .article-title,
     .article-subtitle,
     .article-post-meta {
-        -webkit-text-stroke: 2px var(--card-background);
+        -webkit-text-stroke: 4px var(--card-background);
         paint-order: stroke fill;
-        text-shadow: 2px 2px 0 var(--card-background), 0 0 12px var(--card-background);
     }
 }
 
@@ -414,9 +413,40 @@ h6 {
     .article-title,
     .article-subtitle,
     .article-post-meta {
-        -webkit-text-stroke: 2px var(--card-background);
+        -webkit-text-stroke: 4px var(--card-background);
         paint-order: stroke fill;
-        text-shadow: 2px 2px 0 var(--card-background), 0 0 12px var(--card-background);
+    }
+}
+
+[data-scheme="light"] {
+    .article-page .main-article.has-image .article-header,
+    .homepage .article-list article.has-image .article-header {
+        background-color: #222;
+
+        .article-title,
+        .article-subtitle,
+        .article-post-meta {
+            -webkit-text-stroke-color: #222;
+        }
+
+        .article-title,
+        .article-title a {
+            color: #eee;
+        }
+
+        .article-subtitle {
+            color: #ddd;
+        }
+
+        .article-post-meta,
+        .article-post-meta__item,
+        .article-post-meta__item time {
+            color: #aaa;
+        }
+
+        .article-post-meta__item svg {
+            stroke: #aaa;
+        }
     }
 }
 
@@ -1140,7 +1170,6 @@ strong, b {
 .webmentions-platform-icon {
     width: 1em;
     height: 1em;
-    margin-right: .25em;
     vertical-align: -.15em;
 }
 
