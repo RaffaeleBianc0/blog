@@ -10,9 +10,10 @@ image: "images/cover-cinquanta4di5.jpeg"
 syndication:
   - "https://mastodon.uno/@raffaelebianco/117859279016783189"
   - "https://bsky.app/profile/raffaelebianco.bsky.social/post/3n5o36mde3b2o"
-  # - "https://www.threads.com/@raffaelebianc0/post/?"
-  # - "https://raffaelebianco.tumblr.com/post/?"
-  # - "https://x.com/RaffaeleBianco/status/?"
+  - "https://www.threads.com/@raffaelebianc0/post/DhdZ4bwlldn"
+  - "https://raffaelebianco.tumblr.com/post/837179716506173440/cinquanta-2007-2016-mica-scrivo-granch%C3%A9"
+  - "https://x.com/RaffaeleBianco/status/2137230741217976733"
+  - "https://raffaelebianco.blogspot.com/2026/12/cinquanta-2007-2016.html"
 # draft: true
 ---
 
