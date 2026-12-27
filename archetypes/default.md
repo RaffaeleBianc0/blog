@@ -34,6 +34,12 @@ toc: true
 ---
 
 
+> [!NOTE] (blu 📝)
+> [!TIP] (verde 💡)
+> [!IMPORTANT] (viola 📌)
+> [!WARNING] (giallo ⚠️)
+> [!CAUTION] (rosso 🚨)
+(cfr. themes\hugo-theme-stack\demo\content\post\Markdown Syntax\index.md)
 
 > Info sulle slash pages: [Slashpages.net](https://slashpages.net)
 

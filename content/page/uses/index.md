@@ -1,11 +1,12 @@
 ---
 title: "/uses"
 description: "Gli strumenti che utilizzo"
-date: "2026-11-25"
-lastmod: '2026-12-10'
+date: 2026-12-27
+lastmod: 2026-12-27
 slug: "uses"
 # aliases:
 #   - 
+image: "images/cover-uses.jpeg"
 menu:
   main:
     identifier: "uses"
@@ -13,8 +14,10 @@ menu:
     weight: 60
     params:
       icon: "tools"
-draft: true
+# draft: true
 ---
+
+> [!WARNING] Pagina in aggiornamento
 
 > Directory: https://uses.tech
 
@@ -50,14 +53,19 @@ Una volta terminato il push, GitHub esegue automaticamente una Action che fa que
 
 
 # PKM
-[Obsidian](https://obsidian.md/) per organizzare note e appunti, sia per uso personale (poco) che per lavoro (tanto). La mia installazione personale di Obsidian [raccoglie anche i miei highlights di KOReader]({{< ref "/post/2026/pimpmykindle#archiviazione-highlights-in-obsidian" >}}).
+[Obsidian](https://obsidian.md/) per organizzare note e appunti, sia per uso personale (poco) che per lavoro (tanto).  
+La mia installazione personale di Obsidian [raccoglie anche i miei highlights di KOReader]({{< ref "/post/2026/pimpmykindle#archiviazione-highlights-in-obsidian" >}}).
 
 
 
 # Lettura
-[Kindle Paperwhite 3 + jailbreak + KOReader]({{< ref "pimpmykindle.md#archiviazione-highlights-in-obsidian" >}}) per leggere ebook.  
 [Calibre](https://calibre-ebook.com/) per gestire la libreria di ebook sul PC.  
-[Segnalibri magnetici](https://link.amazon/B0dbWnEZb) per i pochissimi libri di carta che ancora mi capita di leggere.
+
+[Segnalibri magnetici](https://link.amazon/B0dbWnEZb) per i pochissimi libri di carta che ancora mi capita di leggere.  
+
+Ebook reader:
+* Fino a fine 2026: [Kindle Paperwhite 3 + jailbreak + KOReader]({{< ref "pimpmykindle.md" >}}).  
+* Da fine 2026: [Onyx Boox Go 7 Color (Gen II)]({{< ref "ebook-reader.md" >}}).  
 
 
 
