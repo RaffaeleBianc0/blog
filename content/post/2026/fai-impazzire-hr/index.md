@@ -14,12 +14,12 @@ like_of: "https://www.reddit.com/r/ItaliaCareerAdvice/comments/1yksz5t/nuovo_gio
 bookmark_of: "https://github.com/raizer88/fai-impazzire-hr"
 syndication:
   - "https://bsky.app/profile/raffaelebianco.bsky.social/post/3n5ocw6vxrw2o"
-#   - "https://mastodon.uno/@raffaelebianco/?"
+  - "https://mastodon.uno/@raffaelebianco/117860028982220960"
 #   - "https://www.facebook.com/raffaelebianco/posts/?"
 #   - "https://www.threads.com/@raffaelebianc0/post/?"
 #   - "https://www.instagram.com/p/?"
 #   - "https://raffaelebianco.tumblr.com/post/?"
-#   - "https://x.com/RaffaeleBianco/status/?"
+  - "https://x.com/RaffaeleBianco/status/2137273801075200381"
 # draft: true
 ---
 
