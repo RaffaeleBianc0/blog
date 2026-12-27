@@ -2,7 +2,7 @@
 title: "/nope"
 description: "Cose che per me sono proprio NO"
 date: 2026-12-26
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 slug: "nope"
 image: "images/cover-nope.jpeg"
 comments: true
@@ -22,9 +22,9 @@ draft: true
 
 * Il marketing furbetto con i suoi dark pattern.
 * Il clickbait, accattonaggio online.
-* La profilazione online.
+* La **PPP**: _Propinazione di Pubblicità Profilata™️_.
 * I minus habens nei social.
-* Le scadenze, necessarie però NO.
+* Le scadenze, necessarie certo, però NO.
 * Dover pianificare anche il tempo libero.
 * Le pubblicità dei profumi.
 * I contenuti creati da AI e spacciati per autentici.

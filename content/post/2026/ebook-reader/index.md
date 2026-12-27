@@ -20,7 +20,7 @@ syndication:
 
 
 # TL;DR
-Eink per leggere: perché e come.  
+E-ink per leggere: perché e come.  
 Tre domande chiave per decidere quale acquistare, e qualche modello interessante.
 
 
