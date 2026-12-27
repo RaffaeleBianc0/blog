@@ -11,7 +11,7 @@ comments: true
 readingTime: true
 toc: true
 like_of: "https://www.reddit.com/r/ItaliaCareerAdvice/comments/1yksz5t/nuovo_gioco_fai_impazzire_lhr/"
-like_of: "https://github.com/raizer88/fai-impazzire-hr"
+bookmark_of: "https://github.com/raizer88/fai-impazzire-hr"
 # syndication:
 #   - "https://mastodon.uno/@raffaelebianco/?"
 #   - "https://bsky.app/profile/raffaelebianco.bsky.social/post/?"
