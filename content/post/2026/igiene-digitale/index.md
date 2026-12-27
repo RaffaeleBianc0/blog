@@ -243,7 +243,9 @@ Su **PC, smartphone e tablet** basta **usare [Brave](https://brave.com) per acce
 Tutto qua, facile facile.  
 Incidentalmente, Brave è apprezzato per la tutela di altri aspetti della privacy online, potresti usarlo come unico browser e non sbaglieresti.
 
-Su **Android TV / Google TV**, devi installare l'eccellente app [SmartTube](https://smarttubeapp.github.io/), che trovo addirittura più pratica della app originale YouTube, e che oltre a rimuovere le pubblicità innestate dalla piattaforma salta anche buona parte delle promozioni che fanno tanti content creator... il player che ho sempre sognato, probabilmente lo userei anche se pagassi l'abbonamento a YT Premium, perché il salto automatico delle sponsorizzazioni "raccontate" è proprio una gran bella cosa.
+Su **Android TV / Google TV**, puoi installare l'eccellente app [SmartTube](https://smarttubeapp.github.io/), che trovo addirittura più pratica della app originale YouTube, e che integra [SponsorBlock](https://sponsor.ajay.app/), quindi automaticamente rimuove le pubblicità innestate dalla piattaforma e anche buona parte delle promozioni che fanno tanti content creator: il player che ho sempre sognato, probabilmente lo userei anche se pagassi l'abbonamento a YT Premium, perché il salto automatico delle sponsorizzazioni "raccontate" è proprio una gran bella cosa.
+
+C'è anche [OpenTubeX](https://opentubex.org), una app multipiattaforma fantastica, che gira ovunque, ancora più orientata alla privacy perché funziona senza fare login al tuo account YT e integra [SponsorBlock](https://sponsor.ajay.app/) (per saltare segmenti sponsorizzati, intro e altre parti fastidiose dei video), [DeArrow](https://dearrow.ajay.app/) (per sostituire titoli e miniature clickbait), [Return YouTube Dislike](https://returnyoutubedislike.com/) (per visualizzare il n° di dislike, normalmente nascosto da YT), [AiSList](https://aisloplist.com/) (per nascondere i 90k+ canali che pubblicano AI slop).
 
 
 

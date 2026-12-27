@@ -30,7 +30,8 @@ toc: true
 #   - "https://www.threads.com/@raffaelebianc0/post/?"
 #   - "https://www.instagram.com/p/?"
 #   - "https://raffaelebianco.tumblr.com/post/?"
-#   - "https://x.com/RaffaeleBianco/status/?"draft: true
+#   - "https://x.com/RaffaeleBianco/status/?"
+draft: true
 ---
 
 
@@ -48,7 +49,7 @@ Questo paragrafo apparirà come anteprima nella lista degli articoli.
 Questo testo sarà visibile solo nella pagina completa dell'articolo.
 
 <!-- Rendering tasti -->
-{{< tasto "Ctrl" >}}+{{< tasto "⬆️Shift" >}}+{{< tasto "Esc" >}} 
+<kbd>⬆️Shift</kbd>+<kbd>H</kbd>
 
 <!-- URL relativo (consigliato) -->
 [Thinkpad]({{< relref "post/2023/thinkpad.md" >}})
