@@ -1,0 +1,28 @@
+{{- $references := slice
+    (dict "param" "in_reply_to" "label" "In risposta a" "microformat" "u-in-reply-to")
+    (dict "param" "like_of" "label" "Mi piace" "microformat" "u-like-of")
+    (dict "param" "repost_of" "label" "Repost" "microformat" "u-repost-of")
+    (dict "param" "bookmark_of" "label" "Bookmark" "microformat" "u-bookmark-of")
+-}}
+{{- if or .Params.in_reply_to .Params.like_of .Params.repost_of .Params.bookmark_of }}
+<div class="indieweb-references">
+{{- range $reference := $references -}}
+    {{- with index $.Params $reference.param -}}
+        {{- $urls := . -}}
+        {{- if not (reflect.IsSlice $urls) -}}
+            {{- $urls = slice $urls -}}
+        {{- end -}}
+        {{- if $urls }}
+<section aria-label="{{ $reference.label }}">
+    <h2 class="section-title">{{ $reference.label }}</h2>
+    <ul>
+        {{- range $url := $urls }}
+        <li><a class="{{ $reference.microformat }}" href="{{ $url | safeURL }}"><span class="syndication-platform-icon" aria-hidden="true">{{ partial "helper/platform-icon.html" (dict "url" $url "fallback" "link") }}</span>{{ $url | replaceRE `(?i)^https?://(www\.)?` "" }}</a></li>
+        {{- end }}
+    </ul>
+</section>
+        {{- end -}}
+    {{- end -}}
+{{- end -}}
+</div>
+{{- end -}}

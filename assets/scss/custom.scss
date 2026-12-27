@@ -460,7 +460,7 @@ h6 {
 
 .homepage .article-list article.has-image .article-title a:visited,
 .article-page .main-article.has-image .article-title a:visited {
-    -webkit-text-stroke: 4px #4c1d95;
+    -webkit-text-stroke: 4px #2e1065;
     paint-order: stroke fill;
 }
 
@@ -1223,6 +1223,29 @@ strong, b {
 .syndication-platform-icon svg {
     width: 1em;
     height: 1em;
+}
+
+.indieweb-references {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    margin: 24px 0;
+    color: var(--card-text-color-main);
+}
+
+.indieweb-references ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.indieweb-references a {
+    color: var(--accent-color);
+    overflow-wrap: anywhere;
+}
+
+.indieweb-references + .syndications {
+    margin-top: calc(1em - var(--section-separation) - 24px);
 }
 
 /* Stile per il titolo dei commenti */

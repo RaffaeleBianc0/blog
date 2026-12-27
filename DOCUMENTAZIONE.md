@@ -88,6 +88,7 @@ rel_me = [
 Per i post ordinari non è necessario compilare campi IndieWeb aggiuntivi.  
 Aggiungere solo quello o quelli adatti al significato del post.  
 I valori possono essere un URL singolo oppure una lista di URL.
+I riferimenti mostrano l'icona della piattaforma riconosciuta (o un'icona di link generica) e l'URL senza `http://`, `https://` e `www.`, mantenendo il collegamento all'indirizzo completo.
 
 #### Risposta a un contenuto
 
@@ -98,6 +99,7 @@ in_reply_to: "https://example.org/post-a-cui-rispondo/"
 ```
 
 Produce un riferimento `u-in-reply-to`.
+Il riferimento viene mostrato sotto l'articolo con il titolo «In risposta a», seguito dall'URL linkato su una riga separata.
 
 #### Like
 
@@ -108,6 +110,7 @@ like_of: "https://example.org/articolo-che-mi-piace/"
 ```
 
 Produce un riferimento `u-like-of`.
+Il riferimento viene mostrato sotto l'articolo con il titolo «Mi piace», seguito dall'URL linkato su una riga separata.
 
 #### Repost
 
@@ -118,6 +121,7 @@ repost_of: "https://example.org/post-da-ripubblicare/"
 ```
 
 Produce un riferimento `u-repost-of`.
+Il riferimento viene mostrato sotto l'articolo con il titolo «Repost», seguito dall'URL linkato su una riga separata.
 
 #### Bookmark
 
@@ -128,6 +132,7 @@ bookmark_of: "https://example.org/pagina-da-salvare/"
 ```
 
 Produce un riferimento `u-bookmark-of`.
+Il riferimento viene mostrato sotto l'articolo con il titolo «Bookmark», seguito dall'URL linkato su una riga separata.
 
 #### Syndication
 

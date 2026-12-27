@@ -21,37 +21,6 @@
 
     {{ partial "article/components/footer" . }}
 
-    <footer class="article-meta article-footer">
-        {{ with .Params.in_reply_to }}
-            {{ if reflect.IsSlice . }}
-                {{ range . }}<a class="u-in-reply-to" href="{{ . | safeURL }}">In risposta a</a>{{ end }}
-            {{ else }}
-                <a class="u-in-reply-to" href="{{ . | safeURL }}">In risposta a</a>
-            {{ end }}
-        {{ end }}
-        {{ with .Params.like_of }}
-            {{ if reflect.IsSlice . }}
-                {{ range . }}<a class="u-like-of" href="{{ . | safeURL }}">Mi piace</a>{{ end }}
-            {{ else }}
-                <a class="u-like-of" href="{{ . | safeURL }}">Mi piace</a>
-            {{ end }}
-        {{ end }}
-        {{ with .Params.repost_of }}
-            {{ if reflect.IsSlice . }}
-                {{ range . }}<a class="u-repost-of" href="{{ . | safeURL }}">Repost</a>{{ end }}
-            {{ else }}
-                <a class="u-repost-of" href="{{ . | safeURL }}">Repost</a>
-            {{ end }}
-        {{ end }}
-        {{ with .Params.bookmark_of }}
-            {{ if reflect.IsSlice . }}
-                {{ range . }}<a class="u-bookmark-of" href="{{ . | safeURL }}">Bookmark</a>{{ end }}
-            {{ else }}
-                <a class="u-bookmark-of" href="{{ . | safeURL }}">Bookmark</a>
-            {{ end }}
-        {{ end }}
-    </footer>
-
     {{ if or .Params.math .Site.Params.article.math }}
         {{ partialCached "article/components/math.html" . }}
     {{ end }}
