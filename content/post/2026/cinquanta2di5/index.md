@@ -2,7 +2,7 @@
 title: "Cinquanta (1987-1996)"
 description: "Cose successe durante i miei primi 50 anni (parte 2/5)"
 date: 2026-12-12
-lastmod: 2026-12-22
+lastmod: 2026-12-27
 categories: 
   - "amarcord"
   - "tecnologia"
@@ -24,6 +24,7 @@ Secondo post della serie "Cinquanta", che ho iniziato a scrivere appena diventat
 > Parte 1/5: [Cinquanta (1976-1986)]({{< ref "cinquanta1di5" >}})  
 > Parte 2/5: [Cinquanta (1987-1996)]({{< ref "cinquanta2di5" >}})  
 > Parte 3/5: [Cinquanta (1997-2006)]({{< ref "cinquanta3di5" >}})  
+> Parte 4/5: [Cinquanta (2007-2016)]({{< ref "cinquanta4di5" >}})  
 
 
 
