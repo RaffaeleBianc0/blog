@@ -2,7 +2,7 @@
 title: "/about"
 description: Cosa c'è in questo blog
 date: 2024-02-04
-lastmod: 2026-12-24
+lastmod: 2026-12-27
 slug: "about"
 aliases:
   - about-me
@@ -21,7 +21,7 @@ menu:
 ![](images/rb2018bevande.jpg) ![](images/rb1.jpg) ![](images/rb2023jb.jpg) ![](images/rb2.jpg)
 
 Questo è il mio posticino online.  
-Ci scrivo soprattutto di tecnologia, finanza personale, musica suonata (da me), e un po' di cose amarcord.
+Ci scrivo soprattutto di [tecnologia]({{< ref "/categories/tecnologia" >}}), [finanza personale]({{< ref "/categories/finanza-personale" >}}), [musica suonata (da me)]({{< ref "/categories/musica" >}}), e un po' di cose [amarcord]({{< ref "/categories/amarcord" >}}).
 
 Ogni tanto mi viene **voglia di scrivere**, va molto a periodi, ma quando capita mi metto al PC e scrivo. Un processo lento, quasi meditativo.  
 Con <kbd>Win</kbd>+<kbd>H</kbd> volendo potrei dettare per _fare prima_, ma questo non è mica un lavoro, e non ho scadenze da rispettare, qui io cerco proprio l'opposto: **digito sulla tastiera**, e ci metto tutto il tempo che mi va, digito cancello correggo riscrivo costantemente, dopo qualche secondo ma anche dopo qualche anno, perché mi capita di rileggermi un po' come quelli che si riguardano i selfie, anzi dato che trovo sempre qualcosa da rifinire forse sono più come chi si prende cura dell'orto, potrei comprare le buste di insalata già lavata ma l'obiettivo non è l'insalata.  
@@ -38,6 +38,8 @@ Sono orgoglioso della maggior parte di questi contenuti, certo c'è anche qualco
 Se fai click su ["Archivi"]({{< ref "/page/archives" >}}) trovi tutti i contenuti organizzati per argomento e per anno.
 
 E da fine 2026 ho aggiunto un po' di [slash pages]({{< ref "/page/slashes" >}}), per scriverci dentro un po' di me.
+
+[Seguimi]({{< ref "/page/follow" >}}) per essere avvisato quando posto qualcosa di nuovo.
 
 [Grazie]({{< ref "/page/support" >}}) per essere qui a leggere.
 
