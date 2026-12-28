@@ -76,57 +76,47 @@ Apple diventa la prima azienda privata statunitense a raggiungere una capitalizz
 
 
 # 2019
-# TODO: <--
 
-* **Incendio di Notre-Dame (15 aprile):** Nel tardo pomeriggio un vasto incendio distrugge il tetto ligneo (*la forêt*, risalente in parte al XIII secolo) e fa crollare la celebre guglia ottocentesca di Viollet-le-Duc della cattedrale di Parigi. La struttura portante e le due torri di facciata reggono, consentendo di salvare gran parte delle opere e delle reliquie. (Ero lì per lavoro il giorno dopo, in una delle rarissime trasferte all'estero.)
-* **Prime segnalazioni di COVID-19 a Wuhan (dicembre):** Nella metropoli cinese di Wuhan vengono segnalati i primi casi di una misteriosa polmonite virale, inizialmente collegati a un mercato umido locale. È l'inizio della pandemia di SARS-CoV-2 che stravolgerà il mondo nel 2020. *Curiosità:* Wuhan è anche uno storico [marchio economico di piatti per batteria](https://grotro.com/product-category/wuhan/), noto tra i batteristi per i suoi *china* dal suono sporco e aggressivo.
-* **Prima immagine di un buco nero (10 aprile):** La collaborazione internazionale *Event Horizon Telescope* (EHT), una rete globale di radiotelescopi sincronizzati, pubblica la prima fotografia diretta dell'orizzonte degli eventi del buco nero supermassiccio al centro della galassia **M87** (a circa 55 milioni di anni luce dalla Terra), confermando visivamente le previsioni della relatività generale di Einstein.
-* **OpenAI rilascia GPT-2 (febbraio–novembre):** OpenAI presenta un modello linguistico da 1,5 miliardi di parametri capace di generare testi sorprendentemente coerenti. Per timore che venisse abusato per disinformazione e spam su scala industriale, inizialmente rilascia solo versioni ridotte, pubblicando il modello completo a novembre dopo mesi di dibattito.
-* **Avvio commerciale del 5G:** La Corea del Sud (ad aprile, con SK Telecom, KT e LG Uplus) e gli Stati Uniti lanciano le prime reti commerciali 5G su larga scala; in Italia i primi operatori ad attivare il servizio nelle grandi città sono Vodafone e TIM (tra giugno e luglio).
-* **Supremazia quantistica di Google (ottobre):** Su *Nature*, Google annuncia che il processore quantistico **Sycamore** (53 qubit) ha completato in 200 secondi un calcolo specifico che al supercomputer classico più potente dell'epoca avrebbe richiesto migliaia di anni (stima poi contestata al ribasso da IBM, che parla di pochi giorni).
-
-## Altri eventi: Italia, Esteri e Sport
-
-* **Italia – Caduta del Governo Conte I e nascita del Conte II (agosto–settembre):** Ad agosto Matteo Salvini apre la crisi di governo chiedendo "pieni poteri" e il voto anticipato; invece nasce a settembre un nuovo esecutivo ("giallorosso") sostenuto da M5S, Partito Democratico e LeU, sempre guidato da Giuseppe Conte.
-* **Italia – Acqua alta storica a Venezia (12 novembre):** La marea raggiunge **187 cm** (secondo picco più alto mai registrato dopo il 1966), allagando l'80% della città e la cripta della Basilica di San Marco.
-* **Esteri – Proteste a Hong Kong (da giugno):** Milioni di cittadini scendono in piazza contro una proposta di legge sull'estradizione verso la Cina continentale, dando vita a mesi di mobilitazioni pro-democrazia.
-* **Esteri – Brexit e Boris Johnson:** Dopo lo stallo parlamentare e le dimissioni di Theresa May, a luglio Boris Johnson diventa Primo Ministro britannico; a dicembre stravince le elezioni anticipate, sbloccando definitivamente l'uscita del Regno Unito dall'UE.
-* **Clima – Greta Thunberg e Fridays for Future:** I scioperi scolastici globali per il clima raggiungono il culmine a marzo e settembre, con milioni di studenti in piazza in tutto il mondo e il discorso *"How dare you!"* di Greta Thunberg all'ONU.
-* **Sport – Calcio femminile e basket:** Gli Stati Uniti vincono il Mondiale di calcio femminile in Francia (con l'Italia che torna a giocarlo dopo 20 anni arrivando ai quarti). Nel basket NBA i **Toronto Raptors** vincono il loro primo storico titolo battendo i Golden State Warriors.
-
-## Tecnologia e Informatica
-
-* **Huawei nella Entity List USA (maggio):** L'amministrazione Trump inserisce Huawei nella lista nera commerciale, bloccando l'accesso ai servizi Google (GMS) sui nuovi smartphone Android del colosso cinese e accelerando lo sviluppo di HarmonyOS.
-* **Apple rompe con Intel? No, prepara il terreno – e chiude iTunes (giugno):** Con macOS Catalina, Apple annuncia la pensione definitiva di **iTunes**, smembrandolo in Musica, Podcast e TV. A maggio aveva già presentato il nuovo Mac Pro "grattugia" con il monitor Pro Display XDR (e lo stand venduto a parte a 1.000 dollari).
-* **Microsoft abbraccia ancora di più Linux:** Annuncia **WSL 2** (Windows Subsystem for Linux) con un vero kernel Linux integrato in Windows 10 e presenta **Windows Terminal**, moderno, open source e a schede.
-* **Fine di Google+ (2 aprile):** Viene ufficialmente spento il social network di Google per gli utenti consumer, finendo nel lungo elenco di *Killed by Google*.
-* **Scoppia il fenomeno TikTok:** L'app cinese di ByteDance supera il miliardo e mezzo di download complessivi, diventando la piattaforma social più scaricata al mondo tra i giovanissimi e imponendo il formato dei video verticali brevi.
-
-## Cinema
-
-* **Oscar 2019 (24 febbraio):** *Green Book* vince come Miglior film; Alfonso Cuarón vince la regia per *Roma* (prodotto da Netflix, primo film streaming a giocarsela seriamente agli Oscar).
-* **Avengers: Endgame (aprile):** Chiude un ciclo decennale del Marvel Cinematic Universe e supera *Avatar* diventando (temporaneamente) il film con il maggiore incasso della storia del cinema (circa 2,8 miliardi di dollari).
-* **Joker (ottobre):** Il film di Todd Phillips con Joaquin Phoenix vince il Leone d'Oro a Venezia e incassa oltre un miliardo di dollari pur essendo vietato ai minori negli USA (*R-rated*).
-* **Parasite (maggio):** Il capolavoro di Bong Joon-ho vince la Palma d'Oro a Cannes; l'anno successivo farà la storia diventando il primo film non in lingua inglese a vincere l'Oscar come Miglior film.
-* **The Irishman (novembre):** Martin Scorsese riunisce De Niro, Pacino e Pesci in un film evento distribuito da Netflix, con ampio uso di *de-aging* digitale.
-
-* **Billie Eilish e l'esplosione globale:** Con *When We All Fall Asleep, Where Do We Go?* (prodotto in cameretta col fratello Finneas) e il singolo *Bad Guy*, diventa il fenomeno pop dell'anno e la più giovane artista a fare incetta di Grammy (nell'edizione 2020).
-* **Italia – Sanremo e hit:** Mahmood vince il Festival di Sanremo con *Soldi* (arrivando poi secondo all'Eurovision dietro l'olandese Duncan Laurence con *Arcade*). Escono *Persona* di Marracash e *Mentre nessuno guarda* di Mecna/album chiave del rap e indie italiano dell'anno.
-* **Altre uscite di rilievo:** *Norman Fucking Rockwell!* di Lana Del Rey, *IGOR* di Tyler, the Creator, *Untitled* dei Rammstein (dopo 10 anni di silenzio) e *We Are Not Your Kind* degli Slipknot.
-* **Scomparse:** Muoiono **Keith Flint** (4 marzo), frontman dei Prodigy, **Karl Lagerfeld** (19 febbraio, icona della moda) e, nel cinema italiano, **Nadia Toffa** (13 agosto, volto televisivo) e **Bruno Ganz** (16 febbraio, indimenticabile interprete di *Il cielo sopra Berlino* e *La caduta*).
-
-Un devastante **incendio colpisce la cattedrale di Notre-Dame** a Parigi.  
-Ero lì per lavoro il giorno dopo, in una delle rarissime trasferte all'estero.  
+Un devastante incendio distrugge il tetto della **cattedrale di Notre-Dame** a Parigi, risalente al XIII secolo, e fa crollare la guglia.  
+Ero a Parigi per lavoro in quei giorni, in una delle rarissime trasferte all'estero della mia vita.  
 
 In Cina emergono le **prime segnalazioni di COVID-19** a Wuhan, che per curiosità è anche un [marchio economico di piatti per batteria](https://grotro.com/product-category/wuhan/).
 
-Sul fronte scientifico la collaborazione internazionale **Event Horizon Telescope (EHT)** pubblica la **prima immagine diretta di un buco nero**, quello supermassiccio al centro della galassia M87.
+Milioni di studenti in piazza in tutto il mondo per scioperare per il clima, rappresentati da **Greta Thunberg** e dal suo celebre discorso *"How dare you!"* all'ONU.
 
-Nel campo dell'intelligenza artificiale OpenAI rilascia **GPT-2** (inizialmente frenandone la versione completa per timore di abusi nella generazione di testi), mentre nel mondo delle telecomunicazioni 
+Google annuncia il raggiungimento della cosiddetta **supremazia quantistica** con il processore Sycamore, dichiarando che ha completato in 200 secondi un calcolo specifico che al supercomputer classico più potente dell'epoca avrebbe richiesto migliaia di anni.  
+Il tema del _quantum computing_ è in forte sviluppo, e prima o poi cercherò di capirci qualcosa.
 
-Parte l'**avvio commerciale delle reti 5G**
+Vengono lanciate le **reti 5G**, anche in Italia con Vodafone e TIM per prime.  
+L'aspettativa più diffusa era sulla cruda banda passante, forse perché è il dato tecnico più _pop_ quando si parla di connettività; invece il vantaggio principale è sul fronte della latenza bassissima e del supporto a molti più dispositivi per cella.  
+Nella mia esperienza personale, fino a fine 2026 quando sono connesso in 5G non noto alcuna differenza rispetto a quando sono sotto 4G+.
 
-Google annuncia il raggiungimento della cosiddetta supremazia quantistica con il processore Sycamore.
+OpenAI rilascia **GPT-2**. Manca ancora qualche anno a ChatGPT, ma c'è fermento nel settore.
+
+
+# TODO: <--
+L'amministrazione Trump inserisce **Huawei nella blacklist commerciale USA**, bloccando l'accesso ai servizi Google (GMS) sui nuovi smartphone Android del colosso cinese, costretto a distribuire i successivi modelli con un OS e uno store proprietari.
+
+
+
+
+**Apple rompe con Intel? No, prepara il terreno – e chiude iTunes (giugno):** Con macOS Catalina, Apple annuncia la pensione definitiva di **iTunes**, smembrandolo in Musica, Podcast e TV. A maggio aveva già presentato il nuovo Mac Pro "grattugia" con il monitor Pro Display XDR (e lo stand venduto a parte a 1.000 dollari).
+
+**Microsoft abbraccia ancora di più Linux:** Annuncia **WSL 2** (Windows Subsystem for Linux) con un vero kernel Linux integrato in Windows 10 e presenta **Windows Terminal**, moderno, open source e a schede.
+
+**Fine di Google+ (2 aprile):** Viene ufficialmente spento il social network di Google per gli utenti consumer, finendo nel lungo elenco di *Killed by Google*.
+
+**Scoppia il fenomeno TikTok:** L'app cinese di ByteDance supera il miliardo e mezzo di download complessivi, diventando la piattaforma social più scaricata al mondo tra i giovanissimi e imponendo il formato dei video verticali brevi.
+
+**Oscar 2019 (24 febbraio):** *Green Book* vince come Miglior film.
+**Joker (ottobre):** Il film di Todd Phillips con Joaquin Phoenix vince il Leone d'Oro a Venezia e incassa oltre un miliardo di dollari pur essendo vietato ai minori negli USA (*R-rated*).
+**Parasite (maggio):** Il capolavoro di Bong Joon-ho vince la Palma d'Oro a Cannes; l'anno successivo farà la storia diventando il primo film non in lingua inglese a vincere l'Oscar come Miglior film.
+
+* **Billie Eilish e l'esplosione globale:** Con *When We All Fall Asleep, Where Do We Go?* (prodotto in cameretta col fratello Finneas) e il singolo *Bad Guy*, diventa il fenomeno pop dell'anno e la più giovane artista a fare incetta di Grammy (nell'edizione 2020).
+
+**Italia – Sanremo e hit:** Mahmood vince il Festival di Sanremo con *Soldi* (arrivando poi secondo all'Eurovision dietro l'olandese Duncan Laurence con *Arcade*).
+
+
 
 
 
