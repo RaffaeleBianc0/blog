@@ -74,7 +74,7 @@ L'unica eccezione all'AI sono alcune copertine di script o webapp che ho realizz
 
 Per apportare modifiche ai file "sorgente" di questo blog (cioè override del tema, partials, shortcodes, CSS/SCSS, JS, font, icone, file di configurazione, e tutto il resto), che vengono compilati da Hugo per ottenere queste pagine, ho usato _pesantemente_ le AI.  
 
-La cosa è iniziata come esperimento nel 2025 con risultati interessanti, ed è esplosa nel 2026 con risultati strabilianti, direi il 90% delle mie richieste soddisfatte alla prima iterazione, e letteralmente molte decine di ore di lavoro risparmiate per me.  
+La cosa è iniziata come esperimento nel 2025 con risultati interessanti, ed è esplosa nel 2026 con risultati strabilianti, direi il 90% delle mie richieste soddisfatte alla prima iterazione, e letteralmente _decine di ore_ di lavoro risparmiate per me.  
 
 La mia conoscenza rudimentale di HTML/CSS/JS, su cui in passato ho fatto molto editing manuale, ha reso i miei prompt abbastanza precisi e le mie aspettative molto aderenti al possibile risultato finale: questo sembra confermare che pilotare un LLM con un minimo di competenza di base sul tema possa offrire un grande beneficio senza perdersi in tentativi inutili e vicoli ciechi che necessitano di continui rollback.
 
