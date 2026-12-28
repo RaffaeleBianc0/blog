@@ -27,7 +27,7 @@ syndication:
 
 Sono incappato in [questo post su Reddit](https://www.reddit.com/r/ItaliaCareerAdvice/comments/1yksz5t/nuovo_gioco_fai_impazzire_lhr/), che mi sembra un'ottima idea.
 
-Se anche a te girano le scatole quando negli annunci di lavoro su LinkedIn non viene esplicitata la retribuzione prevista, che (chi l'avrebbe mai detto!) è quasi sempre il discrimine n°1 per valutare un cambio di lavoro, ma per oscuri motivi sembra una specie di tabù da trattare con imbarazzo alla fine del 2°, 3° o 4° colloquio facendo perdere ore preziose a tutti quanti, allora puoi dare una mano a costo zero.
+Se anche a te girano le scatole quando negli annunci di lavoro su LinkedIn non viene esplicitata la retribuzione prevista, che _(chi l'avrebbe mai detto!)_ è quasi sempre il discrimine n°1 per valutare un cambio di lavoro, ma per oscuri motivi sembra una specie di tabù da trattare con imbarazzo alla fine del 2°, 3° o 4° colloquio facendo perdere ore preziose a tutti quanti, allora puoi dare una mano a costo zero.
 
 Con questo script installato nel browser, **in 2 click segnali a LinkedIn l'annuncio non a norma**.  
 Pare che entro qualche ora LinkedIn lo cancelli, e chissà che al prossimo giro venga pubblicato con il dato mancante.

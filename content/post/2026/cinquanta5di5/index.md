@@ -1,8 +1,8 @@
 ---
 title: "Cinquanta (2017-2026)"
 description: "Cose successe durante i miei primi 50 anni (parte 5/5)"
-date: 2026-12-15
-lastmod: 2026-12-20
+date: 2026-12-28
+lastmod: 2026-12-28
 categories: 
   - "amarcord"
   - "tecnologia"
@@ -31,15 +31,26 @@ Quinto ed ultimo post della serie "Cinquanta", che ho iniziato a scrivere appena
 
 # 2017
 
-Ha inizio il **primo mandato di Donald Trump** alla presidenza degli Stati Uniti, caratterizzato fin da subito da una forte svolta protezionistica e dalla decisione di ritirare il Paese dall'Accordo di Parigi sul clima.
+In Spagna, **referendum sull'indipendenza della Catalogna**, che nulla a che fare ha con l'[antico brano di Elio e le Storie Tese](https://www.youtube.com/watch?v=3oqeOEqklnY).  
+Ha inizio il **primo mandato di Donald Trump** alla presidenza USA, e mostra subito di che pasta è fatto: svolta protezionistica, tensioni sulla NATO, annuncio del ritiro dall'Accordo di Parigi sul clima.  
+In Francia, il giovane **Emmanuel Macron** vince le presidenziali francesi battendo Marine Le Pen.
+Esplode il movimento **#MeToo**, in seguito alle inchieste sugli abusi sessuali del produttore cinematografico Harvey Weinstein.
+L'Italia non si qualifica ai Mondiali di calcio, per la prima volta dal 1958.
+Nintendo lancia **Switch**, che fonde con enorme successo console domestica e portatile.  
 
-In Europa la Spagna affronta una profonda crisi costituzionale in seguito al **referendum sull'indipendenza della Catalogna**, non riconosciuto da Madrid, mentre in Medio Oriente l'**attacco chimico a Khan Shaykhun** in Siria provoca una risposta missilistica statunitense e in Iraq si consuma la **sconfitta territoriale dell'ISIS** con la caduta di Mosul e Raqqa.
+**Despacito** diventa il tormentone planetario definitivo, polverizzando ogni record di visualizzazioni su YouTube, e confermando come la #musicademmerda per qualche strano motivo goda sempre di un apprezzamento ordini di grandezza superiore rispetto alla Musica.
 
-Sul piano tecnologico e scientifico un gruppo di ricercatori di Google pubblica il paper **"Attention Is All You Need"**, introducendo l'architettura **Transformer**: è la vera pietra fondativa su cui nasceranno praticamente tutti i moderni modelli linguistici e di intelligenza artificiale generativa.
+Apple presenta **iPhone X**, il modello del decennale: sparisce il tasto Home in favore delle gestures, lo schermo è un bell'OLED senza cornici ma con l'imbarazzante notch e, per la prima volta, il prezzo di listino supera i mille euro. E anche stavolta hanno ragione loro: gente che spende mille euro per fare quello che può fare con 250 ce n'è un botto.
 
-Nello stesso anno Nintendo lancia **Switch**, che fonde con enorme successo console domestica e portatile, **Bitcoin** raggiunge il **picco del suo primo grande boom** mediatico sfiorando i ventimila dollari, ed esplode a livello planetario l'attacco ransomware **WannaCry** sfruttando una vulnerabilità di Windows.
+**Bitcoin** raggiunge il picco del suo primo grande boom mediatico, sfiorando i ventimila dollari.  
+Ha raggiunto i 100k nel periodo in cui mi sono detto "proviamo a comprarne 100€ giusto per vedere come funziona il meccanismo", e da lì ha perso circa metà del suo valore. Bell'acquisto!
 
-# 2018
+Esplode a livello planetario l'attacco ransomware **WannaCry**, che sfrutta una vulnerabilità di Windows. In poche ore paralizza centinaia di migliaia di computer in oltre 150 paesi, mandando in tilt ospedali, ferrovie, aziende e amministrazioni pubbliche: tutti i dati cifrati, e schermata rossa con richiesta di pagare 300 dollari in Bitcoin per ottenere la chiave di decifratura, e appena si pagava usciva una nuova richiesta di 600 dollari aggiuntivi. E intanto il software stava attaccando tutti gli altri PC in rete vulnerabili.  
+E ci sono ancora quelli che "ho disabilitato gli aggiornamenti di Windows perché sennò si appesantisce". Eh certo che si appesantisce, benvenuto nella realtà, se vuoi stare online allora devi aggiornare costantemente i software, e di conseguenza ogni tanto anche l'hardware per supportare i calcoli extra per erogare questa sicurezza incrementale, è la condanna della tecnologia moderna e contemporaneamente il motore fondamentale che dà da mangiare a noi che ci lavoriamo.
+
+
+
+# TODO: # 2018
 
 A Singapore si tiene lo storico **incontro tra Donald Trump e Kim Jong-un**, primo vertice diretto tra un presidente statunitense in carica e un leader della Corea del Nord, mentre in Corea del Sud si disputano i **Giochi olimpici invernali di Pyeongchang**.
 
