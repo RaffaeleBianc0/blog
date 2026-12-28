@@ -54,8 +54,8 @@ Quindi **tutto il testo che leggi qui è stato scritto rigorosamente da me**, _1
 
 ## Check finale: 50% AI
 
-Quando ho concluso un testo, copio-e-incollo tutto dentro una AI, e termino il prompt chiedendo: "è tutto corretto?".  
-Se dalla risposta emerge qualcosa su cui lavorare, procedo, seguendo sempre lo stesso iter della fase "Preparazione" di cui scrivevo sopra perché voglio sempre convergere verso un contenuto che sia mio, ma privo di errori, che il web è già farcito di disinformazione e non voglio contribuire a rovinarlo ulteriormente.
+Quando ho concluso un testo, spesso copio-e-incollo tutto dentro una AI, e termino il prompt chiedendo: "è tutto corretto?".  
+Se dalla risposta emerge qualcosa su cui lavorare, allora procedo seguendo sempre lo stesso iter della fase "Preparazione" di cui scrivevo sopra perché voglio sempre convergere verso un contenuto che sia mio, ma privo di errori, che il web è già farcito di disinformazione e non voglio contribuire a rovinarlo ulteriormente.
 
 
 
@@ -65,9 +65,9 @@ In questo blog, fatto soprattutto di testo, le copertine degli articoli sono sol
 E non sono mai state farina del mio sacco nemmeno prima delle AI, quando andavo a rubacchiare immagini online.  
 
 Oggi preferisco generarle da zero incollando nel prompt l'intero post, dopo averlo scritto tutto o almeno abbozzato.  
-Quando vedo le immagini AI-generated in generale mi sembrano un po' tutte uguali, spesso le riconosci a prima vista, e non è che mi piaccia questa cosa; ma come sfondo sotto al titolo generato in 30 secondi, mi va benissimo ottenere una immagine pertinente e tutto sommato gradevole.  
+Quando vedo le immagini AI-generated in generale mi sembrano un po' tutte uguali, spesso le riconosci a prima vista, e non è che mi piaccia questa cosa; ma come sfondo sotto al titolo generato in 30 secondi, mi va benissimo ottenere una immagine pertinente e che regali un po' di colore alla pagina.  
 
-L'unica eccezione sono alcune copertine di script o webapp che ho realizzato, e che mi piace catturare in GIF animate con [ShareX]({{< ref "software-free-uso-business#sharex" >}}), così ottengo una copertina animata che dà un po' di movimento al blog.
+L'unica eccezione all'AI sono alcune copertine di script o webapp che ho realizzato, e che mi piace catturare in GIF animate con [ShareX]({{< ref "software-free-uso-business#sharex" >}}), così ottengo una copertina animata che dà un po' di movimento al blog.
 
 
 ## Struttura/presentazione: 90% AI
@@ -84,7 +84,7 @@ La mia conoscenza rudimentale di HTML/CSS/JS, su cui in passato ho fatto molto e
 
 Mentre scrivo (fine 2026) non ho ancora acquistato un piano a pagamento: tutti i nomi che faccio di seguito quindi si riferiscono al rispettivo piano free.  
 
-Spesso raggiungo il limite di utilizzo e sono costretto a fermarmi fino al successivo ripristino dei token free, ma non avendo scadenze da rispettare non ho alcun problema ad aspettare qualche giorno/settimana prima di proseguire; e durante questa attesa preparo i prossimi prompt in una nota di Google Keep.
+Spesso raggiungo il limite di utilizzo e sono costretto a fermarmi fino al successivo ripristino dei token free, ma non avendo scadenze da rispettare non ho alcun problema ad aspettare qualche giorno/settimana prima di proseguire; e durante questa attesa preparo e affino i prossimi prompt in una nota di Google Keep.
 
 **GitHub Copilot** integrato in VS Code: di gran lunga lo strumento AI che ho usato di più per tutta la parte di **struttura**, perché ad ogni richiesta analizza la cartella sorgente Hugo, interviene autonomamente su più file, e quando serve si fa da solo i test aprendo un browser dentro a VS Code e simulando vari layout e i click dell'utente... portentoso!  
 Ha pure un limite di utilizzo piuttosto generoso e con reset a inizio mese, a differenza di altri LLM che hanno slot di utilizzo free molto più ridotti ma con reset dopo qualche ora.
