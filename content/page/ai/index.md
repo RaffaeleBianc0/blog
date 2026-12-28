@@ -30,7 +30,7 @@ Sull'utilizzo delle AI per la creazione di contenuti, in alcune discussioni semb
 
 Esiste addirittura un protocollo ([human.json](https://codeberg.org/robida/human.json)) per dichiarare formalmente l'umanità dell'autore di contenuti, e per garantire quella di altri siti di cui ci si fida, creando un network virtuoso di fiducia. L'idea mi sembra interessante.
 
-Per quanto mi riguarda, cerco come sempre di essere molto pragmatico: il luddismo è poetico ma poco praticabile, mentre l'efficacia degli strumenti AI (opportunamente governati) è oggettivamente strabiliante, quindi li uso in base a quello che devo farci - una valutazione considera il tipo di contenuto da generare, il suo significato per me, il costo, e il tempo risparmiato.
+Per quanto mi riguarda, cerco come sempre di essere molto pragmatico: il luddismo è poetico ma poco praticabile, mentre l'efficacia degli strumenti AI (opportunamente governati) è oggettivamente strabiliante, quindi li uso in base a quello che devo farci - una valutazione che considera il tipo di contenuto da generare, il suo significato/importanza, e il tempo risparmiato.
 
 
 
