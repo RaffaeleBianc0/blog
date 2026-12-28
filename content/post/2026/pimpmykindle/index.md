@@ -11,7 +11,7 @@ draft: false
 
 # TL;DR
 Ho installato KOReader nel mio vecchio Kindle, ed è una bomba.  
-Ti racconto come perché e come si installa, quali plugin sto usando, come gestisco libri e metadati anche sul PC.
+Ti racconto perché e come si installa, quali plugin sto usando, come gestisco libri e metadati anche sul PC.
 
 
 
