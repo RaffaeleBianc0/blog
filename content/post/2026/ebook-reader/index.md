@@ -67,8 +67,8 @@ Gli svantaggi principali degli e-ink sono:
   - Gli ebook reader Android più recenti includono modalità di refresh che consentono la visualizzazione anche dei video, certo non al livello di un LCD, ma sufficiente per poterlo guardare senza pretese di qualità.
 - **Ghosting**: dopo alcuni cambi di pagina o scroll, resta come una "scia" di quanto c'era prima sul display. C'è sempre un comando che rinfresca l'intera pagina e fa sparire questo noioso effetto, ma comunque è sempre presente e tende ad accumularsi fino al refresh successivo sui contenuti sottoposti a scrolling e animazioni in genere.
 
-C'è un aspetto comportamentale secondo me fondamentale per pesare questi limiti degli e-ink: scrolling animazioni e video sono gli ingredienti di base dei social e di tutto ciò che fa leva sul [_dopamine loop_](https://en.wikipedia.org/wiki/Compulsion_loop), cose che rubano tempo prezioso alla lettura.  
-In quest'ottica, il fatto che scrollare un feed social sia "poco gradevole" lo vedo come un _pregio_, perché mi tiene distante dall'utilizzarli.
+C'è un aspetto comportamentale secondo me fondamentale per pesare questi limiti degli e-ink: scrolling animazioni e video sono ingredienti di base dei social e di tutto ciò che fa leva sul [_dopamine loop_](https://en.wikipedia.org/wiki/Compulsion_loop), cose che rubano tempo prezioso alla lettura.  
+In quest'ottica, il fatto che scrollare un feed social sia "poco gradevole" è un _pregio_, perché mi tiene distante dall'utilizzarli.
 
 
 
@@ -97,13 +97,15 @@ Per questi motivi:
 ## 2. Dimensione: 6" o 7"?
 E' solo una **questione di gusti**: vai in un Mediaworld/Unieuro/simile, prova a impugnare esemplari di queste due dimensioni, e leggi qualche riga su ciascuno, così ti rendi conto di persona.
 
-Per il mio caso d'uso (lettura di libri), la dimensione del display che cerco è quella "da libro tascabile", quindi 6" o 7".  
+Per la lettura di libri, la dimensione del display che cerco è quella "da libro tascabile", quindi 6" o 7".  
 Niente cose piccole come uno smartphone o ancora più piccole, che mentre scrivo sono diventate molto trendy, e niente formati grandi che diventano costosi e ingombranti per il mio scopo di **leggere libri**.
 
-I 6" sono compatti, ottimi per trasportarli, e si leggono senza problemi. Fino a qualche anno fa, c'erano praticamente solo i 6".  
+I 6" sono compatti, ottimi per trasportarli, e si leggono senza problemi. Fino a qualche anno fa c'erano praticamente solo i 6", credo sia ancora il formato più diffuso.  
 I 7" oltre alla dimensione un po' più grande spesso hanno qualche feature aggiuntiva, ad esempio i tasti fisici per voltare pagina, oppure il pennino per scrivere ed evidenziare.
 
-Le misure più grandi, come 8" 10" 13", sono quasi sempre pensate per chi ha bisogno di prendere appunti, e hanno costi più alti (300€ - 800€ indicativamente), guarda le proposte di Onyx, reMarkable, Viwoods per esempio - ma è un caso d'uso che al momento non mi interessa, io voglio solo leggere libri.
+Le misure più grandi, come 8" 10" 13", sono quasi sempre pensate per chi ha bisogno di prendere appunti, e hanno costi più alti (300€ - 800€ indicativamente).  
+Guarda le proposte di Onyx, reMarkable, Viwoods per esempio.  
+Ma è un caso d'uso che al momento non mi interessa, io voglio solo leggere libri.
 
 
 
@@ -111,11 +113,11 @@ Le misure più grandi, come 8" 10" 13", sono quasi sempre pensate per chi ha bis
 Non è affatto scontato preferire le varianti a colori.  
 
 Per un e-ink a colori, la tecnologia attuale più diffusa si chiama "[Kaleido 3](https://www.eink.com/brand/detail/Kaleido3)".  
-Per rendere i colori, sfrutta uno strato aggiuntivo sovrapposto allo strato del nero, e questo strato aggiuntivo si vede anche quando viene lasciato "trasparente", cioè quando non ci sono colori da mostrare.  
+Per rendere i colori, sfrutta uno strato aggiuntivo _sovrapposto_ allo strato dedicato al nero, e questo strato aggiuntivo si vede anche quando viene lasciato "trasparente", cioè quando non ci sono colori da mostrare.  
 Conseguenze:
 - **sfondo grigio chiaro**, mai bianco;
 - **testo leggermente sfocato**, anche quello nero su sfondo bianco;
-- devi alzare l'illuminazione integrata per vedere lo sfondo chiaro, e quindi **consumi più batteria** mediamente.
+- devi alzare l'illuminazione integrata per schiarire lo sfondo, e quindi **consumi più batteria** mediamente.
 
 Per un e-ink B/N, la tecnologia attuale migliore disponibile si chiama "[Carta 1300](https://goodereader.com/blog/electronic-readers/everything-you-need-to-know-about-e-ink-carta-1300/)".  
 I display e-ink B/N sono ben contrastati, lo sfondo bianco è più chiaro, e il testo è più nitido: è **la perfezione per le normali pagine di testo**.
@@ -142,6 +144,8 @@ I marchi che credo siano i più interessanti oggi (2026) per il mio scopo sono q
 **Con Android:**
 - **Onyx** Boox serie Go (ottimo compromesso)
 - **BigMe** B6 e B7 (più costosi, hardware più avanzato)
+
+Il motivo per cui cito KOReader come cardine della scelta spero emerga dal mio post "Pimp my Kindle".
 
 
 
