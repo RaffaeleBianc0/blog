@@ -2,7 +2,7 @@
 title: "/podroll"
 description: "I podcast che seguo"
 date: 2026-12-08
-lastmod: 2026-12-08
+lastmod: 2026-12-29
 slug: "podroll"
 image: "images/cover-podroll.jpeg"
 comments: true
@@ -46,5 +46,4 @@ draft: false
 - Now What? — [Feed](https://feeds.megaphone.fm/MCR6971806545) — [Pagina](https://feeds.megaphone.fm/)
 - Stuff You Should Know — [Feed](https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/a91018a4-ea4f-4130-bf55-ae270180c327/44710ecc-10bb-48d1-93c7-ae270180c33e/podcast.rss) — [Pagina](https://www.iheart.com/podcast/105-stuff-you-should-know-26940277/)
 - TED Talks Daily — [Feed](https://open.firstory.me/rss/user/cjzdxzf7vbzvj075872kanoib) — [Pagina](https://open.firstory.fm/user/cjzdxzf7vbzvj075872kanoib)
-- TELEDIPENDENTE - In Fase Di Guarigione — [Feed](https://www.spreaker.com/show/6744971/episodes/feed) — [Pagina](https://www.spreaker.com/podcast/teledipendente-in-fase-di-guarigione--6744971)
 - The Bull Playbook — [Feed](https://feeds.megaphone.fm/CSRL9950876708) — [Pagina](https://feeds.megaphone.fm/)
