@@ -1,8 +1,8 @@
 ---
 title: "Cinquanta (2017-2026)"
 description: "Cose successe durante i miei primi 50 anni (parte 5/5)"
-date: 2026-12-28
-lastmod: 2026-12-28
+date: 2026-12-29
+lastmod: 2026-12-29
 categories: 
   - "amarcord"
   - "tecnologia"
@@ -31,16 +31,17 @@ Quinto ed ultimo post della serie "Cinquanta", che ho iniziato a scrivere appena
 
 # 2017
 
-In Spagna, **referendum sull'indipendenza della Catalogna**, che nulla a che fare ha con l'[antico brano di Elio e le Storie Tese](https://www.youtube.com/watch?v=3oqeOEqklnY).  
+In Spagna c'è il referendum sull'**indipendenza della Catalogna**, che nulla a che fare ha con l'[antico brano di Elio e le Storie Tese](https://www.youtube.com/watch?v=3oqeOEqklnY).  
 Ha inizio il **primo mandato di Donald Trump** alla presidenza USA, e mostra subito di che pasta è fatto: svolta protezionistica, tensioni sulla NATO, annuncio del ritiro dall'Accordo di Parigi sul clima.  
-In Francia, il giovane **Emmanuel Macron** vince le presidenziali francesi battendo Marine Le Pen.
-Esplode il movimento **#MeToo**, in seguito alle inchieste sugli abusi sessuali del produttore cinematografico Harvey Weinstein.
-L'Italia non si qualifica ai Mondiali di calcio, per la prima volta dal 1958.
+In Francia, il giovane **Emmanuel Macron** vince le presidenziali francesi battendo Marine Le Pen.  
+Esplode il movimento **#MeToo**, in seguito alle inchieste sugli abusi sessuali del produttore cinematografico Harvey Weinstein.  
+L'Italia non si qualifica ai Mondiali di calcio, per la prima volta dal 1958.  
 Nintendo lancia **Switch**, che fonde con enorme successo console domestica e portatile.  
 
-**Despacito** diventa il tormentone planetario definitivo, polverizzando ogni record di visualizzazioni su YouTube, e confermando come la #musicademmerda per qualche strano motivo goda sempre di un apprezzamento ordini di grandezza superiore rispetto alla Musica.
+**Despacito** diventa il tormentone planetario definitivo, polverizzando ogni record di visualizzazioni su YouTube, e confermando come la musicademmèrda per qualche strano motivo goda sempre di un apprezzamento ordini di grandezza superiore rispetto alla Musica.
 
-Apple presenta **iPhone X**, il modello del decennale: sparisce il tasto Home in favore delle gestures, lo schermo è un bell'OLED senza cornici ma con l'ingombrante notch e, per la prima volta, il prezzo di listino supera i mille euro. E anche stavolta hanno ragione loro: gente che decide di spendere 1000€ per fare quello che può fare con 250 ce n'è un botto, ma siamo in un mondo libero e chi mi credo di essere per giudicare il comportamento altrui.  
+Apple presenta **iPhone X**, il modello del decennale: sparisce il tasto Home in favore delle gestures, lo schermo è un bell'OLED senza cornici ma con l'ingombrante notch e, per la prima volta, il prezzo di listino supera i mille euro.  
+E anche stavolta hanno ragione loro: gente che decide di spendere 1000€ per fare quello che può fare con 250 ce n'è un botto, ma siamo in un mondo libero e chi mi credo di essere per giudicare il comportamento altrui.  
 
 **Bitcoin** raggiunge il picco del suo primo grande boom mediatico, sfiorando i ventimila dollari.  
 Ha raggiunto i 100k nel periodo in cui mi sono detto "proviamo a comprarne 100€ giusto per vedere come funziona il meccanismo", e da lì ha perso circa metà del suo valore. Bell'acquisto!
@@ -84,43 +85,33 @@ In Cina emergono le **prime segnalazioni di COVID-19** a Wuhan, che per curiosit
 
 Milioni di studenti in piazza in tutto il mondo per scioperare per il clima, rappresentati da **Greta Thunberg** e dal suo celebre discorso *"How dare you!"* all'ONU.
 
-Google annuncia il raggiungimento della cosiddetta **supremazia quantistica** con il processore Sycamore, dichiarando che ha completato in 200 secondi un calcolo specifico che al supercomputer classico più potente dell'epoca avrebbe richiesto migliaia di anni.  
+*Green Book* vince l'**Oscar** come Miglior film. Visto e piaciuto, ma non tanto quanto *Joker* che vince il Leone d'Oro a Venezia e incassa oltre un miliardo di dollari pur essendo vietato ai minori negli USA. *Parasite* vince la Palma d'Oro a Cannes e l'anno successivo l'Oscar come Miglior film, ma devo ancora vederlo.  
+
+**Billie Eilish** fa un album col computer in cameretta con suo fratello e diventa il fenomeno pop dell'anno.  
+Invece a Sanremo vince *Soldi* di **Mahmood**, arrivando poi secondo all'Eurovision, sul podio della mia personale classifica di musicademmèrda, e confermando così che lo scollamento tra i miei gusti e quelli del resto del mondo è ormai irrecuperabile.
+
+Google annuncia il raggiungimento della cosiddetta **supremazia quantistica** con il processore Sycamore, dichiarando che ha completato in 200 secondi un calcolo specifico che al supercomputer più potente dell'epoca avrebbe richiesto migliaia di anni.  
 Il tema del _quantum computing_ è in forte sviluppo, e prima o poi cercherò di capirci qualcosa.
 
-Vengono lanciate le **reti 5G**, anche in Italia con Vodafone e TIM per prime.  
-L'aspettativa più diffusa era sulla cruda banda passante, forse perché è il dato tecnico più _pop_ quando si parla di connettività; invece il vantaggio principale è sul fronte della latenza bassissima e del supporto a molti più dispositivi per cella.  
-Nella mia esperienza personale, fino a fine 2026 quando sono connesso in 5G non noto alcuna differenza rispetto a quando sono sotto 4G+.
+Vengono lanciate le **reti 5G** anche in Italia con Vodafone e TIM per prime.  
+L'aspettativa più diffusa era che ce lo iniettassero coi vaccini AH NO SCUSA questo era un altro discorso LOL - dicevo, l'aspettativa era sulla cruda banda passante, forse perché è il dato tecnico più _pop_ quando si parla di connettività; invece il vantaggio principale è sul fronte della latenza bassissima e del supporto a molti più dispositivi per cella.  
+Nella mia esperienza quando sono connesso in 5G non noto differenze rispetto a quando sono sotto 4G+ per il momento.
+
+L'amministrazione Trump inserisce **Huawei nella blacklist commerciale USA**, bloccando l'accesso ai servizi Google sui nuovi smartphone Android del colosso cinese, che è quindi costretto a distribuire i successivi modelli con un OS e uno store proprietari.  
+Questo evento mi ha fatto escludere il marchio Huawei dal mio paniere di potenziali candidati quando ho dovuto cambiare telefono, a prescindere dall'hardware o dal rapporto prestazioni/prezzo, il che mi fa riflettere su quanto sia il software che governa le nostre scelte tecnologiche, su quanto importante sia l'ecosistema che ci affianca costantemente nella gestione dei nostri dati, su quanto potente sia il lock-in che rende difficile abbandonare quell'ecosistema anche volendo, e più in generale sul concetto stesso di "libertà di scelta".
 
 OpenAI rilascia **GPT-2**. Manca ancora qualche anno a ChatGPT, ma c'è fermento nel settore.
 
+Microsoft annuncia **WSL 2** (Windows Subsystem for Linux), un vero kernel Linux integrato in Windows 10, e presenta **Windows Terminal**, moderno, open source e a schede.  
+Notizie sugose per un fan della CLI come il sottoscritto! Uso il terminale più volte al giorno, e qualche anno dopo avrei approfondito l'argomento ottenendo la _mia_ configurazione, ne scrivo [qui]({{< ref "rubmycli.md" >}}).
+
+Scoppia il fenomeno **TikTok**: l'app cinese supera il miliardo e mezzo di download complessivi, diventando la piattaforma social più scaricata al mondo tra i giovanissimi e imponendo il formato dei video verticali brevi.  
+Nella mia personale classifica dei social peggiori, TikTok è secondo solo a LinkedIn: almeno in TikTok il disagio mi sembra sincero, spiattellato davanti a tutti, senza ipocrisia.
+
+
 
 # TODO: <--
-L'amministrazione Trump inserisce **Huawei nella blacklist commerciale USA**, bloccando l'accesso ai servizi Google (GMS) sui nuovi smartphone Android del colosso cinese, costretto a distribuire i successivi modelli con un OS e uno store proprietari.
-
-
-
-
-**Apple rompe con Intel? No, prepara il terreno – e chiude iTunes (giugno):** Con macOS Catalina, Apple annuncia la pensione definitiva di **iTunes**, smembrandolo in Musica, Podcast e TV. A maggio aveva già presentato il nuovo Mac Pro "grattugia" con il monitor Pro Display XDR (e lo stand venduto a parte a 1.000 dollari).
-
-**Microsoft abbraccia ancora di più Linux:** Annuncia **WSL 2** (Windows Subsystem for Linux) con un vero kernel Linux integrato in Windows 10 e presenta **Windows Terminal**, moderno, open source e a schede.
-
-**Fine di Google+ (2 aprile):** Viene ufficialmente spento il social network di Google per gli utenti consumer, finendo nel lungo elenco di *Killed by Google*.
-
-**Scoppia il fenomeno TikTok:** L'app cinese di ByteDance supera il miliardo e mezzo di download complessivi, diventando la piattaforma social più scaricata al mondo tra i giovanissimi e imponendo il formato dei video verticali brevi.
-
-**Oscar 2019 (24 febbraio):** *Green Book* vince come Miglior film.
-**Joker (ottobre):** Il film di Todd Phillips con Joaquin Phoenix vince il Leone d'Oro a Venezia e incassa oltre un miliardo di dollari pur essendo vietato ai minori negli USA (*R-rated*).
-**Parasite (maggio):** Il capolavoro di Bong Joon-ho vince la Palma d'Oro a Cannes; l'anno successivo farà la storia diventando il primo film non in lingua inglese a vincere l'Oscar come Miglior film.
-
-* **Billie Eilish e l'esplosione globale:** Con *When We All Fall Asleep, Where Do We Go?* (prodotto in cameretta col fratello Finneas) e il singolo *Bad Guy*, diventa il fenomeno pop dell'anno e la più giovane artista a fare incetta di Grammy (nell'edizione 2020).
-
-**Italia – Sanremo e hit:** Mahmood vince il Festival di Sanremo con *Soldi* (arrivando poi secondo all'Eurovision dietro l'olandese Duncan Laurence con *Arcade*).
-
-
-
-
-
-# 2020
+# 2020, COVID
 
 La **pandemia di COVID-19** paralizza il pianeta imponendo lockdown, chiusura delle frontiere, lavoro da remoto e una pressione senza precedenti sui sistemi sanitari ed economici mondiali, accelerando allo stesso tempo lo sviluppo di vaccini a mRNA in tempi record.
 
@@ -140,15 +131,19 @@ Sul fronte software Microsoft lancia **Windows 11** introducendo requisiti hardw
 
 Nello stesso anno in Italia si insedia il governo guidato da Mario Draghi, Facebook cambia nome in **Meta** puntando sul metaverso e l'industria globale affronta una pesante crisi nella fornitura dei semiconduttori.
 
-# 2022
+# 2022, ChatGPT
 
 L'**invasione russa dell'Ucraina** riporta una guerra convenzionale su larga scala nel cuore dell'Europa, provocando sanzioni economiche, una crisi energetica continentale e il riassetto degli equilibri della NATO.
 
-Nel Regno Unito la **morte di Elisabetta II** chiude un regno durato settant'anni, in Qatar si disputano per la prima volta in inverno i **Mondiali di calcio**, e la popolazione mondiale raggiunge convenzionalmente gli **otto miliardi di abitanti**.
+Nel Regno Unito la **morte di Elisabetta II** chiude un regno durato settant'anni, in Qatar si disputano per la prima volta in inverno i **Mondiali di calcio**, e 
+
+la popolazione mondiale raggiunge convenzionalmente gli **otto miliardi di abitanti**.
 
 In ambito scientifico vengono diffuse le spettacolari **prime immagini del telescopio James Webb**, capaci di mostrare galassie remote risalenti agli albori dell'universo con un dettaglio mai visto prima.
 
-Sul piano tecnologico è l'anno della definitiva esplosione popolare dell'intelligenza artificiale generativa: Stability AI rilascia **Stable Diffusion** in versione open source per la creazione di immagini e OpenAI lancia **ChatGPT**, che in poche settimane diventa l'applicazione a più rapida crescita della storia portando i modelli linguistici alla portata di chiunque.
+Sul piano tecnologico è l'anno della definitiva esplosione popolare dell'intelligenza artificiale generativa: Stability AI rilascia **Stable Diffusion** in versione open source per la creazione di immagini e 
+
+OpenAI lancia **ChatGPT**, che in poche settimane diventa l'applicazione a più rapida crescita della storia portando i modelli linguistici alla portata di chiunque.
 
 Nello stesso anno Elon Musk acquisisce **Twitter**, il crollo della piattaforma FTX travolge il mercato delle criptovalute e in Italia si insedia il governo guidato da Giorgia Meloni.
 
@@ -175,8 +170,6 @@ Sul fronte hardware **NVIDIA** svela l'architettura **Blackwell**, rafforzando u
 # 2025
 
 Con il giuramento di inizio anno inizia ufficialmente il **secondo mandato di Donald Trump**, mentre a Roma la Chiesa cattolica celebra il **Giubileo ordinario** e, dopo la scomparsa di Papa Francesco, il conclave porta all'**elezione di Papa Leone XIV** (Robert Francis Prevost, primo pontefice nato negli Stati Uniti).
-
-In Giappone si svolge l'**Expo di Osaka**, incentrata su sostenibilità, società future e innovazione tecnologica.
 
 Nel panorama dell'intelligenza artificiale si affermano su scala di massa i **modelli di ragionamento** (*reasoning*), sia proprietari sia *open-weight*, capaci di strutturare passaggi logici intermedi complessi prima di rispondere a problemi di matematica, codice e analisi tecnica.
 
