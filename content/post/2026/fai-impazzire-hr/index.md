@@ -2,7 +2,7 @@
 title: "Fai impazzire HR"
 description: "Segnala con un click a LinkedIn gli annunci che non menzionano la RAL"
 date: 2026-12-27
-lastmod: 2026-12-27
+lastmod: 2026-12-29
 slug: "fai-impazzire-hr"
 image: "images/cover-fai-impazzire-hr.jpeg"
 categories: 
@@ -25,14 +25,13 @@ syndication:
 
 
 
-Sono incappato in [questo post su Reddit](https://www.reddit.com/r/ItaliaCareerAdvice/comments/1yksz5t/nuovo_gioco_fai_impazzire_lhr/), che racconta un progettino interessante.
+Anche a te girano le scatole quando negli annunci di lavoro su LinkedIn non viene esplicitata la retribuzione prevista, che _(chi l'avrebbe mai detto!)_ è quasi sempre il discrimine n°1 per valutare un cambio di lavoro, ma per oscuri motivi sembra una specie di tabù da trattare con imbarazzo alla fine del 2°, 3° o 4° colloquio facendo perdere ore preziose a tutti quanti?  
 
-Se anche a te girano le scatole quando negli annunci di lavoro su LinkedIn non viene esplicitata la retribuzione prevista, che _(chi l'avrebbe mai detto!)_ è quasi sempre il discrimine n°1 per valutare un cambio di lavoro, ma per oscuri motivi sembra una specie di tabù da trattare con imbarazzo alla fine del 2°, 3° o 4° colloquio facendo perdere ore preziose a tutti quanti, allora puoi dare una mano a costo zero.
+Puoi dare una mano a costo zero: esiste uno script, che si installa in pochi click in Chrome/Firefox su PC, e che aggiunge un pulsantino negli annunci LinkedIn.  
+Quando sei su un annuncio con RAL non esplicitata (o esplicitata in modo furbetto, tipo "da 30.000€ a 80.000€"), **con 2 click segnali a LinkedIn l'annuncio non a norma**.  
+Pare che entro qualche ora LinkedIn verifichi e cancelli l'annuncio.  
+Penso che all'autore dell'annuncio arrivi una notifica.  
+Penso che ne sarà infastidito.  
+E confido che la nuova versione dell'annuncio conterrà l'informazione dovuta.
 
-Con questo script installato nel browser, **in 2 click segnali a LinkedIn l'annuncio non a norma**.  
-Pare che entro qualche ora LinkedIn lo cancelli, e chissà che al prossimo giro venga pubblicato con il dato mancante.
-
-Leggi il post su Reddit, è spiegato bene.
-
-Se può essere utile, questo è il link al repository GitHub, anche qui è tutto spiegato ma con qualche screenshot in meno e qualche tecnicismo in più:  
-https://github.com/raizer88/fai-impazzire-hr
+Trovi tutto spiegato bene in [questo post su Reddit](https://www.reddit.com/r/ItaliaCareerAdvice/comments/1yksz5t/nuovo_gioco_fai_impazzire_lhr/).
