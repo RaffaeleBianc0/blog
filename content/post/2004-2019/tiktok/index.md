@@ -2,11 +2,12 @@
 title: "Ho provato TikTok"
 description: "Qualcuno mi spiega perché dovrei usarlo?"
 date: 2019-12-21
+lastmod: 2019-12-21
 categories:
   - "fbstidio"
   - "tecnologia"
 slug: "tiktok"
-# image: 'images/cover-{{ .File.ContentBaseName }}.webp'
+# image: 'images/zzz.webp'
 comments: true
 readingTime: true
 toc: true
