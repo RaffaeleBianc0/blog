@@ -1,0 +1,8 @@
+{{- $pages := slice -}}
+{{- $format := lower .format -}}
+{{- range .pages -}}
+    {{- if or (not (isset .Params "outputs")) (in (apply .Params.outputs "lower" ".") $format) -}}
+        {{- $pages = $pages | append . -}}
+    {{- end -}}
+{{- end -}}
+{{- return $pages -}}

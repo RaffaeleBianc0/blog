@@ -12,7 +12,8 @@ readingTime: true
 toc: true
 # syndication:
 #   - "https://www.facebook.com/raffaelebianco/posts/?"
-syndicate: false
+outputs:
+  - HTML
 draft: true
 ---
 

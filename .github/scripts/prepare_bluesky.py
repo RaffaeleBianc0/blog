@@ -5,7 +5,8 @@ import shutil
 import sys
 from html.parser import HTMLParser
 from urllib.parse import unquote, urlparse
-import xml.etree.ElementTree as ET
+
+from syndication_text import format_post
 
 
 class PostMetadata(HTMLParser):
@@ -15,16 +16,13 @@ class PostMetadata(HTMLParser):
         self.image = ""
         self.categories = []
         self.description = ""
-        self.syndicate = True
         self.reading_category = False
         self.category = []
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         # Copertina locale pubblicata da Hugo.
-        if tag.lower() == "meta" and attrs.get("name", "").lower() == "syndicate":
-            self.syndicate = attrs.get("content", "").strip().lower() != "false"
-        elif tag.lower() == "meta" and attrs.get("property", "").lower() == "og:image":
+        if tag.lower() == "meta" and attrs.get("property", "").lower() == "og:image":
             self.image = attrs.get("content", "").strip()
         elif tag.lower() == "meta" and (
             attrs.get("name", "").lower() == "description"
@@ -67,18 +65,16 @@ def local_file(url, page=False):
 def prepare(sent_file):
     """Costruisce sia i dati JSON della matrice sia i file di copertina da trasferire."""
     sent = set(Path(sent_file).read_text(encoding="utf-8").splitlines())
-    # Il feed è ordinato dal più recente: reversed produce l'ordine precedente/cronologico.
-    items = reversed(ET.parse("public/index.xml").findall(".//item"))
+    # L'indice è ordinato dal più recente; reversed produce l'ordine cronologico.
+    items = reversed(json.loads(Path("public/bluesky.json").read_text(encoding="utf-8")))
     posts = []
     for item in items:
-        url = (item.findtext("link") or "").strip()
-        title = (item.findtext("title") or "").strip()
+        url = item["url"].strip()
+        title = item["title"].strip()
         if not url or url in sent:
             continue
         metadata = PostMetadata()
         metadata.feed(local_file(url, page=True).read_text(encoding="utf-8"))
-        if not metadata.syndicate:
-            continue
         if not metadata.image or not metadata.description or not metadata.categories:
             raise RuntimeError(f"Copertina, descrizione o categorie non trovate per {url}")
         image = local_file(metadata.image)
@@ -89,7 +85,7 @@ def prepare(sent_file):
         Path("bluesky-covers").mkdir(exist_ok=True)
         shutil.copyfile(image, Path("bluesky-covers") / cover)
         posts.append({"url": url, "title": title,
-                      "text": f"{title}:\n{metadata.description}\n{url}",
+                      "text": format_post(title, metadata.description, url, "bluesky"),
                       "tags": ",".join(metadata.categories), "image": cover})
     # Limite espresso da GitHub Actions per una singola matrice.
     if len(posts) > 256:

@@ -2,7 +2,7 @@
 title: "/ai"
 description: "Utilizzo delle AI in questo sito"
 date: 2026-12-04
-lastmod: 2026-12-17
+lastmod: 2026-12-30
 slug: "ai"
 image: "images/cover-ai.jpg"
 comments: true
@@ -238,3 +238,18 @@ _Iterazioni successive di rifinitura:_
 - sul selettore delle categorie, riporta per ciascuna il colore che vedo anche nel widget nella home.
 - anche su layout piccoli, mostra sempre nella pagina della ricerca tutti i pulsanti di categorie e tag, senza costringerli in un contenitore che possa diventare troppo piccolo e obbligare allo scrolling
 - aggiungi una icona a forma di X rossa sul bottone "AZZERA FILTRI"
+
+
+
+## Gestione granulare delle syndications
+
+Frontmatter: il tag "outputs" governa già l'uscita del post nel feed RSS.  
+Abbiamo introdotto il tag "syndicate: true/false" per governare l'uscita su RSS, Mastodon, Bluesky.  
+Voglio che le syndication su Mastodon e Bluesky diventino due nuove opzioni "Mastodon" e "Bluesky" sotto al tag "outputs".  
+
+A questo punto, il tag "syndicate" non servirà più, quindi cancella la logica che lo gestisce, perché non voglio codice inutile in giro per i file sorgente.  
+
+In tutti i file .md che che contengono il tag "syndicate: true", rimuovilo; nei file .md che hanno "syndicate: false", imposta opportunamente il tag "outputs" senza le voci per RSS, Bluesky e Mastodon.  
+
+Modifica opportunamente DOCUMENTAZIONE.md per descrivere il tutto.
+Modifica anche archetypes/default.md in modo che includa tutte le possibilità sotto al tag "outputs", mantenendo le righe commentate.

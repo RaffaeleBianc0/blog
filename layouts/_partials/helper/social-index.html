@@ -1,0 +1,7 @@
+{{- $pages := partial "helper/pages.html" .page -}}
+{{- $pages = partial "helper/output-pages.html" (dict "pages" $pages "format" .format) -}}
+{{- $posts := slice -}}
+{{- range $pages -}}
+    {{- $posts = $posts | append (dict "url" .Permalink "title" .Title) -}}
+{{- end -}}
+{{- $posts | jsonify -}}

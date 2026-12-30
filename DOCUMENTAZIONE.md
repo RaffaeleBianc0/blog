@@ -34,7 +34,7 @@ Ogni pagina articolo include automaticamente:
 
 - il caricamento lato browser delle menzioni ricevute per il permalink corrente, tramite l'API di webmention.io; le menzioni sono raggruppate per like, repost e risposte/menzioni;
 - all'interno di ogni gruppo le menzioni sono suddivise per piattaforma, una per riga: l'icona locale della piattaforma (o un globo per quelle non riconosciute) precede i due punti e le voci separate da virgole; per ogni autore sono mostrati la foto profilo e il nome, oppure l'icona della piattaforma se la foto manca o non viene caricata;
-- i «Mi piace» rimandano al profilo dell'autore, se disponibile, altrimenti alla sorgente della menzione; i repost rimandano alla sorgente del repost, mentre risposte e menzioni mantengono il link alla propria sorgente;
+- i «Mi piace» rimandano al profilo dell'autore, se disponibile, altrimenti alla sorgente della menzione; i repost rimandano prima alla pagina sorgente del repost (`wm-source`), così si apre il repost nel profilo dell'autore e non il contenuto originale citato; risposte e menzioni mantengono il link alla propria sorgente;
 - i link che dichiarano gli endpoint Webmention e Pingback, come descritto sopra.
 
 
@@ -147,13 +147,22 @@ syndication:
 Ogni URL viene pubblicato come link `u-syndication` con `rel="syndication"`.
 I link riconosciuti mostrano l'icona della piattaforma; per gli altri viene usata un'icona generica.
 
-Per escludere un post dai feed RSS e dalla syndication automatica su Mastodon e Bluesky tramite GitHub Actions, impostare:
+Il campo `outputs` controlla indipendentemente pagina HTML, feed RSS e pubblicazione
+automatica su Mastodon e Bluesky. Se omesso, sono tutti abilitati. Quando è presente,
+elenca tutte le destinazioni desiderate, includendo `HTML` per pubblicare la pagina:
 
 ```yaml
-syndicate: false
+outputs:
+  - HTML
+  - RSS
+  - Mastodon
+  - Bluesky
 ```
 
-Se il campo manca o è `true`, la pubblicazione automatica mantiene il comportamento predefinito.
+Per esempio, `outputs: [HTML, Mastodon]` esclude il post dall'RSS e da Bluesky,
+ma lo pubblica su Mastodon; `outputs: [HTML]` lo esclude da tutte e tre le destinazioni.
+Le pubblicazioni social richiedono la pagina HTML e avvengono tramite GitHub Actions,
+indipendentemente dall'inclusione nel feed RSS.
 
 #### Data di ultima modifica
 
@@ -233,6 +242,10 @@ Il repository genera il feed RSS della homepage a:
 https://www.RaffaeleBianco.it/blog/index.xml
 ```
 
+Gli indici `mastodon.json` e `bluesky.json` generati nella stessa directory
+selezionano separatamente i post destinati a ciascun social, anche quando non
+sono inclusi nell'RSS.
+
 Il workflow `.github/workflows/deploy.yml` parte con un push su `main` o manualmente su `main`. Compila Hugo, pubblica via FTP e condivide i nuovi post su Mastodon tramite Bridgy e su Bluesky:
 
 ```text
@@ -242,11 +255,11 @@ build -> deploy -> publish-mastodon
 
 I due rami social sono indipendenti dopo il deploy. Il ramo Mastodon usa il servizio Micropub/Bridgy solo come trasporto e mantiene nel workflow il nome `publish-mastodon`. La matrice Bluesky esegue un job alla volta, ma GitHub non garantisce l'ordine dei job; `fail-fast: false` evita che un post fallito cancelli gli altri. Una matrice conviene perché i post sono variabili e rilanciabili singolarmente; FTP e Mastodon restano job espliciti perché hanno funzioni e dipendenze diverse.
 
-Il testo pubblicato è composto da titolo seguito da due punti, descrizione sulla riga successiva e URL permanente originale su una riga separata. Mastodon riceve inoltre la copertina come allegato `photo`; Bluesky riceve lo stesso testo e la copertina come media. Bluesky crea automaticamente il collegamento dall'URL presente nel testo; i link preview sono disabilitati dall'uso della media. Nessuno dei due flussi usa URL shortener.
+Il testo pubblicato contiene il titolo seguito da due punti, la descrizione e l'URL permanente originale, ciascuno su una riga. La descrizione viene omessa interamente se le tre righe non rimangono sotto il limite del social; se non entrano neppure titolo e URL, il job fallisce prima di prenotare o inviare il post. Mastodon riceve inoltre la copertina come allegato `photo`; Bluesky riceve la copertina come media e può omettere la descrizione indipendentemente da Mastodon. Bluesky crea automaticamente il collegamento dall'URL presente nel testo; i link preview sono disabilitati dall'uso della media. Nessuno dei due flussi usa URL shortener.
 
 Punti da controllare:
 
-- Mastodon limita la lunghezza del post in base alla singola istanza; titolo + descrizione + URL possono superare il limite. Il workflow non tronca il testo, quindi è preferibile mantenere le descrizioni brevi o aggiungere un controllo di lunghezza prima della pubblicazione.
+- L'[API di mastodon.uno](https://mastodon.uno/api/v2/instance) indica un limite di 500 caratteri e 23 caratteri per URL; Bluesky limita il testo a 300 grafemi e 3.000 byte UTF-8. Il controllo Mastodon conta il permalink del blog riconoscibile come 23 caratteri e usa i pesi Unicode del trasporto Bridgy, che può troncare il testo prima dell'invio. Gli altri URL sono conteggiati prudenzialmente almeno per intero: la descrizione può quindi essere esclusa anche se Mastodon da solo l'avrebbe accettata. Se i limiti cambiano, aggiornare gli script.
 - L'URL viene inviato come testo piano. Mastodon e Bluesky dovrebbero riconoscere autonomamente un URL HTTPS originale, ma possono differire nella resa dell'autolink.
 - La copertina deve essere raggiungibile pubblicamente durante il passaggio di Bridgy/Micropub e durante l'upload di Bluesky; altrimenti il singolo job fallisce e resta da recuperare manualmente.
 
@@ -273,7 +286,7 @@ Non esiste una transazione atomica fra Git e i servizi social: un timeout, un er
 - Configurare i secret `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD`, `BRIDGY_MICROPUB_TOKEN`, `BLUESKY_IDENTIFIER` e `BLUESKY_PASSWORD`; usare credenziali dedicate. Non salvarle nei file.
 - Consentire al `GITHUB_TOKEN` di scrivere su `main` anche in presenza di branch protection/ruleset. Solo i job social richiedono `contents: write`; gli altri usano `contents: read`. Se il push è rifiutato, nessun nuovo invio viene tentato dopo una prenotazione fallita.
 - Controllare i registri esistenti, gli eventuali post pendenti e l'accessibilità delle copertine; provare il recupero prima di inviare post reali. L'invio Mastodon/Bridgy fallisce se pagina o immagine non sono raggiungibili, così può essere rilanciato.
-- Verificare quota e retention degli artifact, minuti runner e tempo aggiuntivo per i job separati. La matrice supporta al massimo 256 post per run. Eseguire `python -m unittest discover -s .github/scripts -p 'test_*.py' -v` e una build Hugo.
+- Verificare quota e retention degli artifact, minuti runner e tempo aggiuntivo per i job separati. La matrice supporta al massimo 256 post per run. Installare le dipendenze con `python -m pip install -r .github/scripts/requirements.txt`, eseguire `python -m unittest discover -s .github/scripts -p 'test_*.py' -v` e una build Hugo.
 
 
 

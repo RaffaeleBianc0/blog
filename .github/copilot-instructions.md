@@ -16,16 +16,16 @@ This is a **Hugo static site generator blog** (https://www.RaffaeleBianco.it/blo
 Posts use **YAML frontmatter** (despite `.toml` config), stored in nested directories:
 - Location: `content/post/<slug>/index.md` 
 - Required fields: `title`, `date`, `categories`
-- Optional: `Image` (featured image path like `images/3-logo-knob.jpg`)
+- Optional: `image` (featured image path like `images/3-logo-knob.jpg`)
 - Example (from `content/post/3percento/index.md`):
   ```yaml
   ---
   title: "3%"
-  date: "2015-07-01"
+  date: 2015-07-01
   categories: 
     - "batteria"
     - "musica"
-  Image: images/3-logo-knob.jpg
+  image: "images/3-logo-knob.jpg"
   ---
   ```
 
@@ -63,18 +63,18 @@ Key `hugo.toml` settings:
 ### Categories Configuration
 Homepage widgets display:
 - Search widget
-- Categories (limit: 10)
-- Archives (limit: 4, most recent 4 months)
+- Categories
+- Archives
 
 ## Extending the Theme
 
 ### Partial Templates
-- Location: `layouts/partials/`
+- Location: `layouts/_partials/`
 - Override theme by creating files here (e.g., `footer/include.html`, `sidebar/left.html`)
 - Base layout: `layouts/_default/baseof.html` defines main container structure
 
 ### Shortcodes
-- Location: `layouts/shortcodes/`
+- Location: `layouts/_shortcodes/`
 - Examples provided: `bottone.html`, `soundcloud.html`, `spotify.html`
 - Use in posts: `{{< shortcode_name param="value" >}}`
 
@@ -106,7 +106,6 @@ Homepage widgets display:
 
 **Add social links:**
 - Edit `[[menu.social]]` sections in `hugo.toml`
-- Currently: Facebook, Instagram, YouTube, YouTube Music, LinkedIn
 - Each entry needs: `identifier`, `name`, `url`, and `icon` parameter
 
 ## Known Patterns & Quirks

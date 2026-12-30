@@ -19,7 +19,10 @@
 {{- end -}}
 
 {{- $pages := partial "helper/pages.html" . -}}
-{{- $pages = where $pages "Params.syndicate" "ne" false -}}
+{{- if .IsPage -}}
+    {{- $pages = slice . -}}
+{{- end -}}
+{{- $pages = partial "helper/output-pages.html" (dict "pages" $pages "format" "RSS") -}}
 {{- $limit := .Site.Config.Services.RSS.Limit -}}
 {{- if ge $limit 1 -}}
     {{- $pages = $pages | first $limit -}}
@@ -34,8 +37,8 @@
         <language>{{ site.Language.Locale }}</language>{{ with $authorEmail }}
         <managingEditor>{{.}}{{ with $authorName }} ({{ . }}){{ end }}</managingEditor>{{ end }}{{ with $authorEmail }}
         <webMaster>{{ . }}{{ with $authorName }} ({{ . }}){{ end }}</webMaster>{{ end }}{{ with .Site.Copyright }}
-        <copyright>{{ . }}</copyright>{{ end }}{{ if not .Date.IsZero }}
-        <lastBuildDate>{{ (index $pages.ByLastmod.Reverse 0).Lastmod.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</lastBuildDate>{{ end }}
+        <copyright>{{ . }}</copyright>{{ end }}{{ with $pages }}
+        <lastBuildDate>{{ (index (sort . "Lastmod" "desc") 0).Lastmod.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</lastBuildDate>{{ end }}
         {{- with .OutputFormats.Get "RSS" -}}
         {{ printf "<atom:link href=%q rel=\"self\" type=%q />" .Permalink .MediaType | safeHTML }}
         {{- end -}}

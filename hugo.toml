@@ -34,10 +34,20 @@ lastmod = ["lastmod", ":default"]
 # lastmod = ["lastmod", ":git", ":fileModTime", ":default"]
 
 [outputs]
-home = ["HTML", "RSS"] # , "JSON"]
+home = ["HTML", "RSS", "Mastodon", "Bluesky"] # , "JSON"]
 section = ["HTML", "RSS"]
 taxonomy = ["HTML", "RSS"]
 term = ["HTML", "RSS"]
+
+[outputFormats.Mastodon]
+mediaType = "application/json"
+baseName = "mastodon"
+notAlternative = true
+
+[outputFormats.Bluesky]
+mediaType = "application/json"
+baseName = "bluesky"
+notAlternative = true
 
 [params]
 mainSections = [ "post" ]
