@@ -10,6 +10,10 @@ h6 {
     font-family: var(--heading-font-family);
 }
 
+.article-content hr {
+    margin-left: 0;
+}
+
 /* Riduce a meta l'indentazione degli elenchi nell'articolo, anche annidati */
 .article-content {
     ul,
@@ -473,6 +477,15 @@ h6 {
     isolation: isolate;
     overflow: hidden;
 
+    .section-details {
+        position: relative;
+        z-index: 1;
+        -webkit-text-stroke: 4px var(--card-background);
+        paint-order: stroke fill;
+    }
+}
+
+.section-card--category-image {
     &::before {
         content: "";
         position: absolute;
@@ -483,15 +496,39 @@ h6 {
         -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 100%);
         mask-image: linear-gradient(to right, transparent 0%, #000 100%);
     }
-
-    .section-details {
-        position: relative;
-        z-index: 1;
-    }
 }
 
 .category-post-list {
     margin-top: var(--section-separation);
+}
+
+.category-content {
+    color: var(--card-text-color-main);
+
+    .article-content {
+        padding: 0;
+        overflow-wrap: anywhere;
+
+        > :first-child {
+            margin-top: 0;
+        }
+
+        > :last-child {
+            margin-bottom: 0;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            margin-inline-start: 0;
+        }
+    }
+}
+
+.section-description + .category-content {
+    margin-top: calc(2 * var(--article-line-height) * var(--article-font-size));
+}
+
+.category-content .category-separator {
+    padding-bottom: 40px;
 }
 
 @media (max-width: 767px) {

@@ -16,13 +16,21 @@
             </h3>
         {{- end -}}
 
-        <div class="section-card{{ if and $isCategory $image }} section-card--category{{ end }}"{{ if and $isCategory $image }} style="--category-image: url('{{ $image.RelPermalink }}')"{{ end }}>
+        <div class="section-card{{ if $isCategory }} section-card--category{{ if $image }} section-card--category-image{{ end }}{{ end }}"{{ if and $isCategory $image }} style="--category-image: url('{{ $image.RelPermalink }}')"{{ end }}>
             <div class="section-details">
                 <h3 class="section-count">{{ T "list.page" (len .Pages) }}</h3>
                 <h1 class="section-term p-name">{{ .Title }}</h1>
                 {{ with .Description }}
                     <h2 class="section-description">{{ . }}</h2>
                 {{ end }}
+                {{- if and $isCategory .Content }}
+                    <div class="category-content">
+                        {{- if not (findRE `(?i)^\s*<hr[\s/>]` .Content) }}
+                            <div class="article-content category-separator"><hr></div>
+                        {{- end }}
+                        {{ partial "article/components/content" . }}
+                    </div>
+                {{- end }}
             </div>
     
             {{- if and $image (not $isCategory) -}}
